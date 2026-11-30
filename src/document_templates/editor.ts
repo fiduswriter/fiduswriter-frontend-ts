@@ -4,6 +4,7 @@ import {
     DocumentTemplateExporter
 } from "@fiduswriter/document-template-editor"
 import {
+    ActionToolbar,
     addAlert,
     ensureCSS,
     findTarget,
@@ -26,6 +27,7 @@ export class DocTemplatesEditor {
     template: any
     templateDesigner: any
     dom!: HTMLElement
+    private actionToolbar?: ActionToolbar
 
     constructor(
         {app, user}: {app: AppLike; user: Record<string, unknown>},
@@ -73,6 +75,7 @@ export class DocTemplatesEditor {
                     this.app.apiConnectors.documentTemplate
                 )
                 this.templateDesigner.init()
+                this.initActions()
                 this.bind()
             })
     }
@@ -97,13 +100,8 @@ export class DocTemplatesEditor {
             <div class="fw-contents template-editor-wrapper">
                 <div id="template-editor"></div>
                 <ul class="fw-errorlist"></ul>
-                <div class="fw-dialog-buttonset">
-                    <button type="button" class="fw-dark fw-button fw-dialog-titlebar-button ui-corner-all ui-widget save">
-                        ${gettext("Save")}
-                    </button>
-                    <button type="button" class="fw-dark fw-button fw-dialog-titlebar-button ui-corner-all ui-widget download">
-                        ${gettext("Download")}
-                    </button>
+                <div class="fw-dialog-buttonset template-editor-actions">
+                    <div id="template-actions"></div>
                     <button type="button" class="fw-orange fw-button fw-dialog-titlebar-button ui-corner-all ui-widget close">
                         ${gettext("Close")}
                     </button>
@@ -134,12 +132,14 @@ export class DocTemplatesEditor {
             this.showErrors(errors)
             return Promise.reject()
         } else {
-            return this.app.apiConnectors.documentTemplate.save({
-                id: this.id,
-                value,
-                import_id,
-                title
-            }).then(() => addAlert("info", gettext("Saved template")))
+            return this.app.apiConnectors.documentTemplate
+                .save({
+                    id: this.id,
+                    value,
+                    import_id,
+                    title
+                })
+                .then(() => addAlert("info", gettext("Saved template")))
         }
     }
 
@@ -153,18 +153,38 @@ export class DocTemplatesEditor {
         })
     }
 
+    private initActions(): void {
+        const mount = this.dom.querySelector<HTMLElement>("#template-actions")
+        if (!mount) {
+            return
+        }
+        this.actionToolbar = new ActionToolbar({
+            label: gettext("Template actions"),
+            actions: [
+                {
+                    id: "save",
+                    label: gettext("Save"),
+                    onActivate: () => this.save()
+                },
+                {
+                    id: "download",
+                    label: gettext("Download"),
+                    onActivate: () => this.download()
+                }
+            ]
+        })
+        mount.appendChild(this.actionToolbar.element)
+    }
+
+    close(): void {
+        this.actionToolbar?.destroy()
+        this.actionToolbar = undefined
+    }
+
     bind(): void {
         this.dom.addEventListener("click", (event: Event) => {
             const el: Record<string, any> = {}
             switch (true) {
-                case findTarget(event, "button.save", el):
-                    event.preventDefault()
-                    this.save()
-                    break
-                case findTarget(event, "button.download", el):
-                    event.preventDefault()
-                    this.download()
-                    break
                 case findTarget(event, "button.close, span.close", el):
                     event.preventDefault()
                     this.app.goTo("/templates/")

@@ -16,3 +16,9 @@
 .fw-contents.template-editor-wrapper {
     margin-bottom: 80px;
 }
+
+.template-editor-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
