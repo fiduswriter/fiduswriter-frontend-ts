@@ -206,8 +206,7 @@
         "format": "prettier --write .",
         "format:check": "prettier --check .",
         "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --config jest.config.js",
-        "install-hooks": "husky",
-        "postinstall": "node scripts/aggregate-assets.js"
+        "install-hooks": "husky"
     },
     "dependencies": {
         "@fiduswriter/bibliography-manager": "^0.1.39",
