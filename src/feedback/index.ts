@@ -23,7 +23,7 @@ export class FeedbackTab {
     render(): void {
         document.body.insertAdjacentHTML(
             "beforeend",
-            `<div class="feedback-panel" tole="dialog" aria-modal="true" aria-labelledby="feedback-title">
+            `<div class="feedback-panel" role="dialog" aria-modal="true" aria-labelledby="feedback-title">
               <div id="feedback-wrapper">
                 <div id="feedback-title">${gettext("Tech support")}</div>
                 <p>${gettext("Did you encounter an error or bug?")}<br>
@@ -42,33 +42,46 @@ export class FeedbackTab {
             </div>`
         )
 
-        let headerNavWrapper = document.querySelector(
-            "#footer-menu.prelogin .fw-container"
+        // Design 5: on overview pages the feedback opener is a blue circle
+        // button in the header, left of the user preferences.
+        const userPreferences = document.querySelector(
+            ".fw-header:not(.prelogin) #user-preferences"
         )
 
-        if (null === headerNavWrapper) {
-            headerNavWrapper = document.querySelector(
-                ".fw-header .fw-container"
+        if (userPreferences) {
+            userPreferences.insertAdjacentHTML(
+                "beforebegin",
+                `<button type="button" class="feedback-btn feedback-open" aria-label="${gettext("Technical support")}" title="${gettext("Technical support")}"></button>`
+            )
+        } else {
+            let headerNavWrapper = document.querySelector(
+                "#footer-menu.prelogin .fw-container"
+            )
+
+            if (null === headerNavWrapper) {
+                headerNavWrapper = document.querySelector(
+                    ".fw-header .fw-container"
+                )
+            }
+
+            if (null === headerNavWrapper) {
+                headerNavWrapper = document.querySelector("#headerbar")
+            }
+
+            if (null === headerNavWrapper) {
+                headerNavWrapper = document.body
+            }
+
+            headerNavWrapper.insertAdjacentHTML(
+                "beforeend",
+                `<a class="feedback-tab feedback-open" aria-label="${gettext("Technical support")}" href="#"></a>`
             )
         }
-
-        if (null === headerNavWrapper) {
-            headerNavWrapper = document.querySelector("#headerbar")
-        }
-
-        if (null === headerNavWrapper) {
-            headerNavWrapper = document.body
-        }
-
-        headerNavWrapper.insertAdjacentHTML(
-            "beforeend",
-            `<a class="feedback-tab" aria-label="${gettext("Technical support")}" href="#"></a>`
-        )
         ensureCSS(staticUrl("css/feedback.css"))
     }
 
     bind(): void {
-        ;(document.querySelector("a.feedback-tab") as HTMLElement).addEventListener(
+        ;(document.querySelector(".feedback-open") as HTMLElement).addEventListener(
             "click",
             event => {
                 event.preventDefault()

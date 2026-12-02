@@ -8,7 +8,7 @@
     margin: 20px 0;
     padding: 20px;
     background-color: #ffffff;
-    border: 1px solid #dddddd;
+    border: 1px solid var(--fw-border);
     border-radius: 8px;
 }
 
@@ -21,8 +21,8 @@
 .two-factor-secret {
     display: inline-block;
     padding: 10px 15px;
-    background-color: #f5f5f5;
-    border: 1px solid #cccccc;
+    background-color: var(--fw-surface-2);
+    border: 1px solid var(--fw-border);
     border-radius: 4px;
     font-family: "Courier New", Courier, monospace;
     font-size: 14px;
@@ -34,14 +34,14 @@
 }
 
 .two-factor-secret:hover {
-    background-color: #e8e8e8;
+    background-color: var(--fw-surface-3);
 }
 
 /* Two-Factor Verification Section */
 .two-factor-verify-section {
     margin-top: 25px;
     padding-top: 25px;
-    border-top: 1px solid #eeeeee;
+    border-top: 1px solid var(--fw-border-subtle);
 }
 
 /* Two-Factor Status Indicators */
@@ -54,8 +54,8 @@
 }
 
 #two-factor-enabled-status {
-    color: #28a745;
-    background-color: rgb(40 167 69 / 10%);
+    color: var(--fw-success);
+    background-color: rgb(47 125 56 / 10%);
     padding: 5px 12px;
     border-radius: 15px;
 }
@@ -65,8 +65,8 @@
 }
 
 #two-factor-disabled-status {
-    color: #dc3545;
-    background-color: rgb(220 53 69 / 10%);
+    color: var(--fw-danger-text);
+    background-color: rgb(194 44 0 / 10%);
     padding: 5px 12px;
     border-radius: 15px;
 }
@@ -82,7 +82,7 @@
     margin-left: 15px;
     padding: 6px 12px;
     font-size: 12px;
-    color: #4a90e2;
+    color: var(--fw-accent);
     cursor: pointer;
     transition: color 0.3s ease;
 }
@@ -93,16 +93,16 @@
 }
 
 #disable-two-factor {
-    color: #dc3545;
+    color: var(--fw-danger-text);
 }
 
 #setup-two-factor:hover,
 #disable-two-factor:hover {
-    color: #357abd;
+    color: var(--fw-accent-active);
 }
 
 #disable-two-factor:hover {
-    color: #c82333;
+    color: var(--fw-danger-text);
 } /* Two-Factor Dialog Styles */
 .two-factor-dialog {
     max-width: 500px;
@@ -112,13 +112,13 @@
 .two-factor-dialog h3 {
     margin-top: 0;
     margin-bottom: 20px;
-    color: #333333;
+    color: var(--fw-text-primary);
     font-size: 24px;
     text-align: center;
 }
 
 .two-factor-dialog p {
-    color: #666666;
+    color: var(--fw-text-secondary);
     line-height: 1.6;
 }
 
@@ -170,16 +170,16 @@
 
 /* Success/Error Messages */
 .two-factor-success {
-    color: #28a745;
-    background-color: rgb(40 167 69 / 10%);
+    color: var(--fw-success);
+    background-color: rgb(47 125 56 / 10%);
     padding: 10px 15px;
     border-radius: 4px;
     margin-top: 15px;
 }
 
 .two-factor-error {
-    color: #dc3545;
-    background-color: rgb(220 53 69 / 10%);
+    color: var(--fw-danger-text);
+    background-color: rgb(194 44 0 / 10%);
     padding: 10px 15px;
     border-radius: 4px;
     margin-top: 15px;
@@ -190,6 +190,6 @@
     content: " (click to copy)";
     font-size: 11px;
     font-weight: normal;
-    color: #999999;
+    color: var(--fw-text-secondary);
     margin-left: 5px;
 }

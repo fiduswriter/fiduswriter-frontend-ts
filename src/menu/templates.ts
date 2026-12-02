@@ -1,21 +1,21 @@
 import type {NavItem} from "../types.js"
 
-export const headerNavTemplate = ({
+export const siteMenuDrawerTemplate = ({
     navItems,
     getAccessKeyHTML
 }: {
     navItems: NavItem[]
     getAccessKeyHTML: (text: string, keys?: string) => string
 }): string =>
-    `<div class="fw-container fw-nav-container">
+    `<ul class="fw-navigation-list">
     ${navItems
         .map(
-            (navItem, index) =>
-                `<p class="fw-nav-item ${navItem.active ? "active-menu-wrapper" : ""}" role="presentation">
-                <a class="fw-header-navigation-text" href="${navItem.url}" title="${navItem.title}" role="menuitem" data-index=${index}>
+            navItem =>
+                `<li><a href="${navItem.url}" title="${navItem.title}"${
+                    navItem.active ? ' aria-current="page"' : ""
+                }>
                     ${getAccessKeyHTML(navItem.text, navItem.keys)}
-                </a>
-            </p>`
+                </a></li>`
         )
         .join("")}
-    </div>`
+    </ul>`

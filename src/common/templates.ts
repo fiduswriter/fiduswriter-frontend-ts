@@ -20,7 +20,8 @@ export const baseBodyTemplate = ({
                 <img src="${staticUrl("svg/icon.svg")}" alt="Logo" />
             </h1>
         </a>
-        <nav id="header-nav" role="navigation" aria-label="${gettext("Site navigation")}"></nav>
+        <span class="fw-page-title"></span>
+        ${hasOverview ? '<div class="fw-overview-menu-wrapper"><ul id="fw-overview-menu"></ul></div>' : ""}
         <div id="user-preferences" class="fw-user-preferences fw-header-text">
             <div id="preferences-btn" class="fw-button">
                 ${avatarTemplate({user})}
@@ -42,7 +43,7 @@ export const baseBodyTemplate = ({
     </div><!-- end container -->
 </header>
 <div class="fw-contents-outer">
-    ${hasOverview ? '<div class="fw-overview-menu-wrapper"><ul id="fw-overview-menu"></ul></div>' : ""}
+    ${hasOverview ? '<div class="fw-overview-search-wrapper"><ul id="fw-overview-search"></ul></div>' : ""}
     <div class="fw-contents">
         ${contents}
     </div>

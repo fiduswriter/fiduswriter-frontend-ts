@@ -5,8 +5,9 @@
     width: 100%;
     height: 100%;
     z-index: 1000;
-    background-color: rgb(var(--overlay-color));
-    font-family: scalareg, "courier new", courier, monospace;
+    background-color: var(--fw-overlay);
+    font-family: var(--fw-font-sans);
+    color: var(--fw-text-primary);
     display: none;
 }
 
@@ -17,45 +18,78 @@
     width: auto;
     margin-left: -148px;
     padding: 65px 27px 12px;
-    background: var(--feedback-background-color);
+    background: var(--fw-surface);
+    border-radius: var(--fw-radius-lg);
+    box-shadow: var(--fw-shadow-3);
 }
 
+/* Design 5: blue circle button in the header, left of the user preferences. */
+.feedback-btn {
+    appearance: none;
+    display: inline-grid;
+    place-items: center;
+    width: var(--fw-icon-button);
+    height: var(--fw-icon-button);
+    padding: 0;
+    border: 0 none;
+    border-radius: 50%;
+    background-color: var(--fw-accent);
+    color: var(--fw-text-on-accent);
+    cursor: pointer;
+    z-index: 1;
+}
+
+.feedback-btn:hover {
+    background-color: var(--fw-accent-hover);
+}
+
+.feedback-btn:focus-visible {
+    outline: 2px solid var(--fw-focus);
+    outline-offset: 2px;
+}
+
+.feedback-btn::before,
+a.feedback-tab::before {
+    display: block;
+    font-family: "Font Awesome 7 Free", monospace;
+    font-size: 20px;
+    content: "\f075";
+    color: currentcolor;
+    text-indent: 0;
+    text-align: center;
+    line-height: 1;
+}
+
+/* Legacy anchor variant, still used on prelogin pages and the editor. */
 a.feedback-tab {
     display: block;
     width: 35px;
     height: 35px;
     overflow: hidden;
-    background-color: var(--feedback-tab-background-color);
+    background-color: var(--fw-accent);
     border-radius: 50%;
     cursor: pointer;
     z-index: 1;
     float: right;
+    color: var(--fw-text-on-accent);
 }
 
 a.feedback-tab:hover {
-    background-color: var(--feedback-tab-background-hover-color);
+    background-color: var(--fw-accent-hover);
 }
 
-a.feedback-tab:focus {
-    outline: 2px solid var(--cs-6-background-focus);
+a.feedback-tab:focus-visible {
+    outline: 2px solid var(--fw-focus);
     outline-offset: 2px;
+}
+
+a.feedback-tab::before {
+    font-size: 16px;
+    padding-top: 9px;
 }
 
 body.header-closed a.feedback-tab {
     display: none;
-}
-
-a.feedback-tab::before {
-    display: block;
-    font-family: "Font Awesome 7 Free", monospace;
-    font-size: 16px;
-    content: "\f075";
-    color: white;
-    text-indent: 0;
-    text-align: center;
-    line-height: 1;
-    vertical-align: middle;
-    padding-top: 9px;
 }
 
 #headerbar a.feedback-tab {
@@ -95,10 +129,14 @@ a.feedback-tab::before {
     position: absolute;
     left: 27px;
     top: 20px;
-    font-family: Lato, sans-serif;
-    font-size: 27px;
-    color: var(--feedback-text-color);
+    font-size: var(--fw-font-size-2xl);
+    font-weight: var(--fw-font-weight-semibold);
+    color: var(--fw-text-primary);
     padding-right: 60px;
+}
+
+#feedback-wrapper p {
+    color: var(--fw-text-secondary);
 }
 
 #response-message {
@@ -116,19 +154,19 @@ a.feedback-tab::before {
     position: absolute;
     right: 25px;
     top: 20px;
+    border: 0 none;
+    background: transparent;
     cursor: pointer;
-    color: var(--feedback-icon-color);
+    color: var(--fw-text-secondary);
 }
 
-#close-feedback:hover {
-    color: var(--feedback-icon-hover-color);
-}
-
-#close-feedback:focus {
-    color: var(--feedback-icon-focus-color);
+#close-feedback:hover,
+#close-feedback:focus-visible {
+    color: var(--fw-text-primary);
 }
 
 @media print {
+    .feedback-btn,
     .feedback-tab,
     .feedback-panel {
         display: none;

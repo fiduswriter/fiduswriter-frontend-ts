@@ -1,10 +1,12 @@
 import {keyName} from "w3c-keyname"
 
-import {dropdownSelect, whenReady} from "fwtoolkit"
-import {headerNavTemplate} from "./templates.js"
+import {dropdownSelect, ensureCSS, NavigationDrawer, whenReady} from "fwtoolkit"
+import {siteMenuDrawerTemplate} from "./templates.js"
 import type {FrontendApp, MenuPlugins, NavItem, SiteMenuLike} from "../types.js"
 
-// Bindings for the top menu on overview pages
+// Site navigation on overview pages (Design 5): a menu button in the header
+// opens a drawer listing the site sections instead of the old horizontal
+// header menu.
 
 export class SiteMenu implements SiteMenuLike {
     app: FrontendApp
@@ -13,6 +15,8 @@ export class SiteMenu implements SiteMenuLike {
     listeners: {onKeydown?: (event: KeyboardEvent) => void}
     keyboardShortcuts: Map<string, NavItem>
     plugins?: Record<string, {init(): void}>
+    drawer?: NavigationDrawer
+    menuButton?: HTMLButtonElement
 
     constructor(app: FrontendApp, activeItem?: string) {
         this.app = app
@@ -59,6 +63,7 @@ export class SiteMenu implements SiteMenuLike {
 
         whenReady().then(() => {
             this.sortMenu()
+            this.renderPageTitle()
             this.renderMenu()
             this.bindPreferencePullDown()
             this.bindKeyboardNavigation()
@@ -79,96 +84,16 @@ export class SiteMenu implements SiteMenuLike {
     }
 
     onKeydown(event: KeyboardEvent): void {
-        const name = keyName(event)
-
-        if (event.altKey) {
-            const shortcut = "alt-" + name.toLowerCase()
-            const navItem = this.keyboardShortcuts.get(shortcut)
-            if (navItem) {
-                event.preventDefault()
-                event.stopPropagation()
-                this.app.goTo(navItem.url)
-                return
-            }
-        }
-        const headerNav = document.getElementById("header-nav") as HTMLElement
-        const siteMenuItems: HTMLElement[] = Array.from(
-            headerNav.querySelectorAll(".fw-nav-item a")
-        )
-        const currentFocus = document.activeElement as HTMLElement
-        const overviewMenu = document.getElementById("fw-overview-menu")
-        const isInSiteMenu = headerNav.contains(currentFocus)
-        const isInOverviewDropdown = overviewMenu
-            ?.querySelector(".fw-pulldown.fw-left")
-            ?.contains(currentFocus)
-
-        if (!isInSiteMenu && !overviewMenu?.contains(currentFocus)) {
+        if (!event.altKey) {
             return
         }
-
-        let currentIndex = -1
-        if (isInSiteMenu) {
-            currentIndex = parseInt(currentFocus.dataset.index ?? "-1")
-        }
-        switch (name) {
-            case "ArrowLeft": {
-                if (isInSiteMenu) {
-                    event.preventDefault()
-                    const prevIndex =
-                        currentIndex > 0
-                            ? currentIndex - 1
-                            : siteMenuItems.length - 1
-                    siteMenuItems[prevIndex].focus()
-                }
-                break
-            }
-            case "ArrowRight": {
-                if (isInSiteMenu) {
-                    event.preventDefault()
-                    const nextIndex =
-                        currentIndex < siteMenuItems.length - 1
-                            ? currentIndex + 1
-                            : 0
-                    siteMenuItems[nextIndex].focus()
-                }
-                break
-            }
-            case "ArrowDown": {
-                if (isInSiteMenu && overviewMenu) {
-                    event.preventDefault()
-                    // Focus first overview menu item
-                    const firstOverviewItem = overviewMenu.querySelector(
-                        "button, div.dropdown"
-                    )
-
-                    if (firstOverviewItem) {
-                        ;(firstOverviewItem as HTMLElement).focus()
-                    }
-                }
-                break
-            }
-            case "ArrowUp": {
-                if (
-                    overviewMenu?.contains(currentFocus) &&
-                    !isInOverviewDropdown
-                ) {
-                    event.preventDefault()
-                    // Focus the site menu item that's above the current overview menu item
-                    const siteMenuItem = siteMenuItems[0]
-                    if (siteMenuItem) {
-                        siteMenuItem.focus()
-                    }
-                }
-                break
-            }
-            case "Enter":
-            case " ": {
-                if (isInSiteMenu) {
-                    event.preventDefault()
-                    ;(currentFocus as HTMLElement).click()
-                }
-                break
-            }
+        const name = keyName(event)
+        const shortcut = "alt-" + name.toLowerCase()
+        const navItem = this.keyboardShortcuts.get(shortcut)
+        if (navItem) {
+            event.preventDefault()
+            event.stopPropagation()
+            this.app.goTo(navItem.url)
         }
     }
 
@@ -176,11 +101,63 @@ export class SiteMenu implements SiteMenuLike {
         this.navItems.sort((a, b) => a.order - b.order)
     }
 
+    renderPageTitle(): void {
+        const titleEl = document.querySelector(
+            ".fw-header .fw-page-title"
+        ) as HTMLElement | null
+        const active = this.navItems.find(item => item.active)
+        if (titleEl) {
+            titleEl.textContent = active ? active.text : ""
+        }
+    }
+
     renderMenu(): void {
-        const headerNav = document.getElementById("header-nav") as HTMLElement
-        headerNav.innerHTML = headerNavTemplate({
+        const container = document.querySelector(
+            ".fw-header .fw-container"
+        ) as HTMLElement | null
+        if (!container) {
+            return
+        }
+        ensureCSS(staticUrl("css/fwtoolkit/navigation_list.css"))
+
+        const button = document.createElement("button")
+        button.type = "button"
+        button.id = "fw-site-menu-btn"
+        button.className = "fw-site-menu-btn"
+        button.title = gettext("Menu")
+        button.setAttribute("aria-label", gettext("Menu"))
+        button.setAttribute("aria-haspopup", "dialog")
+        button.setAttribute("aria-expanded", "false")
+        button.setAttribute("aria-controls", "fw-site-menu-drawer")
+        button.innerHTML =
+            '<i class="fa-solid fa-ellipsis-vertical" aria-hidden="true"></i>'
+        container.prepend(button)
+        this.menuButton = button
+
+        const content = document.createElement("nav")
+        content.setAttribute("aria-label", gettext("Site navigation"))
+        content.innerHTML = siteMenuDrawerTemplate({
             navItems: this.navItems,
             getAccessKeyHTML: (text, keys) => this.getAccessKeyHTML(text, keys)
+        })
+
+        this.drawer = new NavigationDrawer({
+            id: "fw-site-menu-drawer",
+            label: gettext("Site navigation"),
+            content,
+            modal: true,
+            onOpenChange: ({open}) => {
+                button.setAttribute("aria-expanded", String(open))
+            }
+        })
+        this.drawer.element.classList.add("fw-site-menu-drawer")
+
+        button.addEventListener("click", () => {
+            if (this.drawer?.isOpen()) {
+                this.drawer.close()
+            } else {
+                this.drawer?.open()
+            }
         })
     }
 
@@ -251,6 +228,10 @@ export class SiteMenu implements SiteMenuLike {
             this.listeners.onKeydown as EventListener
         )
         this.listeners = {}
+        this.drawer?.destroy()
+        this.drawer = undefined
+        this.menuButton?.remove()
+        this.menuButton = undefined
     }
 
     getAccessKeyHTML(text: string, accessKey?: string): string {

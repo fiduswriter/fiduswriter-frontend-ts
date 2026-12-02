@@ -13,12 +13,6 @@
     --highcontrast-border-color: #e0e0e0;
 
     /* -----------------------------------------------------------------
-     * Navigation (header menu)
-     * ----------------------------------------------------------------- */
-    --nagivation-link-text-color: #dde7e3;
-    --nagivation-link-active-text-color: #ffffff;
-
-    /* -----------------------------------------------------------------
      * Tables
      * ----------------------------------------------------------------- */
     --table-row-background-color: #bfedc1;
@@ -34,15 +28,4 @@
     --part-tags-background-color: #ffdf7b;
     --part-table-background-color: #bfedc1;
     --part-toc-background-color: #985f99;
-
-    /* -----------------------------------------------------------------
-     * Feedback tab
-     * ----------------------------------------------------------------- */
-    --feedback-tab-background-color: #4da4f1;
-    --feedback-tab-background-hover-color: #e6d180;
-    --feedback-background-color: #ecdc9e;
-    --feedback-text-color: #d3421c;
-    --feedback-icon-color: #555555;
-    --feedback-icon-hover-color: #999999;
-    --feedback-icon-focus-color: #999999;
 }

@@ -1,18 +1,59 @@
+/* Design 5 header: menu button, logo, page title, overview actions in the
+   center, feedback button and user preferences on the right. */
+
 .fw-header > .fw-container {
     z-index: 100;
     overflow: visible;
-    padding: 19.5px 34px 21.5px;
+    padding: var(--fw-space-4) 34px;
 }
 
-.fw-logo,
-#header-nav {
+.fw-header:not(.prelogin) > .fw-container {
+    display: flex;
+    align-items: center;
+    gap: var(--fw-space-4);
+}
+
+/* Round white button with the vertical-ellipsis icon that opens the site
+   navigation drawer. */
+.fw-site-menu-btn {
+    appearance: none;
+    flex: 0 0 auto;
+    display: inline-grid;
+    place-items: center;
+    width: var(--fw-icon-button);
+    height: var(--fw-icon-button);
+    padding: 0;
+    border: 0 none;
+    border-radius: 50%;
+    background-color: var(--fw-surface);
+    color: var(--fw-text-primary);
+    font-size: var(--fw-font-size-2xl);
+    cursor: pointer;
+}
+
+.fw-site-menu-btn:hover {
+    background-color: var(--fw-surface-3);
+}
+
+.fw-site-menu-btn:focus-visible {
+    outline: 2px solid var(--fw-focus);
+    outline-offset: 2px;
+}
+
+.fw-logo {
     display: inline-block;
+    margin: 0;
     vertical-align: top;
 }
 
 .fw-logo > img {
     width: auto;
-    height: 27px;
+    height: 40px;
+}
+
+/* The overview header shows the page title instead of the wordmark. */
+.fw-header:not(.prelogin) .fw-logo-text {
+    display: none;
 }
 
 .fw-logo-text {
@@ -43,52 +84,46 @@
     font-weight: 300;
 }
 
+.fw-page-title {
+    color: var(--fw-text-primary);
+    font-size: var(--fw-font-size-3xl);
+    font-weight: var(--fw-font-weight-normal);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.fw-page-title:empty {
+    display: none;
+}
+
+/* The overview menu (action pills) sits in the center of the header. */
+.fw-header .fw-overview-menu-wrapper {
+    flex: 1 1 auto;
+    display: flex;
+    justify-content: center;
+    min-width: 0;
+    padding: 0;
+    background-color: transparent;
+}
+
+.fw-header .fw-overview-menu-wrapper #fw-overview-menu {
+    margin: 0;
+}
+
 .fw-user-preferences {
-    float: right;
+    margin-inline-start: auto;
 }
 
-.fw-user-preferences .fw-name {
-    display: inline-block;
-    margin-right: 10px;
-}
-
-.fw-nav-container {
-    overflow: visible;
-    padding-left: 22px;
-}
-
-.fw-nav-item {
-    position: relative;
-    display: inline-block;
-    width: auto;
-    margin-right: 22px;
-    margin-top: 4px;
-}
-
-.fw-nav-item.active-menu-wrapper::after {
-    position: absolute;
-    left: 50%;
-    top: 34px;
-    line-height: 100%;
-    font-size: 24px;
-    margin-left: -8px;
-    color: var(--cs-4-text);
-}
-
-.fw-nav-item a {
-    color: var(--nagivation-link-text-color);
-    text-decoration: none;
-    letter-spacing: 1px;
-}
-
-.fw-nav-item a:hover,
-.fw-nav-item.active-menu-wrapper a {
-    color: var(--nagivation-link-active-text-color);
-    text-shadow: 1px 0 0 var(--nagivation-link-active-text-color);
+.fw-header .fw-overview-menu-wrapper ~ .fw-user-preferences {
+    margin-inline-start: 0;
 }
 
 #user-preferences {
     z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: var(--fw-space-4);
     margin-left: 8px;
 }
 
@@ -99,8 +134,8 @@
 
 #preferences-btn .fw-avatar,
 #preferences-btn .fw-string-avatar {
-    width: 35px;
-    height: 35px;
+    width: var(--fw-icon-button);
+    height: var(--fw-icon-button);
 }
 
 #preferences-btn .fw-avatar:hover,
@@ -108,7 +143,51 @@
     opacity: 0.7;
 }
 
-#header-nav a:focus {
-    outline: 2px solid var(--cs-6-background-focus);
-    outline-offset: 2px;
+/* Site navigation drawer: plain white panel, close button in a light
+   circle at the top. */
+.fw-site-menu-drawer {
+    --fw-navigation-drawer-width: min(390px, calc(100vw - 2rem));
+}
+
+.fw-site-menu-drawer .fw-navigation-drawer-header {
+    border-block-end: 0;
+    background-color: var(--fw-surface);
+}
+
+.fw-site-menu-drawer .fw-navigation-drawer-close {
+    width: var(--fw-icon-button);
+    height: var(--fw-icon-button);
+    margin-inline-start: 0;
+    border: 0 none;
+    background-color: var(--fw-surface-2);
+    font-size: var(--fw-font-size-3xl);
+}
+
+.fw-site-menu-drawer .fw-navigation-drawer-close:hover {
+    background-color: var(--fw-surface-3);
+}
+
+.fw-site-menu-drawer .fw-navigation-drawer-content {
+    padding: 0;
+}
+
+@media (width <= 700px) {
+    .fw-header:not(.prelogin) > .fw-container {
+        gap: var(--fw-space-2);
+        padding: var(--fw-space-3) var(--fw-space-4);
+    }
+
+    .fw-site-menu-btn {
+        order: 3;
+        margin-inline-start: auto;
+    }
+
+    .fw-page-title {
+        font-size: var(--fw-font-size-xl);
+    }
+
+    .fw-header .fw-overview-menu-wrapper {
+        order: 4;
+        flex-basis: 100%;
+    }
 }

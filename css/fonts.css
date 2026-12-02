@@ -119,17 +119,6 @@ tr.fw-checkable.fw-checked > td:last-child::after {
     content: "\f0d9";
 }
 
-.fw-nav-item.active-menu-wrapper::after {
-    display: block;
-    font-family: "Font Awesome 7 Free", monospace;
-    font-weight: 900;
-    font-size: inherit;
-    text-rendering: auto;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-    content: "\f0d7";
-}
-
 .fw-icon-close::before,
 .fw-icon-help::before {
     display: inline-block;
