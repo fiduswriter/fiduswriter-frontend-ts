@@ -35,8 +35,8 @@ importers:
         specifier: ^3.1.3
         version: 3.1.3
       fwtoolkit:
-        specifier: ^1.0.0
-        version: 1.0.0(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
+        specifier: ^1.0.4
+        version: 1.0.4(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
       jszip:
         specifier: ^3.10.1
         version: 3.10.2
@@ -1690,9 +1690,6 @@ packages:
     resolution: {integrity: sha512-78/PXT1wlLLDgTzDs7sjq9hzz0vXD+zn+7wypEe4fXQxCmdmqfGsEPQxmiCSQI3ajFV91bVSsvNtrJRiW6nGng==}
     engines: {node: '>=10'}
 
-  fix-utf8@2.0.1:
-    resolution: {integrity: sha512-GI7cr+IcL8oAQhB7bmuEn2hPv2Uw7Jg/hKAcQ3f4V50FpyP5M7UKtdEgJVXu9rEuQmKKFUo+K/4ixMZMqPRIRA==}
-
   fix-utf8@2.0.3:
     resolution: {integrity: sha512-aazuGwZ0zg8TmJkeGbucffIqZW1KX64AC7t3qEJzpVRboYJ2Fz0O+ErimMXvXBblrT+JQDnIT2SEI/YyS4a8Rw==}
 
@@ -1710,6 +1707,17 @@ packages:
 
   fwtoolkit@1.0.0:
     resolution: {integrity: sha512-PaUxiVsTTw/vR8w71dhBrFCyO99m5L6pqFUSPfNTNm9+UN/h3SdDPiiUOnNdx494imm0ZmSKzAxMYZOpYL67YA==}
+    peerDependencies:
+      prosemirror-commands: ^1.7.0
+      prosemirror-gapcursor: ^1.4.1
+      prosemirror-history: ^1.4.0
+      prosemirror-keymap: ^1.2.0
+      prosemirror-model: ^1.23.0
+      prosemirror-state: ^1.4.0
+      prosemirror-view: ^1.37.0
+
+  fwtoolkit@1.0.4:
+    resolution: {integrity: sha512-zXYbWKGgZ/t/NQUOUUlEpgtng4JG4J+Qy1hPbC3NGDDUYad57KmPUPdHAXVrbkwFtRKcWYMfgWEatlWaiqtLcg==}
     peerDependencies:
       prosemirror-commands: ^1.7.0
       prosemirror-gapcursor: ^1.4.1
@@ -3086,7 +3094,7 @@ snapshots:
       fast-deep-equal: 3.1.3
       fast-xml-parser: 5.11.2
       fastdom: 1.0.12
-      fix-utf8: 2.0.1
+      fix-utf8: 2.0.3
       fwtoolkit: 1.0.0(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
       jszip: 3.10.2
       lingotweaker-wasm: 0.2.8
@@ -4401,8 +4409,6 @@ snapshots:
       locate-path: 6.0.0
       path-exists: 4.0.0
 
-  fix-utf8@2.0.1: {}
-
   fix-utf8@2.0.3: {}
 
   flat-cache@6.1.23:
@@ -4430,6 +4436,20 @@ snapshots:
       unicode-trie: 2.0.0
 
   fwtoolkit@1.0.0(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6):
+    dependencies:
+      diff-dom: 5.2.1
+      jszip: 3.10.2
+      prosemirror-commands: 1.7.2
+      prosemirror-gapcursor: 1.4.1
+      prosemirror-history: 1.5.1
+      prosemirror-keymap: 1.2.3
+      prosemirror-model: 1.25.12
+      prosemirror-state: 1.4.4
+      prosemirror-view: 1.42.6
+      simple-datatables: 10.3.0
+      w3c-keyname: 2.2.8
+
+  fwtoolkit@1.0.4(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6):
     dependencies:
       diff-dom: 5.2.1
       jszip: 3.10.2

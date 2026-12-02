@@ -1,6 +1,6 @@
 {
     "name": "@fiduswriter/frontend",
-    "version": "0.1.70",
+    "version": "0.1.72",
     "description": "Fidus Writer-specific shared utilities and UI chrome",
     "keywords": [
         "fiduswriter",
@@ -216,7 +216,7 @@
         "@fiduswriter/image-manager": "^0.1.31",
         "downloadjs": "^1.4.7",
         "fast-deep-equal": "^3.1.3",
-        "fwtoolkit": "^1.0.0",
+        "fwtoolkit": "^1.0.5",
         "jszip": "^3.10.1",
         "prosemirror-history": "^1.3.2",
         "prosemirror-keymap": "^1.2.2",
