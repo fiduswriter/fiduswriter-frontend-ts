@@ -538,6 +538,11 @@ export class ProfileDialog {
         const newLang = (
             this.dom.querySelector("#language") as HTMLSelectElement
         ).value
+        // The stored language the dialog was rendered with. Comparing against
+        // this rather than document.documentElement.lang keeps an untouched
+        // "Default language" (empty) selection from looking like a change,
+        // which would otherwise reload the page on every save.
+        const previousLang = this.user.language || ""
         const inlineReferences = (
             this.dom.querySelector("#inline-references") as HTMLInputElement
         ).checked
@@ -579,8 +584,7 @@ export class ProfileDialog {
                 return this.app.getConfiguration()
             })
             .then(() => {
-                const currentLang = document.documentElement.lang
-                languageChange = currentLang !== newLang
+                languageChange = newLang !== previousLang
                 if (languageChange) {
                     window.location.reload()
                     return

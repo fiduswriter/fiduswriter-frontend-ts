@@ -9,6 +9,7 @@ export interface User {
     emails: Email[]
     name?: string
     avatar?: string
+    language?: string | null
 }
 
 export interface Route {
