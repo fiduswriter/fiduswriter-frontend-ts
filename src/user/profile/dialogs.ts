@@ -9,7 +9,22 @@ import {
     deleteEmailDialogTemplate
 } from "./templates.js"
 
-export const changeAvatarDialog = (app: FrontendApp): void => {
+/**
+ * Sub-dialogs of the profile dialog.
+ *
+ * `refresh` redraws the profile UI after a successful change. When the dialog
+ * is hosted by a {@link ProfileDialog} it passes its own in-place re-render so
+ * the dialog (and the active tab) survives; hosts without a profile dialog fall
+ * back to re-selecting the current page.
+ */
+const pageRefresh = (app: FrontendApp, refresh?: () => void): (() => void) =>
+    refresh || (() => app.selectPage())
+
+export const changeAvatarDialog = (
+    app: FrontendApp,
+    refresh?: () => void
+): void => {
+    const redraw = pageRefresh(app, refresh)
     const buttons = [
         {
             text: gettext("Upload"),
@@ -31,7 +46,7 @@ export const changeAvatarDialog = (app: FrontendApp): void => {
                 })
                     .then(() => deactivateWait())
                     .then(() => app.getConfiguration())
-                    .then(() => app.selectPage())
+                    .then(() => redraw())
                     .catch(() => {
                         deactivateWait()
                         addAlert("error", gettext("Could not update profile avatar"))
@@ -71,26 +86,30 @@ export const changeAvatarDialog = (app: FrontendApp): void => {
     }
 }
 
-const deleteAvatar = (app: FrontendApp): void => {
+const deleteAvatar = (app: FrontendApp, refresh?: () => void): void => {
+    const redraw = pageRefresh(app, refresh)
     activateWait()
 
     app.apiConnectors.userProfile.avatarDelete()
         .then(() => deactivateWait())
         .then(() => app.getConfiguration())
-        .then(() => app.selectPage())
+        .then(() => redraw())
         .catch(() => {
             deactivateWait()
             addAlert("error", gettext("Could not delete avatar"))
         })
 }
 
-export const deleteAvatarDialog = (app: FrontendApp): void => {
+export const deleteAvatarDialog = (
+    app: FrontendApp,
+    refresh?: () => void
+): void => {
     const buttons = [
         {
             text: gettext("Delete"),
             classes: "fw-dark",
             click: () => {
-                deleteAvatar(app)
+                deleteAvatar(app, refresh)
                 dialog.close()
             }
         },
@@ -172,7 +191,11 @@ export const changePwdDialog = ({username, app}: {username: string; app: Fronten
     dialog.open()
 }
 
-export const addEmailDialog = (app: FrontendApp): void => {
+export const addEmailDialog = (
+    app: FrontendApp,
+    refresh?: () => void
+): void => {
+    const redraw = pageRefresh(app, refresh)
     const buttons = [
         {
             text: gettext("Submit"),
@@ -198,7 +221,7 @@ export const addEmailDialog = (app: FrontendApp): void => {
                             dialog.close()
                             return app
                                 .getConfiguration()
-                                .then(() => app.selectPage())
+                                .then(() => redraw())
                                 .then(() =>
                                     addAlert(
                                         "info",
@@ -228,8 +251,13 @@ export const addEmailDialog = (app: FrontendApp): void => {
     dialog.open()
 }
 
-export const deleteEmailDialog = (target: HTMLElement, app: FrontendApp): void => {
+export const deleteEmailDialog = (
+    target: HTMLElement,
+    app: FrontendApp,
+    refresh?: () => void
+): void => {
     const email = target.dataset.email
+    const redraw = pageRefresh(app, refresh)
 
     const buttons = [
         {
@@ -244,7 +272,7 @@ export const deleteEmailDialog = (target: HTMLElement, app: FrontendApp): void =
                         deactivateWait()
                     })
                     .then(() => app.getConfiguration())
-                    .then(() => app.selectPage())
+                    .then(() => redraw())
                     .then(() =>
                         addAlert("info", gettext("Email successfully deleted!"))
                     )
@@ -269,9 +297,14 @@ export const deleteEmailDialog = (target: HTMLElement, app: FrontendApp): void =
     dialog.open()
 }
 
-export const deleteSocialaccountDialog = (target: HTMLElement, app: FrontendApp): void => {
+export const deleteSocialaccountDialog = (
+    target: HTMLElement,
+    app: FrontendApp,
+    refresh?: () => void
+): void => {
     const socialaccount = Number.parseInt(target.dataset.socialaccount!)
     const provider = target.dataset.provider
+    const redraw = pageRefresh(app, refresh)
 
     const buttons = [
         {
@@ -286,7 +319,7 @@ export const deleteSocialaccountDialog = (target: HTMLElement, app: FrontendApp)
                         deactivateWait()
                     })
                     .then(() => app.getConfiguration())
-                    .then(() => app.selectPage())
+                    .then(() => redraw())
                     .then(() =>
                         addAlert(
                             "info",
@@ -314,11 +347,15 @@ export const deleteSocialaccountDialog = (target: HTMLElement, app: FrontendApp)
     dialog.open()
 }
 
-export const changePrimaryEmailDialog = (app: FrontendApp): void => {
+export const changePrimaryEmailDialog = (
+    app: FrontendApp,
+    refresh?: () => void
+): void => {
     const primEmailRadio = document.querySelector(
         ".primary-email-radio:checked"
     ) as HTMLInputElement
     const email = primEmailRadio.value
+    const redraw = pageRefresh(app, refresh)
     const buttons = [
         {
             text: gettext("Submit"),
@@ -332,7 +369,7 @@ export const changePrimaryEmailDialog = (app: FrontendApp): void => {
                         deactivateWait()
                         return app.getConfiguration()
                     })
-                    .then(() => app.selectPage())
+                    .then(() => redraw())
                     .then(() =>
                         addAlert("info", gettext("The primary email has been updated."))
                     )

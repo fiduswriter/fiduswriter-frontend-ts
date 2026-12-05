@@ -1,6 +1,9 @@
 import {describe, test, expect, beforeAll} from "@jest/globals"
 
-import {profileContents} from "../src/user/profile/templates.js"
+import {
+    profileBasicsTemplate,
+    profileEditorTemplate
+} from "../src/user/profile/templates.js"
 
 beforeAll(() => {
     ;(globalThis as Record<string, unknown>).gettext = (s: string) => s
@@ -17,16 +20,19 @@ const user = (preferences: Record<string, unknown>): Record<string, unknown> => 
     preferences
 })
 
-const renderCheckbox = (preferences: Record<string, unknown>, id: string) => {
+const renderEditorCheckbox = (
+    preferences: Record<string, unknown>,
+    id: string
+) => {
     const container = document.createElement("div")
-    container.innerHTML = profileContents(user(preferences), [])
+    container.innerHTML = profileEditorTemplate(user(preferences))
     return container.querySelector(`input#${id}`)
 }
 
-describe("profileContents editor preference checkboxes", () => {
+describe("profileEditorTemplate editor preference checkboxes", () => {
     test("renders the grammar-check-continuous checkbox", () => {
         const container = document.createElement("div")
-        container.innerHTML = profileContents(user({}), [])
+        container.innerHTML = profileEditorTemplate(user({}))
         const checkbox = container.querySelector("input#grammar-check-continuous")
         expect(checkbox).not.toBeNull()
         expect(checkbox?.getAttribute("type")).toBe("checkbox")
@@ -36,7 +42,7 @@ describe("profileContents editor preference checkboxes", () => {
     })
 
     test("grammar-check-continuous is checked when the preference is true", () => {
-        const checkbox = renderCheckbox(
+        const checkbox = renderEditorCheckbox(
             {grammar_check_continuous: true},
             "grammar-check-continuous"
         )
@@ -45,10 +51,12 @@ describe("profileContents editor preference checkboxes", () => {
 
     test("grammar-check-continuous is unchecked when the preference is absent or false", () => {
         expect(
-            renderCheckbox({}, "grammar-check-continuous")?.hasAttribute("checked")
+            renderEditorCheckbox({}, "grammar-check-continuous")?.hasAttribute(
+                "checked"
+            )
         ).toBe(false)
         expect(
-            renderCheckbox(
+            renderEditorCheckbox(
                 {grammar_check_continuous: false},
                 "grammar-check-continuous"
             )?.hasAttribute("checked")
@@ -57,9 +65,8 @@ describe("profileContents editor preference checkboxes", () => {
 
     test("still renders the inline-references and inline-math checkboxes", () => {
         const container = document.createElement("div")
-        container.innerHTML = profileContents(
-            user({inline_references: true, inline_math: false}),
-            []
+        container.innerHTML = profileEditorTemplate(
+            user({inline_references: true, inline_math: false})
         )
         expect(
             container
@@ -71,3 +78,35 @@ describe("profileContents editor preference checkboxes", () => {
         ).toBe(false)
     })
 })
+
+describe("profileBasicsTemplate identity fields and 2FA switch", () => {
+    test("renders username/first/last name fields with the current values", () => {
+        const container = document.createElement("div")
+        container.innerHTML = profileBasicsTemplate(user({}))
+        expect(
+            (container.querySelector("#username") as HTMLInputElement)?.value
+        ).toBe("johndoe")
+        expect(
+            (container.querySelector("#first_name") as HTMLInputElement)?.value
+        ).toBe("John")
+        expect(
+            (container.querySelector("#last_name") as HTMLInputElement)?.value
+        ).toBe("Doe")
+    })
+
+    test("renders the 2FA switch host when two-factor is enabled", () => {
+        const container = document.createElement("div")
+        container.innerHTML = profileBasicsTemplate(user({}), {
+            TWO_FACTOR_ENABLED: true
+        })
+        expect(container.querySelector("#two-factor-switch-host")).not.toBeNull()
+        expect(container.querySelector("#two-factor-status")).not.toBeNull()
+    })
+
+    test("omits the 2FA section when two-factor is not enabled", () => {
+        const container = document.createElement("div")
+        container.innerHTML = profileBasicsTemplate(user({}), {})
+        expect(container.querySelector("#two-factor-switch-host")).toBeNull()
+    })
+})
+

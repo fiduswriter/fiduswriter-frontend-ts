@@ -2,6 +2,7 @@ import {keyName} from "w3c-keyname"
 
 import {dropdownSelect, ensureCSS, NavigationDrawer, whenReady} from "fwtoolkit"
 import {siteMenuDrawerTemplate} from "./templates.js"
+import {ProfileDialog} from "../user/profile/dialog.js"
 import type {FrontendApp, MenuPlugins, NavItem, SiteMenuLike} from "../types.js"
 
 // Site navigation on overview pages (Design 5): a menu button in the header
@@ -171,9 +172,25 @@ export class SiteMenu implements SiteMenuLike {
             button,
             onChange: value => {
                 switch (value) {
-                    case "profile":
-                        this.app.goTo("/user/profile/")
+                    case "profile": {
+                        // The menu is constructed with either the App or a
+                        // config object depending on the page; both expose a
+                        // `config` (App) or are a config (which carries user +
+                        // profilePlugins) that the dialog needs.
+                        const appAny = this.app as any
+                        const config: FrontendApp =
+                            (appAny.user ? this.app : appAny.config) as FrontendApp
+                        const profileDialog = new ProfileDialog({
+                            app: config,
+                            user: config.user as any,
+                            socialaccount_providers:
+                                config.socialaccount_providers ?? [],
+                            profilePlugins:
+                                (config.profilePlugins as any) ?? []
+                        })
+                        profileDialog.open()
                         break
+                    }
                     case "contacts":
                         this.app.goTo("/user/contacts/")
                         break

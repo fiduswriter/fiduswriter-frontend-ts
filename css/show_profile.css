@@ -1,64 +1,126 @@
-#profile-avatar {
-    position: relative;
-    float: left;
-    width: 166px;
-    text-align: center;
-    padding-right: 46px;
-    box-sizing: border-box;
-}
+/* Profile configuration (Design 5: tab dialog). The button pane and the
+   "Delete account" / "Confirm" actions live in the dialog title bar
+   (fwtoolkit `buttonsTop`); these rules style the tab content. */
 
-#profile-avatar .fw-avatar,
-#profile-avatar .fw-string-avatar {
-    width: 100%;
-    height: auto;
-    font-size: 50px;
-}
-
-#profile-data {
-    float: left;
-    width: calc(100% - 166px);
-    max-width: 505px;
+#profile-tabs {
+    display: block;
 }
 
 .profile-data-row {
     position: relative;
-    padding-right: 21px;
+    max-width: 460px;
 }
 
 .profile-data-row + .profile-data-row {
-    margin-top: 12px;
+    margin-top: 14px;
+}
+
+.profile-data-row .form-label {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--fw-text-secondary);
+    font-size: var(--fw-font-size-sm);
 }
 
 .profile-data-row select {
-    width: calc(100% - 21px);
-    color: var(--cs-white-text);
+    width: 100%;
+    color: var(--fw-text-primary);
     background-color: var(--input-background-color);
     appearance: none;
 }
 
 .profile-data-row .fw-select-arrow {
     position: absolute;
-    top: 28px;
-    right: 37px;
+    top: 36px;
+    right: 16px;
     pointer-events: none;
 }
 
-#fw-edit-profile-pwd {
-    position: absolute;
-    right: 0;
-    top: 30px;
+/* Password row: disabled display value plus a circular action button that
+   opens the change-password dialog (the green check affordance in Design 5). */
+.profile-password-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.profile-password-row .fw-floating-field {
+    flex: 1 1 auto;
+}
+
+.fw-profile-action-btn {
+    flex: 0 0 auto;
+    display: inline-grid;
+    place-items: center;
+    width: var(--fw-hit-area, 44px);
+    height: var(--fw-hit-area, 44px);
+    padding: 0;
+    border: 0 none;
+    border-radius: var(--fw-radius-circle, 50%);
+    background-color: var(--fw-brand);
+    color: var(--fw-text-on-brand, #fff);
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.fw-profile-action-btn:hover {
+    background-color: var(--fw-brand-hover);
+}
+
+.fw-profile-action-btn:focus-visible {
+    outline: 2px solid var(--fw-focus);
+    outline-offset: 2px;
+}
+
+/* Two-factor switch row */
+.profile-switch-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.profile-switch-row .form-label {
+    margin: 0;
+    color: var(--fw-text-primary);
+    font-size: var(--fw-font-size-md);
+}
+
+#two-factor-status {
+    color: var(--fw-text-secondary);
+    font-size: var(--fw-font-size-sm);
+}
+
+#profile-avatar {
+    position: relative;
+    width: 200px;
+    text-align: center;
+}
+
+#profile-avatar .fw-avatar,
+#profile-avatar .fw-string-avatar {
+    width: 100%;
+    height: auto;
+    font-size: 60px;
+    border-radius: var(--fw-radius-lg);
 }
 
 #avatar-pulldown-wrapper {
-    margin-top: 23px;
+    margin-top: 16px;
 }
 
 #edit-avatar-btn {
-    color: var(--cs-4-text);
+    color: var(--fw-accent);
+    cursor: pointer;
 }
 
 #edit-avatar-btn:hover {
     text-decoration: underline;
+}
+
+.profile-email-table,
+.profile-social-accounts-table {
+    width: 100%;
 }
 
 .profile-email-action {
@@ -69,12 +131,18 @@
     border-bottom: 0 none;
 }
 
+.profile-email-table .delete-email,
+.profile-social-accounts-table .delete-socialaccount {
+    color: var(--fw-accent);
+    cursor: pointer;
+}
+
 .inline-editor-hint {
-    font-size: 0.8em;
-    color: var(--cs-light-text-secondary, #6e6e6e);
+    font-size: var(--fw-font-size-sm);
+    color: var(--fw-text-secondary);
     margin: 0 0 8px;
     padding-left: 12px;
-    line-height: 1.5;
+    line-height: var(--fw-line-height-base);
 }
 
 ul.inline-editor-hint {
@@ -83,12 +151,15 @@ ul.inline-editor-hint {
     margin-bottom: 12px;
 }
 
-#profile-submit-wrapper {
-    margin-top: 36px;
-    text-align: right;
-    padding-right: 21px;
+.profile-editor-settings {
+    display: block;
 }
 
-div.profile-editor-settings {
-    font-size: 1.5em;
+.checkable-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 6px;
+    cursor: pointer;
+    font-weight: var(--fw-font-weight-medium);
 }

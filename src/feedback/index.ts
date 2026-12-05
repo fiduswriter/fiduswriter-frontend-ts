@@ -43,14 +43,21 @@ export class FeedbackTab {
         )
 
         // Design 5: on overview pages the feedback opener is a blue circle
-        // button in the header, left of the user preferences.
+        // button in the header, left of the user preferences. The login page
+        // has no header, so the circle is placed fixed in the top right corner.
         const userPreferences = document.querySelector(
             ".fw-header:not(.prelogin) #user-preferences"
         )
+        const loginPage = document.querySelector(".fw-login-page")
 
         if (userPreferences) {
             userPreferences.insertAdjacentHTML(
                 "beforebegin",
+                `<button type="button" class="feedback-btn feedback-open" aria-label="${gettext("Technical support")}" title="${gettext("Technical support")}"></button>`
+            )
+        } else if (loginPage) {
+            loginPage.insertAdjacentHTML(
+                "beforeend",
                 `<button type="button" class="feedback-btn feedback-open" aria-label="${gettext("Technical support")}" title="${gettext("Technical support")}"></button>`
             )
         } else {

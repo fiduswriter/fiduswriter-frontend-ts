@@ -161,6 +161,7 @@ export class App {
         this.config.goTo = (url: string) => this.goTo(url)
         this.config.menuPlugins = this.menuPlugins
         this.config.documentsOverviewPlugins = this.documentsOverviewPlugins
+        this.config.profilePlugins = this.profilePlugins
         this.config.apiConnectors = this.apiConnectors
 
         this.routes = {

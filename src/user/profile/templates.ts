@@ -68,237 +68,236 @@ export const changePwdDialogTemplate = ({username}: {username: string}): string 
         <tr><td><span id="fw-password-change-error" class="fw-warning"></span></td></tr>
     </tbody></table>`
 
-export const profileContents = (
+/** "Basics" tab: name fields, password action, 2FA and E2EE passphrase. */
+export const profileBasicsTemplate = (
     user: Record<string, any>,
-    socialaccount_providers: Array<Record<string, unknown>>,
-    settings: Record<string, unknown> = {},
-    pluginTemplates: string[] = []
+    settings: Record<string, unknown> = {}
 ): string =>
-    `<div id="profile-wrapper" class="fw-clearfix fw-dialog ui-dialog-fullpage">
-        <div id="profile-avatar">
-            ${avatarTemplate({user})}
-            <div id="avatar-pulldown-wrapper">
-                <span id="edit-avatar-btn" class="fw-link-text">
-                    ${gettext("Edit profile picture")}
-                </span>
-                <select id="edit-avatar-pulldown">
-                    <option value="change">${gettext("Change picture")}</option>
-                    ${user.avatar ? `<option value="delete">${gettext("Delete picture")}</option>` : ""}
-                </select>
+    `<form>
+        <div class="profile-data-row">
+            <div class="fw-floating-field">
+                <label for="username">${gettext("Username")}</label>
+                <input type="text" name="username" id="username" placeholder=" " autocomplete="username" value="${escapeText(user.username)}" />
             </div>
         </div>
-        <div id="profile-data">
-            <form>
-                <div class="profile-data-row">
-                    <label class="form-label">${gettext("Username")}</label>
-                    <input type="text" name="username" id="username" autocomplete="username" value="${escapeText(user.username)}" />
-                </div>
-                <div class="profile-data-row">
-                    <label class="form-label">${gettext("First name")}</label>
-                    <input type="text" name="firstname" id="first_name" autocomplete="given-name" value="${escapeText(user.first_name)}" />
-                </div>
-                <div class="profile-data-row">
-                    <label class="form-label">${gettext("Last name")}</label>
-                    <input type="text" name="lastname" id="last_name" autocomplete="family-name" value="${escapeText(user.last_name)}" />
-                </div>
-                <div class="profile-data-row">
-                    <label class="form-label">${gettext("Password")}</label>
-                    <input type="password" value="******" autocomplete="new-password" readonly disabled />
-                    <span id="fw-edit-profile-pwd" class="fw-link-text"><i class="fa fa-pencil-alt"></i></span>
-                </div>
-            </form>
-            ${
-                settings.TWO_FACTOR_ENABLED
-                    ? `<div class="profile-data-row">
-                <label class="form-label">${gettext("Two-Factor Authentication")}</label>
-                <div id="two-factor-status">
-                    <span id="two-factor-enabled-status" style="display: none;">
-                        <i class="fa fa-check"></i>
-                        ${gettext("Enabled")}
-                    </span>
-                    <span id="two-factor-disabled-status" style="display: none;">
-                        <i class="fa fa-times"></i>
-                        ${gettext("Disabled")}
-                    </span>
-                </div>
-                <span id="setup-two-factor" class="fw-link-text" style="display: none;">
-                    <i class="fa fa-shield-alt"></i>
-                    ${gettext("Enable 2FA")}
-                </span>
-                <span id="disable-two-factor" class="fw-link-text" style="display: none;">
-                    <i class="fa fa-shield-alt"></i>
-                    ${gettext("Disable 2FA")}
-                </span>
-            </div>`
-                    : ""
-            }
-            ${
-                settings.E2EE_MODE && settings.E2EE_MODE !== "disabled"
-                    ? `<div class="profile-data-row">
-                <label class="form-label">${gettext("End-to-End Encryption")}</label>
-                <div id="e2ee-passphrase-status">
-                    <span id="e2ee-passphrase-enabled-status" style="display: none;">
-                        <i class="fa fa-check"></i>
-                        ${gettext("Personal passphrase set up")}
-                    </span>
-                    <span id="e2ee-passphrase-disabled-status" style="display: none;">
-                        <i class="fa fa-times"></i>
-                        ${gettext("Not set up")}
-                    </span>
-                </div>
-                <span id="setup-e2ee-passphrase" class="fw-link-text" style="display: none;">
-                    <i class="fa fa-lock"></i>
-                    ${gettext("Set up encryption passphrase")}
-                </span>
-                <span id="change-e2ee-passphrase" class="fw-link-text" style="display: none;">
-                    <i class="fa fa-pencil-alt"></i>
-                    ${gettext("Change passphrase")}
-                </span>
-                <span id="recover-e2ee-passphrase" class="fw-link-text" style="display: none;">
-                    <i class="fa fa-key"></i>
-                    ${gettext("Recover with recovery key")}
-                </span>
-            </div>`
-                    : ""
-            }
-            <div class="profile-data-row">
-                <table class="fw-data-table profile-email-table">
-                    <thead class="fw-data-table-header">
-                        <tr>
-                            <th>${gettext("Email")}</th>
-                            <th>${gettext("Primary address")}</th>
-                            <th>${gettext("Verified")}</th>
-                            <th>&nbsp;&nbsp;&nbsp;&nbsp;</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        ${(user.emails as Array<Record<string, unknown>>)
-                            .map(
-                                (email: any) => `<tr${email.primary ? ' class="primary-email-tr"' : ""}>
-                                    <td class="emailaddress">${email.address}</td>
-                                    <td>
-                                        ${
-                                            email.verified
-                                                ? `<input type="radio" class="primary-email-radio" value="${email.address}"
-                                                    name="primaryemail"${email.primary ? " checked" : ""} />`
-                                                : ""
-                                        }
-                                    </td>
-                                    <td>
-                                        ${email.verified ? '<i class="fa fa-check"></i>' : ""}
-                                    </td>
-                                    <td class="profile-email-action">
-                                        ${
-                                            email.primary
-                                                ? "&nbsp;"
-                                                : `<span class="delete-email fw-link-text" data-email="${email.address}">` +
-                                                  '<i class="fa fa-trash-alt"></i>' +
-                                                  "</span>"
-                                        }
-                                    </td>
-                                </tr>`
-                            )
-                            .join("")}
-                        <tr>
-                            <td colspan="3"></td>
-                            <td class="profile-email-action">
-                                <span class="fw-link-text" id="add-profile-email">
-                                    <i class="fa fa-plus-circle"></i>
-                                </span>
-                            </td>
-                        </tr>
-                    </tbody>
-                </table>
+        <div class="profile-data-row">
+            <div class="fw-floating-field">
+                <label for="first_name">${gettext("First name")}</label>
+                <input type="text" name="firstname" id="first_name" placeholder=" " autocomplete="given-name" value="${escapeText(user.first_name)}" />
             </div>
-            <div class="profile-data-row">
-                <label class="form-label">${gettext("Language")}</label>
-                <select name="language" id="language" class="entry-form dk fw-button fw-large">
-                <option value="">${gettext("Default language")}</option>
-                ${((settings.LANGUAGES as Array<[string, string]>) || [])
-                    .map(
-                        ([code, _name]) =>
-                            `<option value="${code}" ${user.language === code ? "selected" : ""}>${langName(code)}</option>`
-                    )
-                    .join("")}
-                </select>
-                <div class="fw-select-arrow fa fa-caret-down"></div>
+        </div>
+        <div class="profile-data-row">
+            <div class="fw-floating-field">
+                <label for="last_name">${gettext("Last name")}</label>
+                <input type="text" name="lastname" id="last_name" placeholder=" " autocomplete="family-name" value="${escapeText(user.last_name)}" />
             </div>
-            <div class="profile-data-row">
-                <label class="form-label">${gettext("Editor")}</label>
-                <div class="profile-editor-settings">
-                    <label class="checkable-label">
-                        <input type="checkbox" id="inline-references" ${user.preferences?.inline_references ? "checked" : ""} />
-                        ${gettext("Enable inline reference typing (@)")}
-                    </label>
-                    <p class="inline-editor-hint">${gettext("Type @ in the editor to insert a citation or cross-reference:")}</p>
-                    <ul class="inline-editor-hint">
-                        <li>${gettext("Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual citation: @@entry_key. Multiple sources: @key1;key2")}</li>
-                        <li>${gettext("Cross-reference: @#target-id")}</li>
-                    </ul>
-                    <label class="checkable-label">
-                        <input type="checkbox" id="inline-math" ${user.preferences?.inline_math ? "checked" : ""} />
-                        ${gettext("Enable inline math typing ($)")}
-                    </label>
-                    <p class="inline-editor-hint">${gettext("Type $ in the editor followed by LaTeX math to insert an equation inline, e.g. $x^2. Press Enter or Tab to confirm.")}</p>
-                    <label class="checkable-label">
-                        <input type="checkbox" id="grammar-check-continuous" ${user.preferences?.grammar_check_continuous ? "checked" : ""} />
-                        ${gettext("Continuous spell and grammar checking")}
-                    </label>
-                    <p class="inline-editor-hint">${gettext("Check spelling and grammar while typing with the built-in LingoTweaker checker. It runs entirely in your browser; no external server is needed.")}</p>
+        </div>
+        <div class="profile-data-row profile-password-row">
+            <div class="fw-floating-field">
+                <label for="profile-password-display">${gettext("Password")}</label>
+                <input type="password" id="profile-password-display" value="******" autocomplete="new-password" readonly disabled />
+            </div>
+            <button type="button" id="fw-edit-profile-pwd" class="fw-profile-action-btn" title="${gettext("Change password")}" aria-label="${gettext("Change password")}">
+                <i class="fa fa-check"></i>
+            </button>
+        </div>
+    </form>
+    ${
+        settings.TWO_FACTOR_ENABLED
+            ? `<div class="profile-data-row profile-switch-row">
+            <span class="form-label">${gettext("Two-Factor Authentication")}</span>
+            <div id="two-factor-status">
+                <span id="two-factor-enabled-status" style="display: none;">
+                    <i class="fa fa-check"></i>
+                    ${gettext("Enabled")}
+                </span>
+                <span id="two-factor-disabled-status" style="display: none;">
+                    <i class="fa fa-times"></i>
+                    ${gettext("Disabled")}
+                </span>
+            </div>
+            <div id="two-factor-switch-host"></div>
+        </div>`
+            : ""
+    }
+    ${
+        settings.E2EE_MODE && settings.E2EE_MODE !== "disabled"
+            ? `<div class="profile-data-row">
+            <span class="form-label">${gettext("End-to-End Encryption")}</span>
+            <div id="e2ee-passphrase-status">
+                <span id="e2ee-passphrase-enabled-status" style="display: none;">
+                    <i class="fa fa-check"></i>
+                    ${gettext("Personal passphrase set up")}
+                </span>
+                <span id="e2ee-passphrase-disabled-status" style="display: none;">
+                    <i class="fa fa-times"></i>
+                    ${gettext("Not set up")}
+                </span>
+            </div>
+            <span id="setup-e2ee-passphrase" class="fw-link-text" style="display: none;">
+                <i class="fa fa-lock"></i>
+                ${gettext("Set up encryption passphrase")}
+            </span>
+            <span id="change-e2ee-passphrase" class="fw-link-text" style="display: none;">
+                <i class="fa fa-pencil-alt"></i>
+                ${gettext("Change passphrase")}
+            </span>
+            <span id="recover-e2ee-passphrase" class="fw-link-text" style="display: none;">
+                <i class="fa fa-key"></i>
+                ${gettext("Recover with recovery key")}
+            </span>
+        </div>`
+            : ""
+    }`
 
-                </div>
-            </div>
-            ${
-                socialaccount_providers.length
-                    ? `<div class="profile-data-row">
-                        <table class="fw-data-table profile-social-accounts-table">
-                            <thead class="fw-data-table-header">
-                                <tr>
-                                    <th>${gettext("Social Account Provider")}</th>
-                                    <th>${gettext("Username")}</th>
-                                    <th>&nbsp;&nbsp;&nbsp;&nbsp;</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                ${socialaccount_providers
-                                    .map((provider: any) => {
-                                        const account =
-                                            user.socialaccounts.find(
-                                                (saccount: any) =>
-                                                    saccount.provider ===
-                                                    provider.id
-                                            )
-                                        if (account) {
-                                            return `<tr>
-                                                    <td>${escapeText(provider.name)}</td>
-                                                    <td>${escapeText(account.name)}</td>
-                                                    <td>
-                                                        <span class="delete-socialaccount fw-link-text" data-socialaccount="${account.id}" data-provider="${escapeText(provider.name)}">
-                                                        <i class="fa fa-trash-alt"></i>
-                                                        </span>
-                                                    </td>
-                                                </tr>`
-                                        } else {
-                                            return `<tr>
-                                                    <td>${escapeText(provider.name)}</td>
-                                                    <td>&nbsp;</td>
-                                                    <td><a href="${provider.login_url}?process=connect">${gettext("Connect")}</a></td>
-                                                </tr>`
-                                        }
-                                    })
-                                    .join("")}
-                            </tbody>
-                        </table>
-                    </div>`
-                    : ""
-            }
-            ${pluginTemplates.join("")}
-            <div id="profile-submit-wrapper">
-                <span id="submit-profile" class="fw-button fw-dark">
-                    ${gettext("Submit")}
-                </span>
-                <span id="delete-account" data-username="${user.username}" class="fw-button fw-orange">
-                    ${gettext("Delete account")}
-                </span>
-            </div>
+/** "Profile image" tab. */
+export const profileAvatarTemplate = (user: Record<string, any>): string =>
+    `<div id="profile-avatar">
+        ${avatarTemplate({user})}
+        <div id="avatar-pulldown-wrapper">
+            <span id="edit-avatar-btn" class="fw-link-text">
+                ${gettext("Edit profile picture")}
+            </span>
+            <select id="edit-avatar-pulldown">
+                <option value="change">${gettext("Change picture")}</option>
+                ${user.avatar ? `<option value="delete">${gettext("Delete picture")}</option>` : ""}
+            </select>
+        </div>
     </div>`
+
+/** "E-mail address" tab. */
+export const profileEmailsTemplate = (user: Record<string, any>): string =>
+    `<table class="fw-data-table profile-email-table">
+        <thead class="fw-data-table-header">
+            <tr>
+                <th>${gettext("Email")}</th>
+                <th>${gettext("Primary address")}</th>
+                <th>${gettext("Verified")}</th>
+                <th>&nbsp;&nbsp;&nbsp;&nbsp;</th>
+            </tr>
+        </thead>
+        <tbody>
+            ${(user.emails as Array<Record<string, unknown>>)
+                .map(
+                    (email: any) => `<tr${email.primary ? ' class="primary-email-tr"' : ""}>
+                        <td class="emailaddress">${email.address}</td>
+                        <td>
+                            ${
+                                email.verified
+                                    ? `<input type="radio" class="primary-email-radio" value="${email.address}"
+                                        name="primaryemail"${email.primary ? " checked" : ""} />`
+                                    : ""
+                            }
+                        </td>
+                        <td>
+                            ${email.verified ? '<i class="fa fa-check"></i>' : ""}
+                        </td>
+                        <td class="profile-email-action">
+                            ${
+                                email.primary
+                                    ? "&nbsp;"
+                                    : `<span class="delete-email fw-link-text" data-email="${email.address}">` +
+                                      '<i class="fa fa-trash-alt"></i>' +
+                                      "</span>"
+                            }
+                        </td>
+                    </tr>`
+                )
+                .join("")}
+            <tr>
+                <td colspan="3"></td>
+                <td class="profile-email-action">
+                    <span class="fw-link-text" id="add-profile-email">
+                        <i class="fa fa-plus-circle"></i>
+                    </span>
+                </td>
+            </tr>
+        </tbody>
+    </table>`
+
+/** "Language" tab. */
+export const profileLanguageTemplate = (
+    user: Record<string, any>,
+    settings: Record<string, unknown> = {}
+): string =>
+    `<div class="profile-data-row">
+        <label class="form-label" for="language">${gettext("Language")}</label>
+        <select name="language" id="language" class="entry-form dk fw-button fw-large">
+        <option value="">${gettext("Default language")}</option>
+        ${((settings.LANGUAGES as Array<[string, string]>) || [])
+            .map(
+                ([code, _name]) =>
+                    `<option value="${code}" ${user.language === code ? "selected" : ""}>${langName(code)}</option>`
+            )
+            .join("")}
+        </select>
+    </div>`
+
+/** "Editor" tab. */
+export const profileEditorTemplate = (user: Record<string, any>): string =>
+    `<div class="profile-editor-settings">
+        <label class="checkable-label">
+            <input type="checkbox" id="inline-references" ${user.preferences?.inline_references ? "checked" : ""} />
+            ${gettext("Enable inline reference typing (@)")}
+        </label>
+        <p class="inline-editor-hint">${gettext("Type @ in the editor to insert a citation or cross-reference:")}</p>
+        <ul class="inline-editor-hint">
+            <li>${gettext("Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual citation: @@entry_key. Multiple sources: @key1;key2")}</li>
+            <li>${gettext("Cross-reference: @#target-id")}</li>
+        </ul>
+        <label class="checkable-label">
+            <input type="checkbox" id="inline-math" ${user.preferences?.inline_math ? "checked" : ""} />
+            ${gettext("Enable inline math typing ($)")}
+        </label>
+        <p class="inline-editor-hint">${gettext("Type $ in the editor followed by LaTeX math to insert an equation inline, e.g. $x^2. Press Enter or Tab to confirm.")}</p>
+        <label class="checkable-label">
+            <input type="checkbox" id="grammar-check-continuous" ${user.preferences?.grammar_check_continuous ? "checked" : ""} />
+            ${gettext("Continuous spell and grammar checking")}
+        </label>
+        <p class="inline-editor-hint">${gettext("Check spelling and grammar while typing with the built-in LingoTweaker checker. It runs entirely in your browser; no external server is needed.")}</p>
+    </div>`
+
+/** "Social account providers" tab. */
+export const profileSocialAccountsTemplate = (
+    user: Record<string, any>,
+    socialaccount_providers: Array<Record<string, unknown>>
+): string =>
+    `<table class="fw-data-table profile-social-accounts-table">
+        <thead class="fw-data-table-header">
+            <tr>
+                <th>${gettext("Social Account Provider")}</th>
+                <th>${gettext("Username")}</th>
+                <th>&nbsp;&nbsp;&nbsp;&nbsp;</th>
+            </tr>
+        </thead>
+        <tbody>
+            ${socialaccount_providers
+                .map((provider: any) => {
+                    const account = user.socialaccounts.find(
+                        (saccount: any) => saccount.provider === provider.id
+                    )
+                    if (account) {
+                        return `<tr>
+                                <td>${escapeText(provider.name)}</td>
+                                <td>${escapeText(account.name)}</td>
+                                <td>
+                                    <span class="delete-socialaccount fw-link-text" data-socialaccount="${account.id}" data-provider="${escapeText(provider.name)}">
+                                    <i class="fa fa-trash-alt"></i>
+                                    </span>
+                                </td>
+                            </tr>`
+                    } else {
+                        return `<tr>
+                                <td>${escapeText(provider.name)}</td>
+                                <td>&nbsp;</td>
+                                <td><a href="${provider.login_url}?process=connect">${gettext("Connect")}</a></td>
+                            </tr>`
+                    }
+                })
+                .join("")}
+        </tbody>
+    </table>`
+
+/** Tab containing plugin-provided profile content. */
+export const profilePluginTemplate = (pluginTemplates: string[]): string =>
+    pluginTemplates.join("")
