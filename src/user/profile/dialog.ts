@@ -312,10 +312,12 @@ export class ProfileDialog {
         this.updateUserData()
         this.dom.innerHTML = this.dialogTabs.render()
         const tabsEl = this.dom.querySelector("#profile-tabs") as HTMLElement
+        // bind() shows the first tab, and its onShow callback would overwrite
+        // activeTab before it can be restored — capture it first, then show it
+        // unconditionally (0 is a valid tab index).
+        const previousTab = this.activeTab
         this.dialogTabs.bind(tabsEl)
-        if (this.activeTab) {
-            this.dialogTabs.showTab(this.activeTab, tabsEl)
-        }
+        this.dialogTabs.showTab(previousTab, tabsEl)
         initFloatingLabels(this.dom)
         this.postRenderHandlers.forEach(handler => handler())
     }
