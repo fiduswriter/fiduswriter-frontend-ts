@@ -196,7 +196,7 @@ export class ProfileDialog {
         const dialog = new Dialog({
             id: "profile-dialog",
             title: gettext("Configure profile"),
-            width: 720,
+            width: 820,
             scroll: true,
             buttonsTop: true,
             body: this.dialogTabs.render(),

@@ -222,15 +222,18 @@ export const profileLanguageTemplate = (
 ): string =>
     `<div class="profile-data-row">
         <label class="form-label" for="language">${gettext("Language")}</label>
-        <select name="language" id="language" class="entry-form dk fw-button fw-large">
-        <option value="">${gettext("Default language")}</option>
-        ${((settings.LANGUAGES as Array<[string, string]>) || [])
-            .map(
-                ([code, _name]) =>
-                    `<option value="${code}" ${user.language === code ? "selected" : ""}>${langName(code)}</option>`
-            )
-            .join("")}
-        </select>
+        <div class="fw-select-container">
+            <select name="language" id="language" class="entry-form dk fw-button fw-large">
+            <option value="">${gettext("Default language")}</option>
+            ${((settings.LANGUAGES as Array<[string, string]>) || [])
+                .map(
+                    ([code, _name]) =>
+                        `<option value="${code}" ${user.language === code ? "selected" : ""}>${langName(code)}</option>`
+                )
+                .join("")}
+            </select>
+            <span class="fw-select-arrow"><i class="fa fa-caret-down"></i></span>
+        </div>
     </div>`
 
 /** "Editor" tab. */

@@ -14,20 +14,20 @@ importers:
   .:
     dependencies:
       '@fiduswriter/bibliography-manager':
-        specifier: ^0.1.39
-        version: 0.1.39(@pdfme/pdf-lib@6.2.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
+        specifier: file:../fiduswriter-bibliography-manager-ts
+        version: file:../fiduswriter-bibliography-manager-ts(@pdfme/pdf-lib@6.2.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
       '@fiduswriter/document':
-        specifier: ^0.3.43
-        version: 0.3.43(@pdfme/pdf-lib@6.2.2)
+        specifier: file:../fiduswriter-document-ts
+        version: file:../fiduswriter-document-ts(@pdfme/pdf-lib@6.2.2)
       '@fiduswriter/document-template-editor':
-        specifier: ^0.1.24
-        version: 0.1.24(@pdfme/pdf-lib@6.2.2)
+        specifier: file:../fiduswriter-document-template-editor-ts
+        version: file:../fiduswriter-document-template-editor-ts(@pdfme/pdf-lib@6.2.2)
       '@fiduswriter/editor':
-        specifier: ^0.2.52
-        version: 0.2.52(@pdfme/pdf-lib@6.2.2)
+        specifier: file:../fiduswriter-editor-ts
+        version: file:../fiduswriter-editor-ts(@pdfme/pdf-lib@6.2.2)
       '@fiduswriter/image-manager':
-        specifier: ^0.1.31
-        version: 0.1.31(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
+        specifier: file:../fiduswriter-image-manager-ts
+        version: file:../fiduswriter-image-manager-ts(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
       downloadjs:
         specifier: ^1.4.7
         version: 1.4.7
@@ -35,8 +35,8 @@ importers:
         specifier: ^3.1.3
         version: 3.1.3
       fwtoolkit:
-        specifier: ^1.0.12
-        version: 1.0.12(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
+        specifier: file:../fwtoolkit
+        version: file:../fwtoolkit(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
       jszip:
         specifier: ^3.10.1
         version: 3.10.2
@@ -382,20 +382,20 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@fiduswriter/bibliography-manager@0.1.39':
-    resolution: {integrity: sha512-QXV+3F4RZiW835DI10iD26g14x/r2HEG2fGEfftSBywy/egB9Y3ZMyI1fL9mUEEjXC/GJgleF6LXW+5rxLEvUg==}
+  '@fiduswriter/bibliography-manager@file:../fiduswriter-bibliography-manager-ts':
+    resolution: {directory: ../fiduswriter-bibliography-manager-ts, type: directory}
 
-  '@fiduswriter/document-template-editor@0.1.24':
-    resolution: {integrity: sha512-7Mn4wLuSPXY6B4h/ouZvqOaiR1bKROzAn41o8bXR4hsVSns/dHSqPRc8rjfgPX8Ac1D5BmdPvfUE4icIUKcp+A==}
+  '@fiduswriter/document-template-editor@file:../fiduswriter-document-template-editor-ts':
+    resolution: {directory: ../fiduswriter-document-template-editor-ts, type: directory}
 
-  '@fiduswriter/document@0.3.43':
-    resolution: {integrity: sha512-NcWkS2K4zcFMNyhC/AKcS0+saYnw+GWtSLCpxJ4y2ZxNEVt4oUcGueCi86mDr2yJU+xfxqI9XW2H26F0V8N1Mg==}
+  '@fiduswriter/document@file:../fiduswriter-document-ts':
+    resolution: {directory: ../fiduswriter-document-ts, type: directory}
 
-  '@fiduswriter/editor@0.2.52':
-    resolution: {integrity: sha512-cw3LSxhLObZZ+rFo+PyYnECOiZ+Q8AseZcqPGmXaFyvVviwYfGqURKjfWd/HkdohaNvI8nNQDxppgRRFjyBOFQ==}
+  '@fiduswriter/editor@file:../fiduswriter-editor-ts':
+    resolution: {directory: ../fiduswriter-editor-ts, type: directory}
 
-  '@fiduswriter/image-manager@0.1.31':
-    resolution: {integrity: sha512-JhAJlB8y9EX6NItO+VRTxRaaGHXgT9IH/GM1+kcnjTSon7euXGuaQ6/XcXV/rsHQoGid/cMe8GjBeBn4arrb0A==}
+  '@fiduswriter/image-manager@file:../fiduswriter-image-manager-ts':
+    resolution: {directory: ../fiduswriter-image-manager-ts, type: directory}
 
   '@fortawesome/fontawesome-free@7.3.1':
     resolution: {integrity: sha512-wmglKKPDIkgV3aWlZzWECCPoGIkYCulzBwxG9+w7rc5BGapZ6cPMpoPOT8k36J0Ni7PPX6c/rsoMWfS4d1MUMg==}
@@ -1705,8 +1705,8 @@ packages:
   fontkit@2.0.4:
     resolution: {integrity: sha512-syetQadaUEDNdxdugga9CpEYVaQIxOwk7GlwZWWZ19//qW4zE5bknOKeMBDYAASwnpaSHKJITRLMF9m1fp3s6g==}
 
-  fwtoolkit@1.0.12:
-    resolution: {integrity: sha512-xBE+21ilzockO8m4h2258hx/wk/5vxwABS8NutjGdBQ1nGi5ak6I8jtYyLsHTVcdIcpdlDqvR495SJFwbbOXOw==}
+  fwtoolkit@file:../fwtoolkit:
+    resolution: {directory: ../fwtoolkit, type: directory}
     peerDependencies:
       prosemirror-commands: ^1.7.0
       prosemirror-gapcursor: ^1.4.1
@@ -2174,8 +2174,11 @@ packages:
   pages-to-pdf@0.4.1:
     resolution: {integrity: sha512-Y91uRab9lJNzw9M89QPzX6pd/ITG9MGSMx7RCA9cY7l3SM3oh5Tj9i8XTrIBxUyffiHFWVcsz+W6MotuwMwqBA==}
 
-  paginate-for-print@1.1.3:
-    resolution: {integrity: sha512-7t8M9v4KtisLIW0860f11A0VgdVByli45qcdey8ckFmZA2W/wwVKRcrVRQobWBpX2YoQoesEIf0x0gy21ja9yQ==}
+  pages-to-pdf@file:../../pagination/pages-to-pdf:
+    resolution: {directory: ../../pagination/pages-to-pdf, type: directory}
+
+  paginate-for-print@file:../../pagination/paginate-for-print:
+    resolution: {directory: ../../pagination/paginate-for-print, type: directory}
 
   pako@0.2.9:
     resolution: {integrity: sha512-NUcwaKxUxWrZLpDG+z/xZaCgQITkA/Dv4V/T6bw7VON6l1Xz/VnrBqrYjZQ12TamKHzITTfOEIYUj48y2KXImA==}
@@ -2994,12 +2997,12 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@fiduswriter/bibliography-manager@0.1.39(@pdfme/pdf-lib@6.2.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)':
+  '@fiduswriter/bibliography-manager@file:../fiduswriter-bibliography-manager-ts(@pdfme/pdf-lib@6.2.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)':
     dependencies:
-      '@fiduswriter/document': 0.3.43(@pdfme/pdf-lib@6.2.2)
+      '@fiduswriter/document': file:../fiduswriter-document-ts(@pdfme/pdf-lib@6.2.2)
       bibliojson: 4.1.0
       fix-utf8: 2.0.3
-      fwtoolkit: 1.0.12(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
+      fwtoolkit: file:../fwtoolkit(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
       prosemirror-commands: 1.7.2
       prosemirror-model: 1.25.12
       simple-datatables: 10.3.0
@@ -3011,12 +3014,12 @@ snapshots:
       - prosemirror-state
       - prosemirror-view
 
-  '@fiduswriter/document-template-editor@0.1.24(@pdfme/pdf-lib@6.2.2)':
+  '@fiduswriter/document-template-editor@file:../fiduswriter-document-template-editor-ts(@pdfme/pdf-lib@6.2.2)':
     dependencies:
-      '@fiduswriter/document': 0.3.43(@pdfme/pdf-lib@6.2.2)
+      '@fiduswriter/document': file:../fiduswriter-document-ts(@pdfme/pdf-lib@6.2.2)
       downloadjs: 1.4.7
       fast-deep-equal: 3.1.3
-      fwtoolkit: 1.0.12(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
+      fwtoolkit: file:../fwtoolkit(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
       jszip: 3.10.2
       prosemirror-commands: 1.7.2
       prosemirror-example-setup: 1.2.3
@@ -3033,7 +3036,7 @@ snapshots:
     transitivePeerDependencies:
       - '@pdfme/pdf-lib'
 
-  '@fiduswriter/document@0.3.43(@pdfme/pdf-lib@6.2.2)':
+  '@fiduswriter/document@file:../fiduswriter-document-ts(@pdfme/pdf-lib@6.2.2)':
     dependencies:
       '@mathjax/mathjax-newcm-font': 4.1.3
       '@mathjax/src': 4.1.3
@@ -3043,15 +3046,15 @@ snapshots:
       downloadjs: 1.4.7
       fast-deep-equal: 3.1.3
       fast-xml-parser: 5.11.2
-      fwtoolkit: 1.0.12(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
+      fwtoolkit: file:../fwtoolkit(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
       jszip: 3.10.2
       mathlive: 0.111.4
       mathml-to-latex: 1.8.0
       mathml2omml: 0.5.0
       node-html-parser: 9.0.4
       orderedmap: 2.1.1
-      pages-to-pdf: 0.4.1
-      paginate-for-print: 1.1.3(@pdfme/pdf-lib@6.2.2)
+      pages-to-pdf: file:../../pagination/pages-to-pdf
+      paginate-for-print: file:../../pagination/paginate-for-print(@pdfme/pdf-lib@6.2.2)
       prettier: 3.9.10
       prosemirror-commands: 1.7.2
       prosemirror-gapcursor: 1.4.1
@@ -3070,11 +3073,11 @@ snapshots:
     transitivePeerDependencies:
       - '@pdfme/pdf-lib'
 
-  '@fiduswriter/editor@0.2.52(@pdfme/pdf-lib@6.2.2)':
+  '@fiduswriter/editor@file:../fiduswriter-editor-ts(@pdfme/pdf-lib@6.2.2)':
     dependencies:
-      '@fiduswriter/bibliography-manager': 0.1.39(@pdfme/pdf-lib@6.2.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
-      '@fiduswriter/document': 0.3.43(@pdfme/pdf-lib@6.2.2)
-      '@fiduswriter/image-manager': 0.1.31(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
+      '@fiduswriter/bibliography-manager': file:../fiduswriter-bibliography-manager-ts(@pdfme/pdf-lib@6.2.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
+      '@fiduswriter/document': file:../fiduswriter-document-ts(@pdfme/pdf-lib@6.2.2)
+      '@fiduswriter/image-manager': file:../fiduswriter-image-manager-ts(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
       '@fortawesome/fontawesome-free': 7.3.1
       cropperjs: 2.3.1
       diff: 9.0.0
@@ -3084,7 +3087,7 @@ snapshots:
       fast-xml-parser: 5.11.2
       fastdom: 1.0.12
       fix-utf8: 2.0.3
-      fwtoolkit: 1.0.12(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
+      fwtoolkit: file:../fwtoolkit(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
       jszip: 3.10.2
       lingotweaker-wasm: 0.2.8
       mathml-to-latex: 1.8.0
@@ -3113,12 +3116,12 @@ snapshots:
     transitivePeerDependencies:
       - '@pdfme/pdf-lib'
 
-  '@fiduswriter/image-manager@0.1.31(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)':
+  '@fiduswriter/image-manager@file:../fiduswriter-image-manager-ts(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)':
     dependencies:
       bibliojson: 4.1.0
       cropperjs: 1.7.0
       fast-deep-equal: 3.1.3
-      fwtoolkit: 1.0.12(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
+      fwtoolkit: file:../fwtoolkit(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6)
       simple-datatables: 10.3.0
     transitivePeerDependencies:
       - prosemirror-commands
@@ -4424,7 +4427,7 @@ snapshots:
       unicode-properties: 1.4.1
       unicode-trie: 2.0.0
 
-  fwtoolkit@1.0.12(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6):
+  fwtoolkit@file:../fwtoolkit(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.1)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.6):
     dependencies:
       diff-dom: 5.2.1
       jszip: 3.10.2
@@ -5051,7 +5054,15 @@ snapshots:
       fontkit: 2.0.4
       svg4pdf-lib: 0.1.2(@pdfme/pdf-lib@6.2.2)
 
-  paginate-for-print@1.1.3(@pdfme/pdf-lib@6.2.2):
+  pages-to-pdf@file:../../pagination/pages-to-pdf:
+    dependencies:
+      '@mathjax/src': 4.1.3
+      '@pdfme/pdf-lib': 6.2.2
+      fonteditor-core: 2.6.3
+      fontkit: 2.0.4
+      svg4pdf-lib: 0.1.2(@pdfme/pdf-lib@6.2.2)
+
+  paginate-for-print@file:../../pagination/paginate-for-print(@pdfme/pdf-lib@6.2.2):
     dependencies:
       '@babel/runtime': 7.29.7
       '@chenglou/pretext': 0.0.8

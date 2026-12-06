@@ -9,6 +9,10 @@
 .profile-data-row {
     position: relative;
     max-width: 460px;
+    /* Room for the focus ring (outline-offset + 2px) so it is not clipped by
+       the scrollable dialog content. */
+    padding: 3px;
+    margin-left: -3px;
 }
 
 .profile-data-row + .profile-data-row {
@@ -29,10 +33,15 @@
     appearance: none;
 }
 
-.profile-data-row .fw-select-arrow {
-    position: absolute;
-    top: 36px;
-    right: 16px;
+/* The select sits inside fwtoolkit's .fw-select-container, which supplies the
+   caret (.fw-select-arrow) and sizes the select to leave room for it. */
+.profile-data-row .fw-select-container {
+    margin-bottom: 0;
+}
+
+.profile-data-row .fw-select-container .fw-select-arrow {
+    top: 50%;
+    transform: translateY(-50%);
     pointer-events: none;
 }
 
