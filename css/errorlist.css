@@ -1,12 +1,18 @@
+/*
+ * Shared validation output. Keep it aligned with fwtoolkit's Design 5 error
+ * styling: danger-colored text rather than a filled error panel.
+ */
 ul.fw-errorlist {
-    margin: 0 0 4px;
+    margin: 0 0 10px;
     padding: 0;
-    color: var(--error-text-color);
-    background: var(--error-background-color);
+    list-style: none;
+    color: var(--fw-danger-text, #c22c00);
+    font-size: var(--fw-font-size-sm, 12px);
+    overflow-wrap: anywhere;
 }
 
 ul.fw-errorlist li {
-    list-style: none;
+    margin: 0 0 4px;
 }
 
 ul.fw-errorlist li:first-child {
