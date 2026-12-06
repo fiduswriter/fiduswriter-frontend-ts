@@ -5,6 +5,7 @@ import {
     deactivateWait,
     ensureCSS,
     escapeText,
+    initFloatingLabels,
     langName,
     setDocTitle,
     staticUrl
@@ -170,6 +171,7 @@ export class LoginPage extends PreloginPage {
             )
         })
         document.body = this.dom
+        initFloatingLabels(this.dom)
         ensureCSS([
             staticUrl("css/login.css"),
             staticUrl("css/two_factor.css")

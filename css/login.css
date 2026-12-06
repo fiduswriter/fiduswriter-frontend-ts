@@ -177,11 +177,10 @@ body.fw-login-page .feedback-btn {
     text-decoration: underline;
 }
 
+/* Error lists are styled by fwtoolkit (.fw-contents .fw-errorlist); only the
+   spacing inside the login card is adjusted here. */
 .fw-login-window .fw-errorlist {
     margin: 0 0 12px;
-    padding-left: 18px;
-    color: var(--fw-danger-text);
-    font-size: var(--fw-font-size-sm);
 }
 
 .fw-login-window .fw-errorlist:empty {

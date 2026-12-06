@@ -7,6 +7,7 @@ import {
     addAlert,
     ensureCSS,
     findTarget,
+    initFloatingLabels,
     showSystemMessage
 } from "fwtoolkit"
 import {getSettings, initSettings} from "fwtoolkit/settings"
@@ -445,6 +446,9 @@ export class App {
     }
 
     init(): Promise<any> {
+        // Keeps `.fw-floating-field` labels of every page in sync, including
+        // pages that replace <body> when they render.
+        initFloatingLabels()
         if (
             !this.settings.DEBUG &&
             this.settings.USE_SERVICE_WORKER &&
