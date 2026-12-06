@@ -18,3 +18,7 @@ ul.fw-errorlist li {
 ul.fw-errorlist li:first-child {
     margin-top: 0;
 }
+
+ul#non-field-errors {
+    padding-top: 2px;
+}
