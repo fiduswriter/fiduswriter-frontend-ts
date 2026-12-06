@@ -23,8 +23,8 @@ importers:
         specifier: ^0.1.24
         version: 0.1.24(@pdfme/pdf-lib@6.2.8)
       '@fiduswriter/editor':
-        specifier: ^0.2.57
-        version: 0.2.57(@pdfme/pdf-lib@6.2.8)
+        specifier: ^0.2.58
+        version: 0.2.58(@pdfme/pdf-lib@6.2.8)
       '@fiduswriter/image-manager':
         specifier: ^0.1.31
         version: 0.1.31(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.44.1)
@@ -382,8 +382,8 @@ packages:
   '@fiduswriter/document@0.3.44':
     resolution: {integrity: sha512-hX23whLniHGlSP1fIdlxQqo3gKx7bjixvxk3sQJtDxDMcJS2tT/OcLvTSFOW/ObSiLMHJYmcfWYqjcyCzoRQLQ==}
 
-  '@fiduswriter/editor@0.2.57':
-    resolution: {integrity: sha512-B2yWQn3+0Xe0U+UMeqtBJ7J+JgU8ozPuZGaANjEeiU3tx27dXeCfApfbJc8G6aYP8pPUc63qGbZOBUMZtbWZiw==}
+  '@fiduswriter/editor@0.2.58':
+    resolution: {integrity: sha512-yhWqDs3mX6cfL9Qh2/Mo5Ed7O4nLE0y4jV/Fx5/7g9cJ5Z/4Nm11eQRzCQJG7AQV4iNuZam5elvNkyVoFvSOHA==}
 
   '@fiduswriter/image-manager@0.1.31':
     resolution: {integrity: sha512-JhAJlB8y9EX6NItO+VRTxRaaGHXgT9IH/GM1+kcnjTSon7euXGuaQ6/XcXV/rsHQoGid/cMe8GjBeBn4arrb0A==}
@@ -2494,8 +2494,8 @@ packages:
   tiny-inflate@1.0.3:
     resolution: {integrity: sha512-pkY1fj1cKHb2seWDy0B16HeWyczlJA9/WW3u3c4z/NiWDsO3DOU5D7nhTLE9CF0yXv/QZFY7sEJmj24dK+Rrqw==}
 
-  tinyexec@1.5.0:
-    resolution: {integrity: sha512-3ceVRkbEofk74zXCqiwhSlbxt62E8qveDnmC7Fn1d9FZ1cIgk1/fcZWzq+vBpWg+GRpQ8jbzDCFS/ZasEbkp6w==}
+  tinyexec@1.5.1:
+    resolution: {integrity: sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==}
     engines: {node: '>=18'}
 
   tinyglobby@0.2.17:
@@ -3043,7 +3043,7 @@ snapshots:
     transitivePeerDependencies:
       - '@pdfme/pdf-lib'
 
-  '@fiduswriter/editor@0.2.57(@pdfme/pdf-lib@6.2.8)':
+  '@fiduswriter/editor@0.2.58(@pdfme/pdf-lib@6.2.8)':
     dependencies:
       '@fiduswriter/bibliography-manager': 0.1.39(@pdfme/pdf-lib@6.2.8)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.44.1)
       '@fiduswriter/document': 0.3.44(@pdfme/pdf-lib@6.2.8)
@@ -4894,7 +4894,7 @@ snapshots:
     dependencies:
       picomatch: 4.0.7
       string-argv: 0.4.0
-      tinyexec: 1.5.0
+      tinyexec: 1.5.1
     optionalDependencies:
       yaml: 2.9.1
 
@@ -5376,7 +5376,7 @@ snapshots:
 
   tiny-inflate@1.0.3: {}
 
-  tinyexec@1.5.0: {}
+  tinyexec@1.5.1: {}
 
   tinyglobby@0.2.17:
     dependencies:
