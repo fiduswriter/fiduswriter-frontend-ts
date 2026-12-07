@@ -23,8 +23,8 @@ importers:
         specifier: ^0.1.25
         version: 0.1.25(@pdfme/pdf-lib@6.2.8)
       '@fiduswriter/editor':
-        specifier: ^0.2.69
-        version: 0.2.69(@pdfme/pdf-lib@6.2.8)
+        specifier: ^0.2.70
+        version: 0.2.70(@pdfme/pdf-lib@6.2.8)
       '@fiduswriter/image-manager':
         specifier: ^0.1.31
         version: 0.1.31(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.44.1)
@@ -382,8 +382,8 @@ packages:
   '@fiduswriter/document@0.3.44':
     resolution: {integrity: sha512-hX23whLniHGlSP1fIdlxQqo3gKx7bjixvxk3sQJtDxDMcJS2tT/OcLvTSFOW/ObSiLMHJYmcfWYqjcyCzoRQLQ==}
 
-  '@fiduswriter/editor@0.2.69':
-    resolution: {integrity: sha512-MDyF2aTbM5yuYyA2x3jT1HEFMUcmoV+D0ZUAzLtXGDBX4KaDnAdDtY8OOQEzSnWXhKd6auCPtkLdcRbJqIPgvg==}
+  '@fiduswriter/editor@0.2.70':
+    resolution: {integrity: sha512-VZqokId92QJ/IKqxrfOZ5X7Ci+2G+bT34o76MrVHhWlHGrrW5Ldx1WNObIsEpPQEVofDOflz8dkVxYYlqWEA1g==}
 
   '@fiduswriter/image-manager@0.1.31':
     resolution: {integrity: sha512-JhAJlB8y9EX6NItO+VRTxRaaGHXgT9IH/GM1+kcnjTSon7euXGuaQ6/XcXV/rsHQoGid/cMe8GjBeBn4arrb0A==}
@@ -1320,8 +1320,8 @@ packages:
     resolution: {integrity: sha512-Gmy6FhYlCY7uOElZUSbxo2UCDH8owEk996gkbrpsgGtrJLM3J7jGxl9Ic7Qwwj4ivOE5AWZWRMecDdF7hqGjFA==}
     engines: {node: '>=10'}
 
-  caniuse-lite@1.0.30001830:
-    resolution: {integrity: sha512-0TFl6VuW52V0JxUPXnqjNNxZ9I8bAH9to34KYZZBUWe/5yD+YBWda/mBXxlwnLLHm5LSoGyyo2KeuNheSJXywA==}
+  caniuse-lite@1.0.30001832:
+    resolution: {integrity: sha512-0KbDOsXFf/+Ix/qEevRwpAiXFlsOzDcLU0dJsM9uc8G4q+6lzuJ60mz0qZoRPmdXD4lrd6Vl5iC1fn1zw8Qgvw==}
 
   chalk@4.1.2:
     resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}
@@ -3043,7 +3043,7 @@ snapshots:
     transitivePeerDependencies:
       - '@pdfme/pdf-lib'
 
-  '@fiduswriter/editor@0.2.69(@pdfme/pdf-lib@6.2.8)':
+  '@fiduswriter/editor@0.2.70(@pdfme/pdf-lib@6.2.8)':
     dependencies:
       '@fiduswriter/bibliography-manager': 0.1.40(@pdfme/pdf-lib@6.2.8)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.44.1)
       '@fiduswriter/document': 0.3.44(@pdfme/pdf-lib@6.2.8)
@@ -3973,7 +3973,7 @@ snapshots:
   browserslist@4.29.6:
     dependencies:
       baseline-browser-mapping: 2.11.42
-      caniuse-lite: 1.0.30001830
+      caniuse-lite: 1.0.30001832
       electron-to-chromium: 1.5.501
       node-releases: 2.0.67
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
@@ -4000,7 +4000,7 @@ snapshots:
 
   camelcase@6.3.0: {}
 
-  caniuse-lite@1.0.30001830: {}
+  caniuse-lite@1.0.30001832: {}
 
   chalk@4.1.2:
     dependencies:
