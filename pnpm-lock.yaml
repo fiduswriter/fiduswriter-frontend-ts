@@ -23,8 +23,8 @@ importers:
         specifier: ^0.1.24
         version: 0.1.24(@pdfme/pdf-lib@6.2.8)
       '@fiduswriter/editor':
-        specifier: ^0.2.62
-        version: 0.2.62(@pdfme/pdf-lib@6.2.8)
+        specifier: ^0.2.63
+        version: 0.2.63(@pdfme/pdf-lib@6.2.8)
       '@fiduswriter/image-manager':
         specifier: ^0.1.31
         version: 0.1.31(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.44.1)
@@ -382,8 +382,8 @@ packages:
   '@fiduswriter/document@0.3.44':
     resolution: {integrity: sha512-hX23whLniHGlSP1fIdlxQqo3gKx7bjixvxk3sQJtDxDMcJS2tT/OcLvTSFOW/ObSiLMHJYmcfWYqjcyCzoRQLQ==}
 
-  '@fiduswriter/editor@0.2.62':
-    resolution: {integrity: sha512-NrietNMd5VHp+5oQgzE8morGaLJZtikJO1P/8qFCAeXdMCKiYGVKTz1L0HgNyL0fizUfYVGKOQo3+xjBu16TYg==}
+  '@fiduswriter/editor@0.2.63':
+    resolution: {integrity: sha512-wl1M+RTJ4tOIKyem31K2am2+CkzgxMxzKpyeUX2g+VHyRcT6UeZVwzMJoHanR7cjdP1iOt++FxIOeRfBXSatPA==}
 
   '@fiduswriter/image-manager@0.1.31':
     resolution: {integrity: sha512-JhAJlB8y9EX6NItO+VRTxRaaGHXgT9IH/GM1+kcnjTSon7euXGuaQ6/XcXV/rsHQoGid/cMe8GjBeBn4arrb0A==}
@@ -3043,7 +3043,7 @@ snapshots:
     transitivePeerDependencies:
       - '@pdfme/pdf-lib'
 
-  '@fiduswriter/editor@0.2.62(@pdfme/pdf-lib@6.2.8)':
+  '@fiduswriter/editor@0.2.63(@pdfme/pdf-lib@6.2.8)':
     dependencies:
       '@fiduswriter/bibliography-manager': 0.1.39(@pdfme/pdf-lib@6.2.8)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.44.1)
       '@fiduswriter/document': 0.3.44(@pdfme/pdf-lib@6.2.8)
