@@ -153,6 +153,18 @@ export class SiteMenu implements SiteMenuLike {
         })
         this.drawer.element.classList.add("fw-site-menu-drawer")
 
+        // Close the drawer when a navigation item is chosen. On a full page
+        // reload the drawer disappears with the old body, but for client-side
+        // navigation (including choosing the page already shown) the drawer
+        // must be dismissed explicitly so its modal backdrop does not keep
+        // intercepting clicks.
+        content.addEventListener("click", event => {
+            const target = event.target as HTMLElement
+            if (target.closest("a[href]")) {
+                this.drawer?.close()
+            }
+        })
+
         button.addEventListener("click", () => {
             if (this.drawer?.isOpen()) {
                 this.drawer.close()
