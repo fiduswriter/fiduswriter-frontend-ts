@@ -20,8 +20,8 @@ importers:
         specifier: ^0.3.44
         version: 0.3.44(@pdfme/pdf-lib@6.2.8)
       '@fiduswriter/document-template-editor':
-        specifier: ^0.1.24
-        version: 0.1.24(@pdfme/pdf-lib@6.2.8)
+        specifier: ^0.1.25
+        version: 0.1.25(@pdfme/pdf-lib@6.2.8)
       '@fiduswriter/editor':
         specifier: ^0.2.66
         version: 0.2.66(@pdfme/pdf-lib@6.2.8)
@@ -376,8 +376,8 @@ packages:
   '@fiduswriter/bibliography-manager@0.1.39':
     resolution: {integrity: sha512-QXV+3F4RZiW835DI10iD26g14x/r2HEG2fGEfftSBywy/egB9Y3ZMyI1fL9mUEEjXC/GJgleF6LXW+5rxLEvUg==}
 
-  '@fiduswriter/document-template-editor@0.1.24':
-    resolution: {integrity: sha512-7Mn4wLuSPXY6B4h/ouZvqOaiR1bKROzAn41o8bXR4hsVSns/dHSqPRc8rjfgPX8Ac1D5BmdPvfUE4icIUKcp+A==}
+  '@fiduswriter/document-template-editor@0.1.25':
+    resolution: {integrity: sha512-X+HzhVUFETBHeiOQMx6+IVMWWnCg3KvcHcnF71bEDtatMk083JC6TUdF80W05Ez0y9U24UodjsAQJ/mve2HeKg==}
 
   '@fiduswriter/document@0.3.44':
     resolution: {integrity: sha512-hX23whLniHGlSP1fIdlxQqo3gKx7bjixvxk3sQJtDxDMcJS2tT/OcLvTSFOW/ObSiLMHJYmcfWYqjcyCzoRQLQ==}
@@ -2984,7 +2984,7 @@ snapshots:
       - prosemirror-state
       - prosemirror-view
 
-  '@fiduswriter/document-template-editor@0.1.24(@pdfme/pdf-lib@6.2.8)':
+  '@fiduswriter/document-template-editor@0.1.25(@pdfme/pdf-lib@6.2.8)':
     dependencies:
       '@fiduswriter/document': 0.3.44(@pdfme/pdf-lib@6.2.8)
       downloadjs: 1.4.7
