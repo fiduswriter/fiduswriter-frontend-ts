@@ -63,7 +63,9 @@ export class Profile {
     }
 
     render(): void {
-        const dom = document.createElement("body")
+        const dom = (this.app as any).freshBody
+            ? (this.app as any).freshBody()
+            : document.createElement("body")
         dom.classList.add("fw-scrollable")
         // The dialog carries the profile UI; the page behind it keeps the
         // #profile-wrapper marker so deep links and host-page styling behave.
@@ -72,7 +74,7 @@ export class Profile {
             user: this.user,
             app: this.app
         })
-        document.body = dom
+        if (!dom.isConnected) document.body = dom
 
         ensureCSS([
             staticUrl("css/show_profile.css"),

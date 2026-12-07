@@ -117,7 +117,9 @@ export class DocumentOverview {
     }
 
     render(): void {
-        this.dom = document.createElement("body")
+        this.dom = (this.app as any).freshBody
+            ? (this.app as any).freshBody()
+            : document.createElement("body")
         this.dom.innerHTML = baseBodyTemplate({
             contents: "",
             user: this.user,
@@ -130,7 +132,7 @@ export class DocumentOverview {
             staticUrl("css/editor/access_rights_dialog.css"),
             staticUrl("css/editor/e2ee.css")
         ])
-        document.body = this.dom
+        if (!this.dom.isConnected) document.body = this.dom
         setDocTitle(gettext("Document Overview"), this.app as {name: string})
         const feedbackTab = new FeedbackTab(this.app)
         feedbackTab.init()

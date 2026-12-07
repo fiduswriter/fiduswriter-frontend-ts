@@ -97,6 +97,7 @@ export class App {
     profilePlugins: PluginList
     confirmAccountPlugins: PluginList
     routes: RouteMap
+    lastPathname: string | null = null
 
     openLoginPage: () => Page
     openOfflinePage: () => Page
@@ -160,6 +161,8 @@ export class App {
         this.confirmAccountPlugins = pluginOpts.confirmAccountPlugins ?? []
 
         this.config.goTo = (url: string) => this.goTo(url)
+        ;(this.config as Record<string, unknown>).freshBody = () =>
+            this.freshBody()
         this.config.menuPlugins = this.menuPlugins
         this.config.documentsOverviewPlugins = this.documentsOverviewPlugins
         this.config.profilePlugins = this.profilePlugins
@@ -227,8 +230,7 @@ export class App {
                 app: "bibliography",
                 requireLogin: true,
                 open: () => {
-                    const dom = document.createElement("body")
-                    document.body = dom
+                    const dom = this.freshBody()
                     dom.classList.add("fw-scrollable")
                     dom.innerHTML = baseBodyTemplate({
                         contents: "",
@@ -376,8 +378,7 @@ export class App {
                 app: "usermedia",
                 requireLogin: true,
                 open: () => {
-                    const dom = document.createElement("body")
-                    document.body = dom
+                    const dom = this.freshBody()
                     dom.classList.add("fw-scrollable")
                     dom.innerHTML = baseBodyTemplate({
                         contents: "",
@@ -648,9 +649,18 @@ export class App {
     }
 
     selectPage(): Promise<void> {
+        const currentPathname = decodeURI(window.location.pathname)
+        // Clicking a link to the page that is already shown must not rebuild
+        // the page. Re-running an overview's open() replaces document.body,
+        // and re-assigning document.body at runtime leaves the new body
+        // unpainted and non-interactive until a full reload.
+        if (this.lastPathname === currentPathname && this.page) {
+            return Promise.resolve()
+        }
         if (this.page && this.page.close) {
             this.page.close()
         }
+        this.lastPathname = currentPathname
         // Disable automatic scroll restoration to prevent Safari from
         // auto-scrolling to focused elements (like the document table)
         // which causes the header/menu to be hidden on page load
@@ -755,6 +765,29 @@ export class App {
             "grammar_check_ignored_rules",
             rules
         )
+    }
+
+    /**
+     * Return a clean document.body to render a page into.
+     *
+     * Reassigning `document.body` to a new element at runtime (instead of on
+     * initial load) leaves the replacement body unpainted and unable to
+     * receive pointer events until a full reload. To avoid that, an existing
+     * body is reused: its classes/attributes are reset and its content
+     * cleared, rather than swapping the element.
+     */
+    freshBody(): HTMLElement {
+        const existing = document.body
+        if (existing && existing.getAttribute("data-fw-rendered") === "1") {
+            existing.className = ""
+            existing.removeAttribute("style")
+            existing.innerHTML = ""
+            return existing
+        }
+        const dom = document.createElement("body")
+        dom.setAttribute("data-fw-rendered", "1")
+        document.body = dom
+        return dom
     }
 
     goTo(url: string): Promise<void> {

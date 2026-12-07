@@ -63,14 +63,16 @@ export class ContactsOverview {
     }
 
     render(): void {
-        this.dom = document.createElement("body")
+        this.dom = (this.app as any).freshBody
+            ? (this.app as any).freshBody()
+            : document.createElement("body")
         this.dom.innerHTML = baseBodyTemplate({
             contents: "",
             user: this.user as any,
             hasOverview: true,
             app: this.app
         })
-        document.body = this.dom
+        if (!this.dom.isConnected) document.body = this.dom
         setDocTitle(gettext("Contacts"), this.app)
         const feedbackTab = new FeedbackTab(this.app)
         feedbackTab.init()

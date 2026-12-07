@@ -63,14 +63,16 @@ export class DocTemplatesOverview {
     }
 
     render(): void {
-        this.dom = document.createElement("body")
+        this.dom = (this.app as any).freshBody
+            ? (this.app as any).freshBody()
+            : document.createElement("body")
         this.dom.innerHTML = baseBodyTemplate({
             contents: "",
             user: this.user,
             hasOverview: true,
             app: this.app
         })
-        document.body = this.dom
+        if (!this.dom.isConnected) document.body = this.dom
         ensureCSS([
             staticUrl("css/fwtoolkit/add_remove_dialog.css"),
             staticUrl("css/editor/access_rights_dialog.css")

@@ -81,7 +81,9 @@ export class DocTemplatesEditor {
     }
 
     render(): void {
-        this.dom = document.createElement("body")
+        this.dom = (this.app as any).freshBody
+            ? (this.app as any).freshBody()
+            : document.createElement("body")
         this.dom.classList.add("fw-scrollable")
         this.dom.innerHTML = `<div id="fw-wait" class="">
             <i class="fa fa-spinner fa-pulse"></i>
@@ -108,7 +110,7 @@ export class DocTemplatesEditor {
                 </div>
             </div>
         </div>`
-        document.body = this.dom
+        if (!this.dom.isConnected) document.body = this.dom
         setDocTitle(gettext("Template Editor"), this.app)
         const feedbackTab = new FeedbackTab(this.app)
         feedbackTab.init()
