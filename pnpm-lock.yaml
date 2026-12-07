@@ -14,8 +14,8 @@ importers:
   .:
     dependencies:
       '@fiduswriter/bibliography-manager':
-        specifier: ^0.1.39
-        version: 0.1.39(@pdfme/pdf-lib@6.2.8)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.44.1)
+        specifier: ^0.1.40
+        version: 0.1.40(@pdfme/pdf-lib@6.2.8)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.44.1)
       '@fiduswriter/document':
         specifier: ^0.3.44
         version: 0.3.44(@pdfme/pdf-lib@6.2.8)
@@ -23,8 +23,8 @@ importers:
         specifier: ^0.1.25
         version: 0.1.25(@pdfme/pdf-lib@6.2.8)
       '@fiduswriter/editor':
-        specifier: ^0.2.68
-        version: 0.2.68(@pdfme/pdf-lib@6.2.8)
+        specifier: ^0.2.69
+        version: 0.2.69(@pdfme/pdf-lib@6.2.8)
       '@fiduswriter/image-manager':
         specifier: ^0.1.31
         version: 0.1.31(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.44.1)
@@ -373,8 +373,8 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@fiduswriter/bibliography-manager@0.1.39':
-    resolution: {integrity: sha512-QXV+3F4RZiW835DI10iD26g14x/r2HEG2fGEfftSBywy/egB9Y3ZMyI1fL9mUEEjXC/GJgleF6LXW+5rxLEvUg==}
+  '@fiduswriter/bibliography-manager@0.1.40':
+    resolution: {integrity: sha512-qdnTB5SmXzt2sN0kADFR2faWgk179sKzjcQj/cyo4fctyJ9BnOMF53pa5HxyP6+jNlMOeXEXAbHSi5zM0w8G7g==}
 
   '@fiduswriter/document-template-editor@0.1.25':
     resolution: {integrity: sha512-X+HzhVUFETBHeiOQMx6+IVMWWnCg3KvcHcnF71bEDtatMk083JC6TUdF80W05Ez0y9U24UodjsAQJ/mve2HeKg==}
@@ -382,8 +382,8 @@ packages:
   '@fiduswriter/document@0.3.44':
     resolution: {integrity: sha512-hX23whLniHGlSP1fIdlxQqo3gKx7bjixvxk3sQJtDxDMcJS2tT/OcLvTSFOW/ObSiLMHJYmcfWYqjcyCzoRQLQ==}
 
-  '@fiduswriter/editor@0.2.68':
-    resolution: {integrity: sha512-Xn4rmru/N7PgY6iWOUGvTWhjBhaqANtjZZEENrhl3tP77OJtnkREuWHlIJzVAPH7gsx1IVdSZbiqHvVvjcjGuw==}
+  '@fiduswriter/editor@0.2.69':
+    resolution: {integrity: sha512-MDyF2aTbM5yuYyA2x3jT1HEFMUcmoV+D0ZUAzLtXGDBX4KaDnAdDtY8OOQEzSnWXhKd6auCPtkLdcRbJqIPgvg==}
 
   '@fiduswriter/image-manager@0.1.31':
     resolution: {integrity: sha512-JhAJlB8y9EX6NItO+VRTxRaaGHXgT9IH/GM1+kcnjTSon7euXGuaQ6/XcXV/rsHQoGid/cMe8GjBeBn4arrb0A==}
@@ -2967,7 +2967,7 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@fiduswriter/bibliography-manager@0.1.39(@pdfme/pdf-lib@6.2.8)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.44.1)':
+  '@fiduswriter/bibliography-manager@0.1.40(@pdfme/pdf-lib@6.2.8)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.44.1)':
     dependencies:
       '@fiduswriter/document': 0.3.44(@pdfme/pdf-lib@6.2.8)
       bibliojson: 4.1.0
@@ -3043,9 +3043,9 @@ snapshots:
     transitivePeerDependencies:
       - '@pdfme/pdf-lib'
 
-  '@fiduswriter/editor@0.2.68(@pdfme/pdf-lib@6.2.8)':
+  '@fiduswriter/editor@0.2.69(@pdfme/pdf-lib@6.2.8)':
     dependencies:
-      '@fiduswriter/bibliography-manager': 0.1.39(@pdfme/pdf-lib@6.2.8)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.44.1)
+      '@fiduswriter/bibliography-manager': 0.1.40(@pdfme/pdf-lib@6.2.8)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.44.1)
       '@fiduswriter/document': 0.3.44(@pdfme/pdf-lib@6.2.8)
       '@fiduswriter/image-manager': 0.1.31(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.44.1)
       '@fortawesome/fontawesome-free': 7.3.1
