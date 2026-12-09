@@ -89,7 +89,8 @@ export interface FrontendApp extends App {
     inviteKey?: string
     getConfiguration(): Promise<void>
     selectPage(): Promise<void>
-    goTo(url: string): Promise<void>
+    resetPage(): void
+    goTo(url: string): Promise<Promise<void>> | Promise<void>
     init(): Promise<any>
     openLoginPage(): {init(): Promise<any>; [key: string]: unknown}
     openOfflinePage(): {init(): Promise<any>; [key: string]: unknown}

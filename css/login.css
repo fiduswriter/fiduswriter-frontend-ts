@@ -191,6 +191,11 @@ body.fw-login-page .feedback-btn {
     margin: 6px 0 0;
 }
 
+/* Signup: the password fields share the password-help text of the card. */
+.fw-login-window .fw-login-fields .fw-floating-field .fw-errorlist {
+    margin: 6px 0 0;
+}
+
 /* Footer row below the card: language pill on the left, links on the right. */
 body.fw-login-page .fw-login-footer {
     display: flex;

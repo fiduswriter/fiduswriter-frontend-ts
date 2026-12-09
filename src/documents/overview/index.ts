@@ -2,8 +2,12 @@ import {docSchema} from "@fiduswriter/document/schema/document/index"
 import deepEqual from "fast-deep-equal"
 import {
     Dialog,
+    MediaCardGrid,
+    type MediaCardItem,
+    type MediaCardMetadataEntry,
     OverviewDataTable,
     OverviewMenuView,
+    SortControl,
     activateWait,
     addAlert,
     avatarTemplate,
@@ -11,6 +15,7 @@ import {
     ensureCSS,
     escapeText,
     findTarget,
+    localizeDate,
     setDocTitle,
     shortFileTitle,
     whenReady
@@ -22,9 +27,37 @@ import {SiteMenu} from "../../menu/index.js"
 import type {FrontendApp, User} from "../../types.js"
 
 import {DocumentOverviewActions} from "./actions.js"
+import {
+    documentTypes,
+    filterDocuments,
+    sortDocuments
+} from "./filters.js"
 import {bulkMenuModel, menuModel} from "./menu.js"
 import type {MenuModel} from "./menu.js"
 import {dateCell, deleteFolderCell} from "./templates.js"
+
+/**
+ * The columns the mobile sorting select offers (board 08).
+ *
+ * The column indices refer to the data columns of the overview table.
+ */
+const DOCUMENT_SORT_OPTIONS = [
+    {column: 3, label: gettext("Title")},
+    {column: 6, label: gettext("Created")},
+    {column: 7, label: gettext("Last changed")},
+    {column: 8, label: gettext("Owner")}
+]
+
+/** The session storage key the chosen sort is remembered under. */
+const DOCUMENT_SORT_STORAGE_KEY = "fw-document-overview-sort"
+
+/** The document property each sortable column corresponds to. */
+const DOCUMENT_SORT_KEYS = {
+    3: "title",
+    6: "added",
+    7: "updated",
+    8: "owner"
+} as const
 
 /*
  * Helper functions for the document overview page.
@@ -64,7 +97,19 @@ export class DocumentOverview {
     documentList: DocumentListEntry[]
     contacts: Contact[]
     mod: {actions?: DocumentOverviewActions}
-    lastSort: {column: number; dir: string}
+    lastSort: {column: number; dir: "asc" | "desc"}
+    /** The document type (template title) the table is filtered by. */
+    documentTypeFilter: string | null
+    /** Whether the overview renders as a card list (narrow viewports). */
+    cardMode: boolean
+    /** The media query that decides between table and card list. */
+    viewportQuery: MediaQueryList | null
+    /** The card list rendered in card mode. */
+    cardGrid: MediaCardGrid | null
+    /** The sorting select of the card layout. */
+    cardSortControl: SortControl | null
+    /** The current search term. */
+    searchTerm: string
     active: boolean
     hasPassphraseSetUp: boolean
     dom!: HTMLElement
@@ -86,6 +131,12 @@ export class DocumentOverview {
         this.contacts = []
         this.mod = {}
         this.lastSort = {column: 0, dir: "asc"}
+        this.documentTypeFilter = null
+        this.cardMode = false
+        this.viewportQuery = null
+        this.cardGrid = null
+        this.cardSortControl = null
+        this.searchTerm = ""
         this.active = false
         this.hasPassphraseSetUp = false
         this.plugins = null
@@ -101,6 +152,8 @@ export class DocumentOverview {
         this.active = true
         return whenReady().then(() => {
             this.render()
+            this.watchViewport()
+            this.cardMode = this.viewportQuery!.matches
             const smenu = new SiteMenu(this.app, "documents")
             smenu.init()
             new DocumentOverviewActions(this)
@@ -412,6 +465,7 @@ export class DocumentOverview {
         this.documentStyles = json.document_styles
         this.documentTemplates = json.document_templates
         this.initTable()
+        this.updateDocumentTypeMenu()
         this.decryptE2EETitles()
         window.scrollTo(0, 0)
         if (Object.keys(this.documentTemplates).length > 1) {
@@ -459,10 +513,28 @@ export class DocumentOverview {
     }
 
     onResize(): void {
-        if (!this.table) {
+        if (!this.table && !this.cardMode) {
             return
         }
         this.initTable()
+    }
+
+    /**
+     * Design 5: below 500px the overview switches between the table and a
+     * card list (boards 06/08). The listener keeps both views in sync when
+     * the viewport crosses the breakpoint.
+     */
+    watchViewport(): void {
+        if (!this.viewportQuery) {
+            this.viewportQuery = window.matchMedia("(max-width: 500px)")
+            this.viewportQuery.addEventListener("change", () => {
+                const wasCardMode = this.cardMode
+                this.cardMode = this.viewportQuery!.matches
+                if (wasCardMode !== this.cardMode) {
+                    this.initTable()
+                }
+            })
+        }
     }
 
     initTable(searching = false): void {
@@ -483,15 +555,25 @@ export class DocumentOverview {
             contentsEl.appendChild(headerEl)
         }
 
+        if (this.cardMode) {
+            this.initCardList()
+            return
+        }
+
         const hiddenCols = [0, 1]
 
         if (window.innerWidth < 500) {
-            hiddenCols.push(2, 5)
+            hiddenCols.push(2, 6)
             if (window.innerWidth < 400) {
-                hiddenCols.push(6)
+                hiddenCols.push(7)
             }
         }
         const fileList = this.documentList
+            .filter(
+                doc =>
+                    !this.documentTypeFilter ||
+                    doc.template === this.documentTypeFilter
+            )
             .map(doc => this.createTableRow(doc, subdirs, searching))
             .filter(row => !!row)
 
@@ -552,6 +634,7 @@ export class DocumentOverview {
                         {nodeName: "TD"},
                         {nodeName: "TD"},
                         {nodeName: "TD"},
+                        {nodeName: "TD"},
                         {nodeName: "TD"}
                     ]
                 })
@@ -565,9 +648,9 @@ export class DocumentOverview {
                 {select: 0, type: "number"},
                 {select: 1, type: "string"},
                 {select: 2, type: "boolean"},
-                {select: [5, 6], type: "date"},
+                {select: [6, 7], type: "date"},
                 {select: hiddenCols, hidden: true},
-                {select: [2, 4, 8, 9], sortable: false},
+                {select: [2, 5, 9, 10], sortable: false},
                 {select: [this.lastSort.column], sort: this.lastSort.dir}
             ],
             data: fileList,
@@ -575,6 +658,14 @@ export class DocumentOverview {
             checkboxColumn: 2,
             bulkMenu: this.dtBulkModel,
             bulkMenuPage: this,
+            // The mobile sorting select offers the columns of board 08.
+            sortOptions: [
+                {column: 3, label: gettext("Title")},
+                {column: 6, label: gettext("Created")},
+                {column: 7, label: gettext("Last changed")},
+                {column: 8, label: gettext("Owner")}
+            ],
+            sortStorageKey: "fw-document-overview-sort",
             searchable: searching,
             scrollY: `${Math.max(window.innerHeight - 360, 200)}px`,
             tabIndex: 1,
@@ -585,6 +676,7 @@ export class DocumentOverview {
             headings: [
                 "", "", "",
                 gettext("Title"),
+                gettext("Document type"),
                 gettext("Snapshots"),
                 gettext("Created"),
                 gettext("Last changed"),
@@ -642,9 +734,12 @@ export class DocumentOverview {
         this.table = this.overviewTable.table
         this.dtBulk = this.overviewTable.dtBulk
 
-        this.table.on("datatable.sort", (column: number, dir: string) => {
-            this.lastSort = {column, dir}
-        })
+        this.table.on(
+            "datatable.sort",
+            (column: number, dir: "asc" | "desc") => {
+                this.lastSort = {column, dir}
+            }
+        )
 
         this.table.dom.focus()
     }
@@ -670,15 +765,15 @@ export class DocumentOverview {
             if (subdirs[subdir]) {
                 if (doc.added < subdirs[subdir].added) {
                     subdirs[subdir].added = doc.added
-                    subdirs[subdir].row[5] = dateCell({date: doc.added})
+                    subdirs[subdir].row[6] = dateCell({date: doc.added})
                 }
                 if (doc.updated > subdirs[subdir].updated) {
                     subdirs[subdir].updated = doc.updated
-                    subdirs[subdir].row[6] = dateCell({date: doc.updated})
+                    subdirs[subdir].row[7] = dateCell({date: doc.updated})
                 }
                 if ((this.user as any).id === doc.owner.id) {
                     subdirs[subdir].ownedIds.push(doc.id)
-                    subdirs[subdir].row[9] = deleteFolderCell({
+                    subdirs[subdir].row[10] = deleteFolderCell({
                         subdir,
                         ids: subdirs[subdir].ownedIds
                     })
@@ -695,6 +790,7 @@ export class DocumentOverview {
                     <i class="fa-solid fa-folder"></i>
                     <span>${escapeText(subdir)}</span>
                 </a>`,
+                "",
                 "",
                 dateCell({date: doc.added}),
                 dateCell({date: doc.updated}),
@@ -732,8 +828,8 @@ export class DocumentOverview {
                 <span class="fw-searchable${doc.e2ee && !hasDecryptedTitle ? " e2ee-encrypted-title" : ""}">
                     ${shortFileTitle(displayTitle, doc.path)}
                 </span>
-                ${doc.template ? `<small class="doc-template-name">${escapeText(doc.template)}</small>` : ""}
             </a>`,
+            `<span class="doc-template-name">${escapeText(doc.template || "")}</span>`,
             doc.revisions.length
                 ? `<span class="revisions" data-id="${doc.id}">
                 <i class="fa-solid fa-history"></i>
@@ -745,7 +841,7 @@ export class DocumentOverview {
                 ${avatarTemplate({user: doc.owner})}
             </span>
             <span class="fw-searchable">${escapeText(doc.owner.name)}</span>`,
-            `<span class="${doc.is_owner ? "document-settings fw-link-text" : "rights"}" data-id="${doc.id}" title="${doc.rights}">
+            `<span class="${doc.is_owner ? "document-settings fw-link-text" : "rights"}" data-id="${doc.id}" title="${escapeText(doc.rights || "")}">
                 ${doc.is_owner ? '<i class="fa-solid fa-cog"></i>' : `<i data-id="${doc.id}" class="fw-icon-access-right icon-access-${doc.rights}"></i>`}
             </span>`,
             `<span class="delete-document fw-link-text" data-id="${doc.id}"
@@ -794,6 +890,181 @@ export class DocumentOverview {
         })
 
         this.dtBulk!.update()
+    }
+
+    /**
+     * Render the overview as a card list (Design 5, boards 06/08).
+     *
+     * Each card shows the title, the owner and the dates. The delete
+     * affordance mirrors the table: only the owner may delete a document.
+     */
+    initCardList(): void {
+        const contentsEl = document.querySelector(".fw-contents") as HTMLElement
+        const documents = this.filteredDocuments()
+        const items: MediaCardItem[] = documents.map(doc => {
+            const title = shortFileTitle(doc.title, doc.path)
+            const meta: MediaCardMetadataEntry[] = [
+                {label: gettext("Owner:"), value: doc.owner.name},
+                {
+                    label: gettext("Created:"),
+                    value: this.formatDate(doc.added)
+                },
+                {
+                    label: gettext("Last changed:"),
+                    value: this.formatDate(doc.updated)
+                }
+            ]
+            const item: MediaCardItem = {
+                id: String(doc.id),
+                title,
+                metadata: meta
+            }
+            if ((this.user as any).id === doc.owner.id) {
+                item.action = {
+                    label: gettext("Delete"),
+                    onAction: () =>
+                        this.mod.actions!.deleteDocumentDialog(
+                            [doc.id],
+                            this.app
+                        )
+                }
+            }
+            return item
+        })
+        const grid = new MediaCardGrid({
+            id: "fw-document-cards",
+            label: gettext("Documents"),
+            items,
+            emptyMessage: gettext("No documents available")
+        })
+        if (this.cardGrid) {
+            this.cardGrid.destroy()
+        }
+        this.cardGrid = grid
+        contentsEl.appendChild(grid.element)
+        // The card grid has no checkbox column, so bulk selection is a
+        // desktop-only affordance.
+        this.dtBulk = null
+        this.initCardSortControl(contentsEl)
+    }
+
+    /** The documents matching the type filter and the search term. */
+    filteredDocuments(): DocumentListEntry[] {
+        const documents = filterDocuments(
+            this.documentList as never,
+            {
+                documentType: this.documentTypeFilter,
+                searchTerm: this.searchTerm
+            }
+        ) as unknown as DocumentListEntry[]
+        return sortDocuments(
+            documents as never,
+            this.lastSort,
+            DOCUMENT_SORT_KEYS
+        ) as unknown as DocumentListEntry[]
+    }
+
+    /**
+     * The card layout has no table headers, so sorting is offered through
+     * the same "Sorting" select the table uses on narrow viewports.
+     */
+    initCardSortControl(contentsEl: HTMLElement): void {
+        const control = new SortControl({
+            id: "fw-document-cards-sort",
+            options: DOCUMENT_SORT_OPTIONS,
+            value: this.lastSort,
+            storageKey: DOCUMENT_SORT_STORAGE_KEY,
+            onChange: value => {
+                this.lastSort = value
+                this.initCardList()
+            }
+        })
+        const stored = control.getStoredValue()
+        if (stored) {
+            control.setValue(stored)
+            this.lastSort = stored
+        }
+        control.element.classList.add("fw-document-cards-sort")
+        contentsEl.insertBefore(control.element, contentsEl.firstChild)
+        this.cardSortControl = control
+    }
+
+    /**
+     * Filter the visible documents by a search term.
+     *
+     * In table mode the table does the filtering; in card mode the list is
+     * rebuilt.
+     */
+    search(term: string): void {
+        this.searchTerm = term
+        if (this.cardMode) {
+            this.initCardList()
+            return
+        }
+        if (!this.table) {
+            return
+        }
+        this.table.search(term)
+    }
+
+    /** Format a timestamp the way the overview table does. */
+    formatDate(timestamp: number): string {
+        if (!timestamp) {
+            return ""
+        }
+        return localizeDate(timestamp * 1000, "minutes")
+    }
+
+    /**
+     * The document types (template titles) present in the current list.
+     */
+    documentTypes(): string[] {
+        return documentTypes(this.documentList as never)
+    }
+
+    /**
+     * Rebuild the document type dropdown of the overview menu.
+     */
+    updateDocumentTypeMenu(): void {
+        const menuItem = this.menu?.model.content.find(
+            (menuItem: any) => menuItem.id === "doc_type_selector"
+        ) as
+            | {
+                  type: string
+                  title?: string
+                  content: {title: string; action: (overview: unknown) => void}[]
+              }
+            | undefined
+        if (!menuItem || menuItem.type !== "dropdown") {
+            return
+        }
+        const types = this.documentTypes()
+        menuItem.title = this.documentTypeFilter
+            ? this.documentTypeFilter
+            : gettext("All document types")
+        menuItem.content = [
+            {
+                title: gettext("All document types"),
+                action: (overview: unknown) =>
+                    (overview as DocumentOverview).filterByDocumentType(null)
+            },
+            ...types.map(type => ({
+                title: type,
+                action: (overview: unknown) =>
+                    (overview as DocumentOverview).filterByDocumentType(type)
+            }))
+        ]
+        this.menu!.update()
+    }
+
+    /**
+     * Filter the table by document type. The filter composes with the
+     * search, which is applied by the table itself.
+     */
+    filterByDocumentType(type: string | null): void {
+        this.documentTypeFilter = type
+        this.initTable()
+        this.updateDocumentTypeMenu()
     }
 
     singleNewDocumentMenuItem(): void {

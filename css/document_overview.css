@@ -7,9 +7,53 @@
     text-align: center;
 }
 
-.fw-document-table a.fw-data-table-title .doc-template-name {
+.fw-document-table .doc-template-name {
     display: block;
     font-size: 0.8em;
     color: var(--cs-light-text-secondary);
-    margin-top: 2px;
+}
+
+/* Design 5: below 500px the overview shows a card list instead of a table
+   (boards 06/08). */
+@media (max-width: 500px) {
+    .fw-document-cards-sort {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: var(--fw-space-2);
+        margin-bottom: var(--fw-space-3);
+    }
+
+    .fw-document-cards-sort label {
+        color: var(--cs-5-text);
+        font-size: var(--fw-font-size-sm);
+    }
+
+    .fw-document-cards .fw-media-card-list {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .fw-document-cards .fw-media-card {
+        border: 0;
+        border-bottom: 1px solid var(--fw-border-subtle);
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .fw-document-cards .fw-media-card-image {
+        display: none;
+    }
+
+    .fw-document-cards .fw-media-card-body {
+        padding: var(--fw-space-3) 0;
+    }
+
+    .fw-document-cards .fw-media-card-metadata > div {
+        grid-template-columns: minmax(0, auto) minmax(0, 1fr);
+    }
+
+    .fw-document-cards .fw-media-card-metadata dd {
+        text-align: start;
+    }
 }

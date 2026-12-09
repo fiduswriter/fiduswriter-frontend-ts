@@ -587,7 +587,7 @@ export class App {
             window.location.pathname !== "/user/contacts/" &&
             this.config.user.waiting_invites
         ) {
-            showSystemMessage(
+            const dialog = showSystemMessage(
                 gettext(
                     "Other users have requested to connect with you. Go to the contacts page to accept their invites."
                 ),
@@ -596,6 +596,13 @@ export class App {
                         text: gettext("Go to contacts"),
                         classes: "fw-dark",
                         click: (_event: any) => {
+                            // A custom click handler replaces the default
+                            // button behavior, so the dialog must be closed
+                            // explicitly. Leaving it open would leak its
+                            // modal FocusScope into the next page, whose
+                            // background sweep would inert the freshly
+                            // rendered content.
+                            dialog.close()
                             return this.goTo("/user/contacts/")
                         }
                     },
@@ -646,6 +653,17 @@ export class App {
                 }
             })
         })
+    }
+
+    /**
+     * Force selectPage() to rebuild the page for the current path.
+     *
+     * After a login the pathname is unchanged, but the page must be rebuilt
+     * for the now-authenticated user: selectPage() would otherwise return
+     * early because the login page is still `this.page`.
+     */
+    resetPage(): void {
+        this.lastPathname = null
     }
 
     selectPage(): Promise<void> {

@@ -1,7 +1,17 @@
-import {escapeText} from "fwtoolkit"
+import {
+    ensureCSS,
+    escapeText,
+    initFloatingLabels,
+    setDocTitle,
+    staticUrl
+} from "fwtoolkit"
+import {FeedbackTab} from "../../feedback/index.js"
 import {PreloginPage, type PreloginApp} from "../../prelogin/index.js"
-import {socialProviderIcon} from "./social_icons.js"
 
+import {signupWindowTemplate} from "./templates.js"
+
+// Design 5: the signup page is a small centered card, like the login page.
+// The pre-login chrome (header, footer) is replaced by the card.
 export class Signup extends PreloginPage {
     socialaccount_providers: Array<Record<string, unknown>>
 
@@ -17,69 +27,24 @@ export class Signup extends PreloginPage {
         super({app, language})
         this.socialaccount_providers = socialaccount_providers
         this.title = gettext("Signup")
-        if (this.app.settings?.REGISTRATION_OPEN) {
-            this.contents = `<div class="fw-login-left">
-                <h1 class="fw-login-title">${gettext("Sign up")}</h1>
-                <p>
-                    ${gettext(
-                        'Already have an account? Then please <a href="/" title="Login">login</a>.'
-                    )}
-                </p>
-                ${
-                    this.app.settings?.SOCIALACCOUNT_OPEN &&
-                    this.socialaccount_providers.length
-                        ? `<div class="socialaccount_ballot">
-                    <ul class="socialaccount_providers">
-                        ${this.socialaccount_providers
-                            .map(
-                                (provider: any) => `<li>
-                                <a title="${provider.name}" class="fw-button fw-socialaccount fw-${provider.id}"
-                                    href="${provider.login_url}">
-                                        <span class="fab fa-${socialProviderIcon(provider.id)}"></span>
-                                            ${gettext("Sign up with")} ${provider.name}
-                                </a>
-                            </li>`
-                            )
-                            .join("")}
-                    </ul>
-                </div>`
-                        : ""
-                }
-            </div>
-            <div class="fw-login-right">
-                <form>
-                    <ul id="non-field-errors" class="fw-errorlist"></ul>
-                    <div class="input-wrapper">
-                        <label for="id-username">${gettext("Choose your username")}</label>
-                        <input type="text" name="username" placeholder="${gettext("Username")}" autofocus="autofocus" minlength="1" maxlength="150" required="" id="id-username" autocomplete="username">
-                        <ul id="id-username-errors" class="fw-errorlist"></ul>
-                    </div>
-                    <div class="input-wrapper">
-                        <label for="id-password1">${gettext("Create a password")}</label>
-                        <input type="password" name="password1" placeholder="${gettext("Password")}" required="" id="id-password1" autocomplete="new-password">
-                        <ul id="id-password1-errors" class="fw-errorlist"></ul>
-                    </div>
-                    <div class="input-wrapper">
-                        <label for="id-password2">${gettext("Confirm your password")}</label>
-                        <input type="password" name="password2" placeholder="${gettext("Password (again)")}" required="" id="id-password2" autocomplete="new-password">
-                        <ul id="id-password2-errors" class="fw-errorlist"></ul>
-                    </div>
-                    <div class="input-wrapper">
-                        <label for="id-email">${gettext("E-mail address")}</label>
-                        <input type="email" name="email" placeholder="${gettext("E-mail address")}" required="" id="id-email" autocomplete="email">
-                        <ul id="id-email-errors" class="fw-errorlist"></ul>
-                    </div>
-                    <div class="submit-wrapper">
-                        <button class="fw-button fw-dark fw-uppercase" id="signup-submit" type="submit">${gettext("Sign up")}</button>
-                    </div>
-                </form>
-            </div>`
-        } else {
-            this.contents = `<div class="fw-login-left">
-                <h1 class="fw-login-title">${gettext("Sign Up Closed")}</h1>
-                <p>${gettext("We are sorry, but the sign up is currently closed.")}</p>
-            </div>`
-        }
+    }
+
+    render(): void {
+        this.dom = document.createElement("body")
+        this.dom.classList.add("fw-login-page")
+        this.dom.classList.add("fw-scrollable")
+        this.dom.innerHTML = signupWindowTemplate({
+            language: this.language,
+            socialaccount_providers: this.socialaccount_providers,
+            settings: (this.app.settings || {}) as Record<string, any>,
+            footerLinks: this.footerLinks,
+            registrationClosed: !this.app.settings?.REGISTRATION_OPEN
+        })
+        document.body = this.dom
+        initFloatingLabels(this.dom)
+        ensureCSS([staticUrl("css/login.css")])
+        setDocTitle(this.title, this.app as {name: string})
+        new FeedbackTab(this.app).init()
     }
 
     bind(): void {
@@ -120,7 +85,7 @@ export class Signup extends PreloginPage {
             const idPassword2Errors = document.querySelector("#id-password2-errors")
             const idEmail = document.querySelector("#id-email") as HTMLInputElement
             const idEmailErrors = document.querySelector("#id-email-errors")
-            const fwContents = document.querySelector(".fw-contents")
+            const fwContents = document.querySelector(".fw-login-card-contents")
 
             if (
                 !nonFieldErrors ||
@@ -181,22 +146,20 @@ export class Signup extends PreloginPage {
             this.app.apiConnectors.auth.signup(sendData)
                 .then(({requiresEmailConfirmation}) => {
                     if (requiresEmailConfirmation) {
-                        fwContents.innerHTML = `<div class="fw-login-left">
-                            <h1 class="fw-login-title">${gettext("Verify Your E-mail Address")}</h1>
-                            <p>
-                                ${interpolate(
-                                    gettext(
-                                        'We have sent an e-mail to <a href="mailto:%(email)s">%(email)s</a> for verification. Follow the link provided to finalize the signup process.'
-                                    ),
-                                    {email},
-                                    true
-                                )}
-                                <br />
-                                ${gettext(
-                                    "Please contact us if you do not receive it within a few minutes."
-                                )}
-                            </p>
-                        </div>`
+                        fwContents.innerHTML = `<h1 class="fw-login-title">${gettext("Verify Your E-mail Address")}</h1>
+                        <p>
+                            ${interpolate(
+                                gettext(
+                                    'We have sent an e-mail to <a href="mailto:%(email)s">%(email)s</a> for verification. Follow the link provided to finalize the signup process.'
+                                ),
+                                {email},
+                                true
+                            )}
+                            <br />
+                            ${gettext(
+                                "Please contact us if you do not receive it within a few minutes."
+                            )}
+                        </p>`
                     } else {
                         window.history.pushState({}, "", "/")
                         this.app.init()

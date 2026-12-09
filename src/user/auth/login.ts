@@ -6,131 +6,18 @@ import {
     ensureCSS,
     escapeText,
     initFloatingLabels,
-    langName,
     setDocTitle,
     staticUrl
 } from "fwtoolkit"
 import {FeedbackTab} from "../../feedback/index.js"
 import {PreloginPage, type PreloginApp} from "../../prelogin/index.js"
-import {socialProviderIcon} from "./social_icons.js"
 
-interface LoginWindowOptions {
-    language: string
-    socialaccount_providers: Array<Record<string, unknown>>
-    settings: Record<string, any>
-    footerLinks: Array<{text: string; link: string; external?: boolean}>
-    showPasswordLogin: boolean
-    showSignup: boolean
-}
+import {loginWindowTemplate} from "./templates.js"
 
 // Design 5: the login page is a small centered window (card) instead of the
 // full pre-login chrome. GDPR: the user has to enter the full username and
 // password (no semi-logged-in account chooser) and the 2FA code when their
 // account requires it.
-const loginWindowTemplate = ({
-    language,
-    socialaccount_providers,
-    settings,
-    footerLinks,
-    showPasswordLogin,
-    showSignup
-}: LoginWindowOptions): string => `
-<div id="fw-wait">
-   <i class="fa fa-spinner fa-pulse"></i>
-</div>
-<div class="fw-login-page-inner">
-    <div class="fw-login-window">
-        <h1 class="fw-login-logo">
-            ${
-                settings?.BRANDING_LOGO
-                    ? `<span class="fw-login-branding-logo"><img src="${staticUrl(settings.BRANDING_LOGO as string)}" alt="Logo" /></span>`
-                    : `<span class="fw-logo-text"></span><img src="${staticUrl("svg/icon.svg")}" alt="Logo" />`
-            }
-        </h1>
-        <p class="fw-login-greeting">${gettext("Hey!")}</p>
-        <h1 class="fw-login-title">${gettext("Log in")}</h1>
-        <div class="fw-login-card-contents">
-        ${
-            settings?.SOCIALACCOUNT_OPEN && socialaccount_providers.length
-                ? `<div class="socialaccount_ballot fw-login-social">
-                    <ul class="socialaccount_providers">
-                        ${socialaccount_providers
-                            .map(
-                                (provider: any) => `<li>
-                                <a title="${escapeText(provider.name)}" class="fw-button fw-socialaccount fw-${escapeText(provider.id)}"
-                                    href="${escapeText(provider.login_url)}">
-                                        <span class="fab fa-${socialProviderIcon(provider.id)}"></span>
-                                            ${gettext("Login with")} ${escapeText(provider.name)}
-                                </a>
-                            </li>`
-                            )
-                            .join("")}
-                    </ul>
-                </div>`
-                : ""
-        }
-        ${
-            showPasswordLogin
-                ? `<form novalidate>
-                    <ul id="non-field-errors" class="fw-errorlist"></ul>
-                    <div class="fw-login-fields">
-                        <div class="fw-floating-field">
-                            <label for="id-login">${gettext("Username")}</label>
-                            <input type="text" name="login" placeholder=" " required="" id="id-login" autocomplete="username" autofocus="autofocus">
-                            <ul id="id-login-errors" class="fw-errorlist"></ul>
-                        </div>
-                        <div class="fw-floating-field">
-                            <label for="id-password">${gettext("Password")}</label>
-                            <input type="password" name="password" placeholder=" " required="" id="id-password" autocomplete="current-password">
-                            <ul id="id-password-errors" class="fw-errorlist"></ul>
-                        </div>
-                        <div class="fw-login-password-extras">
-                            <label for="id-show-password">
-                                <input type="checkbox" id="id-show-password" name="show-password">
-                                ${gettext("Show password")}
-                            </label>
-                            <label for="id-remember">
-                                <input type="checkbox" id="id-remember" name="remember">
-                                ${gettext("Remember me")}
-                            </label>
-                        </div>
-                        <div class="fw-login-2fa-host" id="fw-login-2fa-host" hidden></div>
-                    </div>
-                    <div class="fw-login-submit-row">
-                        <button class="fw-button fw-green fw-dialog-button-primary" type="submit" id="login-submit">${gettext("Continue")}</button>
-                    </div>
-                    <div class="fw-login-secondary-links">
-                        <a id="lost-passwd" href="/account/password-reset/">${gettext("Forgot Password?")}</a>
-                        ${
-                            showSignup
-                                ? `<a id="fw-login-signup" href="/account/sign-up/">${gettext("New here? Sign up")}</a>`
-                                : ""
-                        }
-                    </div>
-                </form>`
-                : ""
-        }
-        </div>
-    </div>
-    <div class="fw-login-footer">
-        <select id="lang-selection" aria-label="${gettext("Select language")}">
-            ${((settings?.LANGUAGES as Array<[string, string]>) || [])
-                .map(
-                    ([code, _name]) =>
-                        `<option value="${code}" ${language === code ? "selected" : ""}>${langName(code)}</option>`
-                )
-                .join("")}
-        </select>
-        <ul class="fw-footer-links">
-            ${footerLinks
-                .map(
-                    fLink =>
-                        `<li><a href="${fLink.link}" target="_blank"${fLink.external ? ' rel="noreferrer"' : ""}>${fLink.text}</a></li>`
-                )
-                .join("")}
-        </ul>
-    </div>
-</div>`
 
 export class LoginPage extends PreloginPage {
     socialaccount_providers: Array<Record<string, unknown>>
@@ -376,14 +263,12 @@ export class LoginPage extends PreloginPage {
                 ".fw-login-card-contents"
             )
             if (contentsEl) {
-                contentsEl.innerHTML = `<div class="fw-login-left">
-                    <h1 class="fw-login-title">${gettext("Verify Your E-mail Address")}</h1>
-                    <p>
-                        ${gettext("We have sent an e-mail to your email address for verification. Follow the link provided to finalize the signup process.")}
-                        <br />
-                        ${gettext("Please contact us if you do not receive it within a few minutes.")}
-                    </p>
-                </div>`
+                contentsEl.innerHTML = `<h1 class="fw-login-title">${gettext("Verify Your E-mail Address")}</h1>
+                <p>
+                    ${gettext("We have sent an e-mail to your email address for verification. Follow the link provided to finalize the signup process.")}
+                    <br />
+                    ${gettext("Please contact us if you do not receive it within a few minutes.")}
+                </p>`
             }
             return
         }
@@ -395,9 +280,11 @@ export class LoginPage extends PreloginPage {
             ) {
                 window.location.reload()
             } else {
+                this.app.resetPage()
                 this.app.init()
             }
         } else {
+            this.app.resetPage()
             this.app.init()
         }
     }

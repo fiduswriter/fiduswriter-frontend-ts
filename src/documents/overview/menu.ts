@@ -355,22 +355,34 @@ export const menuModel = (): MenuModel => ({
             order: 3
         },
         {
+            type: "dropdown",
+            id: "doc_type_selector",
+            title: gettext("All document types"),
+            keys: "Alt-t",
+            content: [
+                {
+                    title: gettext("All document types"),
+                    action: (overview: DocumentOverview) =>
+                        overview.filterByDocumentType(null)
+                }
+            ],
+            order: 4
+        },
+        {
             type: "search",
             icon: "search",
             title: gettext("Search documents"),
             keys: "Alt-s",
             input: (overview, text) => {
                 if (text.length && !currentlySearching) {
-                    overview.initTable(true)
                     currentlySearching = true
-                    overview.table!.on("datatable.init", () =>
-                        overview.table!.search(text)
-                    )
+                    overview.initTable(true)
+                    overview.search(text)
                 } else if (!text.length && currentlySearching) {
-                    overview.initTable(false)
                     currentlySearching = false
+                    overview.initTable(false)
                 } else if (text.length) {
-                    overview.table!.search(text)
+                    overview.search(text)
                 }
             },
             order: 5

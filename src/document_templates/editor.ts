@@ -5,10 +5,12 @@ import {
 } from "@fiduswriter/document-template-editor"
 import {
     ActionToolbar,
+    Dialog,
     addAlert,
     ensureCSS,
     findTarget,
     setDocTitle,
+    staticUrl,
     whenReady
 } from "fwtoolkit"
 
@@ -28,6 +30,7 @@ export class DocTemplatesEditor {
     templateDesigner: any
     dom!: HTMLElement
     private actionToolbar?: ActionToolbar
+    private dialog?: Dialog
 
     constructor(
         {app, user}: {app: AppLike; user: Record<string, unknown>},
@@ -64,17 +67,7 @@ export class DocTemplatesEditor {
                     return
                 }
                 this.render()
-                this.templateDesigner = new DocumentTemplateDesigner(
-                    this.id,
-                    this.template.title,
-                    this.template.content,
-                    this.template.document_styles,
-                    this.citationStyles,
-                    this.template.export_templates,
-                    this.dom.querySelector("#template-editor")!,
-                    this.app.apiConnectors.documentTemplate
-                )
-                this.templateDesigner.init()
+                this.openDialog()
                 this.initActions()
                 this.bind()
             })
@@ -114,6 +107,53 @@ export class DocTemplatesEditor {
         setDocTitle(gettext("Template Editor"), this.app)
         const feedbackTab = new FeedbackTab(this.app)
         feedbackTab.init()
+    }
+
+    /**
+     * The designer is presented in a dialog with the three designer tabs
+     * (boards 61–64). Save and Cancel live in the title bar.
+     */
+    private openDialog(): void {
+        const dialog = new Dialog({
+            id: "template-editor-dialog",
+            title: gettext("Edit template"),
+            width: 960,
+            scroll: true,
+            buttonsTop: true,
+            body: '<div id="template-editor"></div><ul class="fw-errorlist"></ul>',
+            onClose: () => this.app.goTo("/templates/"),
+            buttons: [
+                {
+                    id: "template-editor-save",
+                    text: gettext("Save"),
+                    classes: "fw-green fw-dialog-button-primary",
+                    click: () => {
+                        this.save().then(() => dialog.close())
+                    }
+                },
+                {
+                    id: "template-editor-cancel",
+                    text: gettext("Cancel"),
+                    classes: "fw-dialog-button-link",
+                    click: () => dialog.close()
+                }
+            ]
+        })
+        this.dialog = dialog
+        dialog.open()
+
+        this.templateDesigner = new DocumentTemplateDesigner(
+            this.id,
+            this.template.title,
+            this.template.content,
+            this.template.document_styles,
+            this.citationStyles,
+            this.template.export_templates,
+            dialog.dialogEl.querySelector("#template-editor") as HTMLElement,
+            this.app.apiConnectors.documentTemplate,
+            {tabs: true}
+        )
+        this.templateDesigner.init()
     }
 
     showErrors(errors: Record<string, string[]>): void {
@@ -181,6 +221,7 @@ export class DocTemplatesEditor {
     close(): void {
         this.actionToolbar?.destroy()
         this.actionToolbar = undefined
+        this.dialog?.close()
     }
 
     bind(): void {

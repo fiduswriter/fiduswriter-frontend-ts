@@ -41,10 +41,22 @@ class MockDocumentTemplateExporter {
 
 jest.unstable_mockModule("fwtoolkit", () => ({
     ActionToolbar: MockActionToolbar,
+    Dialog: class {
+        options: Record<string, any>
+        dialogEl = document.createElement("div")
+        constructor(options: Record<string, any>) {
+            this.options = options
+        }
+        open(): void {}
+        close(): void {
+            this.options.onClose?.()
+        }
+    },
     addAlert: jest.fn(),
     ensureCSS: jest.fn(),
     findTarget: () => false,
     setDocTitle: jest.fn(),
+    staticUrl: (path: string) => path,
     whenReady: () => Promise.resolve()
 }))
 
