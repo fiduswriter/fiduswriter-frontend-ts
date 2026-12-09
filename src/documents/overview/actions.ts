@@ -1269,6 +1269,7 @@ export class DocumentOverviewActions {
             height: 520,
             title: `${gettext("Document Settings")}: ${escapeText(doc.title as string)}`,
             body,
+            buttonsTop: true,
             buttons: [
                 {
                     text: gettext("Submit"),

@@ -209,10 +209,10 @@
         "install-hooks": "husky"
     },
     "dependencies": {
-        "@fiduswriter/bibliography-manager": "^0.1.42",
+        "@fiduswriter/bibliography-manager": "^0.1.43",
         "@fiduswriter/document": "^0.3.44",
-        "@fiduswriter/document-template-editor": "^0.1.27",
-        "@fiduswriter/editor": "^0.2.74",
+        "@fiduswriter/document-template-editor": "^0.1.28",
+        "@fiduswriter/editor": "^0.2.75",
         "@fiduswriter/image-manager": "^0.1.33",
         "downloadjs": "^1.4.7",
         "fast-deep-equal": "^3.1.3",
