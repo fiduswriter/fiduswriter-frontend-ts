@@ -111,9 +111,24 @@ export class DocTemplatesEditor {
 
     /**
      * The designer is presented in a dialog with the three designer tabs
-     * (boards 61–64). Save and Cancel live in the title bar.
+     * (boards 61–64). Save and Cancel live in the title bar. Save stays
+     * disabled until the template has been changed (design 5).
      */
     private openDialog(): void {
+        const setSaveEnabled = (enabled: boolean) => {
+            const saveBtn = this.dialog?.dialogEl.querySelector(
+                "#template-editor-save"
+            )
+            if (!saveBtn) {
+                return
+            }
+            saveBtn.classList.toggle("fw-disabled", !enabled)
+            if (enabled) {
+                saveBtn.removeAttribute("disabled")
+            } else {
+                saveBtn.setAttribute("disabled", "")
+            }
+        }
         const dialog = new Dialog({
             id: "template-editor-dialog",
             title: gettext("Edit template"),
@@ -127,8 +142,12 @@ export class DocTemplatesEditor {
                     id: "template-editor-save",
                     text: gettext("Save"),
                     classes: "fw-green fw-dialog-button-primary",
+                    disabled: true,
                     click: () => {
-                        this.save().then(() => dialog.close())
+                        this.save().then(() => {
+                            setSaveEnabled(false)
+                            dialog.close()
+                        })
                     }
                 },
                 {
@@ -151,7 +170,10 @@ export class DocTemplatesEditor {
             this.template.export_templates,
             dialog.dialogEl.querySelector("#template-editor") as HTMLElement,
             this.app.apiConnectors.documentTemplate,
-            {tabs: true}
+            {
+                tabs: true,
+                onChange: () => setSaveEnabled(true)
+            }
         )
         this.templateDesigner.init()
     }

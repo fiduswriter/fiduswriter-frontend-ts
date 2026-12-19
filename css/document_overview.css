@@ -13,6 +13,63 @@
     color: var(--cs-light-text-secondary);
 }
 
+/* Design 5 (boards 09/13): mouse-hover highlight of table rows. */
+.fw-document-table tbody tr:hover {
+    background-color: var(--fw-surface-2);
+}
+
+/* Design 5: the per-row action icons are brand green. */
+.fw-document-table .doc-row-actions .revisions,
+.fw-document-table .doc-row-actions .doc-row-kebab,
+.fw-document-table .doc-row-actions .delete-document {
+    color: var(--fw-brand);
+    cursor: pointer;
+}
+
+.fw-document-table .doc-row-actions .doc-row-kebab:hover,
+.fw-document-table .doc-row-actions .revisions:hover {
+    color: var(--fw-brand-hover);
+}
+
+/* The kebab menu hangs below its button. */
+.doc-row-actions {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.doc-row-menu {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 4px);
+    z-index: 30;
+    min-width: 150px;
+}
+
+/* Design 5: date and time on two lines. */
+.fw-document-table td br {
+    line-height: 1.6;
+}
+
+/* Design 5 (boards 06/08): bulk actions for the mobile card list. The bar
+   is shown only while at least one document is selected. */
+.fw-document-cards-bulk {
+    display: flex;
+    align-items: center;
+    gap: var(--fw-space-2);
+    margin-bottom: var(--fw-space-2);
+}
+
+.fw-document-cards-bulk[hidden] {
+    display: none;
+}
+
+.fw-document-cards-bulk-count {
+    margin-inline-end: auto;
+    color: var(--fw-text-secondary);
+}
+
 /* Design 5: below 500px the overview shows a card list instead of a table
    (boards 06/08). */
 @media (max-width: 500px) {

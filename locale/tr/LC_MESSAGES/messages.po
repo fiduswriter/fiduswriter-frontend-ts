@@ -4,9 +4,14 @@
 #
 msgid ""
 msgstr ""
-"Language: tr\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+msgid "%s documents selected"
+msgstr ""
+
+msgid "1 document selected"
+msgstr ""
 
 msgid "Accept all invites"
 msgstr "Tüm davetleri kabul et"
@@ -38,25 +43,29 @@ msgstr "Avantajları"
 msgid "All document templates updated!"
 msgstr "Tüm belge şablonları güncellendi!"
 
+msgid "All document types"
+msgstr ""
+
 msgid "All documents updated!"
 msgstr "Tüm belgeler güncellendi!"
 
 msgid "All documents, document templates and document snapshots updated!"
-msgstr ""
-"Tüm belgeler, belge şablonları ve belge anlık görüntüleri güncellendi!"
+msgstr "Tüm belgeler, belge şablonları ve belge anlık görüntüleri güncellendi!"
 
 msgid "All fields are required!"
 msgstr "Tüm alanlar zorunludur!"
 
-msgid ""
-"Are you sure you want to disable two-factor authentication? This will reduce"
-" the security of your account."
+msgid "Already have an account? Log in"
 msgstr ""
-"İki faktörlü kimlik doğrulamayı devre dışı bırakmak istediğinizden emin "
-"misiniz? Bu hesabınızın güvenliğini azaltacaktır."
+
+msgid "Are you sure you want to disable two-factor authentication? This will reduce the security of your account."
+msgstr "İki faktörlü kimlik doğrulamayı devre dışı bırakmak istediğinizden emin misiniz? Bu hesabınızın güvenliğini azaltacaktır."
 
 msgid "Authenticator code"
 msgstr "Kimlik doğrulayıcı kodu"
+
+msgid "Basics"
+msgstr ""
 
 msgid "Bibliography"
 msgstr "Kaynakça"
@@ -79,12 +88,8 @@ msgstr "Şifre değiştir"
 msgid "Change picture"
 msgstr "Resmi değiştir"
 
-msgid ""
-"Check spelling and grammar while typing with the built-in LingoTweaker "
-"checker. It runs entirely in your browser; no external server is needed."
-msgstr ""
-"Yerleşik LingoTweaker denetleyicisi ile yazarken yazım ve dilbilgisini "
-"kontrol edin. Tamamen tarayıcınızda çalışır; harici sunucuya gerek yoktur."
+msgid "Check spelling and grammar while typing with the built-in LingoTweaker checker. It runs entirely in your browser; no external server is needed."
+msgstr "Yerleşik LingoTweaker denetleyicisi ile yazarken yazım ve dilbilgisini kontrol edin. Tamamen tarayıcınızda çalışır; harici sunucuya gerek yoktur."
 
 msgid "Choose document template"
 msgstr "Belge şablonunu seçin"
@@ -95,12 +100,8 @@ msgstr "Yeni belgenin şifreleme türünü seçin."
 msgid "Choose your username"
 msgstr "Kullanıcı adınızı seçin"
 
-msgid ""
-"Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual"
-" citation: @@entry_key. Multiple sources: @key1;key2"
-msgstr ""
-"Alıntı: @entry_key – isteğe bağlı son ek: @entry_key[prefix][locator]. "
-"Metinsel alıntı: @@entry_key. Çoklu kaynaklar: @key1;key2"
+msgid "Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual citation: @@entry_key. Multiple sources: @key1;key2"
+msgstr "Alıntı: @entry_key – isteğe bağlı son ek: @entry_key[prefix][locator]. Metinsel alıntı: @@entry_key. Çoklu kaynaklar: @key1;key2"
 
 msgid "Citations with Citation Style Language"
 msgstr "Atıf Stili Diliyle Yapılan Atıflar"
@@ -141,10 +142,8 @@ msgstr "Birincil ayarı onaylayın"
 msgid "Confirm the new password"
 msgstr "Yeni şifreyi onaylayın"
 
-msgid ""
-"Confirm with your account password and a code from your authenticator app:"
-msgstr ""
-"Hesap şifreniz ve kimlik doğrulayıcı uygulamanızdaki bir kodla onaylayın:"
+msgid "Confirm with your account password and a code from your authenticator app:"
+msgstr "Hesap şifreniz ve kimlik doğrulayıcı uygulamanızdaki bir kodla onaylayın:"
 
 msgid "Confirm your password"
 msgstr "Şifrenizi onaylayın"
@@ -157,6 +156,9 @@ msgstr "Bağlamak"
 
 msgid "Contacts"
 msgstr "Kişiler"
+
+msgid "Continue"
+msgstr ""
 
 msgid "Continuous spell and grammar checking"
 msgstr "Sürekli yazım ve dil bilgisi denetimi"
@@ -215,6 +217,9 @@ msgstr "QR kodu oluşturulamadı. Lütfen aşağıdaki gizli anahtarı kullanın
 msgid "Could not load access rights."
 msgstr "Erişim hakları yüklenemedi."
 
+msgid "Could not log in."
+msgstr ""
+
 msgid "Could not move document"
 msgstr "Belge taşınamadı"
 
@@ -256,6 +261,9 @@ msgstr "Yeni klasör oluştur"
 
 msgid "Created"
 msgstr "Oluşturuldu"
+
+msgid "Created:"
+msgstr ""
 
 msgid "Cross-reference: @#target-id"
 msgstr "Çapraz referans: @#hedef-id"
@@ -299,14 +307,14 @@ msgstr "Belge şablonları silinsin mi?"
 msgid "Delete the documents that have been selected."
 msgstr "Seçilen belgeleri silin."
 
+msgid "Describe briefly what happened."
+msgstr ""
+
 msgid "Description"
 msgstr "Tanım"
 
 msgid "Did you encounter an error or bug?"
 msgstr "Bir hata veya hatayla mı karşılaştınız?"
-
-msgid "Disable 2FA"
-msgstr "2FA'yı devre dışı bırak"
 
 msgid "Disable Two-Factor Authentication"
 msgstr "İki Faktörlü Kimlik Doğrulamayı Devre Dışı Bırak"
@@ -362,8 +370,14 @@ msgstr "Belge şablonlarının yüklenmesi başarısız oldu."
 msgid "Document Templates Overview"
 msgstr "Belge Şablonlarına Genel Bakış"
 
+msgid "Document type"
+msgstr ""
+
 msgid "Documents"
 msgstr "Belgeler"
+
+msgid "Done"
+msgstr "Tamamlamak\""
 
 msgid "Download"
 msgstr "İndir"
@@ -390,14 +404,16 @@ msgid "E-mail address or username"
 msgstr "E-posta adresi veya kullanıcı adı"
 
 msgid "Easier collaboration — no need to share passwords with collaborators."
-msgstr ""
-"Daha kolay işbirliği; şifreleri ortak çalışanlarla paylaşmaya gerek yok."
+msgstr "Daha kolay işbirliği; şifreleri ortak çalışanlarla paylaşmaya gerek yok."
 
 msgid "edit documents"
 msgstr "belgeleri düzenle"
 
 msgid "Edit profile picture"
 msgstr "Profil resmini düzenle"
+
+msgid "Edit template"
+msgstr ""
 
 msgid "Editing with ProseMirror"
 msgstr "ProseMirror ile düzenleme"
@@ -417,9 +433,6 @@ msgstr "E-posta başarıyla silindi!"
 msgid "Email verified!"
 msgstr "E-posta doğrulandı!"
 
-msgid "Enable 2FA"
-msgstr "2FA'yı etkinleştir"
-
 msgid "Enable inline math typing ($)"
 msgstr "Satır içi matematik yazmayı etkinleştir ($)"
 
@@ -438,12 +451,8 @@ msgstr "Şifreli"
 msgid "Encrypted Document"
 msgstr "Şifreli Belge"
 
-msgid ""
-"Encrypted documents protect your content so that only people with the "
-"password can read it."
-msgstr ""
-"Şifrelenmiş belgeler içeriğinizi yalnızca parolaya sahip kişilerin "
-"okuyabileceği şekilde korur."
+msgid "Encrypted documents protect your content so that only people with the password can read it."
+msgstr "Şifrelenmiş belgeler içeriğinizi yalnızca parolaya sahip kişilerin okuyabileceği şekilde korur."
 
 msgid "End-to-end encrypted document"
 msgstr "Uçtan uca şifrelenmiş belge"
@@ -505,18 +514,11 @@ msgstr "Seçilen belgeleri BITS dosyaları olarak dışa aktarın."
 msgid "Export the documents that have been selected as Epub files."
 msgstr "Seçilen belgeleri Epub dosyaları olarak dışa aktarın."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files including their "
-"templates."
-msgstr ""
-"Seçilen belgeleri şablonlarıyla birlikte FIDUS dosyaları olarak dışa "
-"aktarın."
+msgid "Export the documents that have been selected as FIDUS files including their templates."
+msgstr "Seçilen belgeleri şablonlarıyla birlikte FIDUS dosyaları olarak dışa aktarın."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files without their "
-"templates."
-msgstr ""
-"FIDUS dosyası olarak seçilen belgeleri şablonları olmadan dışa aktarın."
+msgid "Export the documents that have been selected as FIDUS files without their templates."
+msgstr "FIDUS dosyası olarak seçilen belgeleri şablonları olmadan dışa aktarın."
 
 msgid "Export the documents that have been selected as HTML files."
 msgstr "Seçilen belgeleri HTML dosyaları olarak dışa aktarın."
@@ -542,6 +544,9 @@ msgstr "Seçilen belgeleri Tyst dosyaları olarak dışa aktarın."
 msgid "Exporting..."
 msgstr "Dışa aktarılıyor..."
 
+msgid "Extensions"
+msgstr ""
+
 msgid "Failed to change passphrase: "
 msgstr "Parola değiştirilemedi:"
 
@@ -558,9 +563,7 @@ msgid "Forgot Password?"
 msgstr "Parolanızı mı unuttunuz?"
 
 msgid "Full access rights options including tracked changes and review modes."
-msgstr ""
-"İzlenen değişiklikler ve inceleme modları dahil tam erişim hakları "
-"seçenekleri."
+msgstr "İzlenen değişiklikler ve inceleme modları dahil tam erişim hakları seçenekleri."
 
 msgid "Give a brief description of what has happened."
 msgstr "Ne olup bittiğine dair kısa bir açıklama yapın."
@@ -568,20 +571,14 @@ msgstr "Ne olup bittiğine dair kısa bir açıklama yapın."
 msgid "Go to contacts"
 msgstr "Kişilere git"
 
-msgid ""
-"I am aware that I am signing up for a test account and that service may be "
-"ended abruptly and without notice, leaving me without my files."
+msgid "Hey!"
 msgstr ""
-"Bir test hesabına kaydolduğumun ve bu hizmetin aniden ve bildirimde "
-"bulunulmadan sonlandırılabileceğinin ve dosyalarımdan mahrum kalabileceğimin"
-" farkındayım."
 
-msgid ""
-"If you lose the password or passphrase, there is no way to recover the "
-"document."
-msgstr ""
-"Parolanızı veya parolanızı kaybederseniz belgeyi kurtarmanın hiçbir yolu "
-"yoktur."
+msgid "I am aware that I am signing up for a test account and that service may be ended abruptly and without notice, leaving me without my files."
+msgstr "Bir test hesabına kaydolduğumun ve bu hizmetin aniden ve bildirimde bulunulmadan sonlandırılabileceğinin ve dosyalarımdan mahrum kalabileceğimin farkındayım."
+
+msgid "If you lose the password or passphrase, there is no way to recover the document."
+msgstr "Parolanızı veya parolanızı kaybederseniz belgeyi kurtarmanın hiçbir yolu yoktur."
 
 msgid "Images"
 msgstr "Görseller"
@@ -628,20 +625,17 @@ msgstr "Dil"
 msgid "Last changed"
 msgstr "Son değişiklik"
 
+msgid "Last changed:"
+msgstr ""
+
 msgid "Last name"
 msgstr "Soy isim"
 
-msgid ""
-"Leaving an empty folder will delete it. Do you really want to delete this "
-"folder?"
-msgstr ""
-"Boş bir klasör bırakmak onu siler. Bu klasörü gerçekten silmek istiyor "
-"musunuz?"
+msgid "Leaving an empty folder will delete it. Do you really want to delete this folder?"
+msgstr "Boş bir klasör bırakmak onu siler. Bu klasörü gerçekten silmek istiyor musunuz?"
 
 msgid "Limited access rights options (no tracked changes or review modes)."
-msgstr ""
-"Sınırlı erişim hakları seçenekleri (izlenen değişiklik veya inceleme modu "
-"yok)."
+msgstr "Sınırlı erişim hakları seçenekleri (izlenen değişiklik veya inceleme modu yok)."
 
 msgid "Loading access rights…"
 msgstr "Erişim hakları yükleniyor…"
@@ -664,11 +658,17 @@ msgstr "bibliyografya kütüphanesini yönet"
 msgid "manage image files"
 msgstr "görüntü dosyalarını yönet"
 
+msgid "Menu"
+msgstr ""
+
 msgid "Message delivered"
 msgstr "Mesaj teslim edildi"
 
 msgid "Message delivered successfully!"
 msgstr "Mesaj başarıyla iletildi!"
+
+msgid "More actions"
+msgstr ""
 
 msgid "Move document"
 msgstr "Belgeyi taşı"
@@ -688,8 +688,8 @@ msgstr "İsim"
 msgid "New email address is required!"
 msgstr "Yeni e-posta adresi gerekli!"
 
-msgid "New here?"
-msgstr "Burada yeni misin?"
+msgid "New here? Sign up"
+msgstr ""
 
 msgid "New password"
 msgstr "Yeni Şifre"
@@ -751,15 +751,14 @@ msgstr "Belgeyi yalnızca şifreye sahip kişiler okuyabilir."
 msgid "Or enter this code manually:"
 msgstr "Veya bu kodu manuel olarak girin:"
 
-msgid ""
-"Other users have requested to connect with you. Go to the contacts page to "
-"accept their invites."
-msgstr ""
-"Diğer kullanıcılar sizinle bağlantı kurmayı talep etti. Davetlerini kabul "
-"etmek için kişiler sayfasına gidin."
+msgid "Other users have requested to connect with you. Go to the contacts page to accept their invites."
+msgstr "Diğer kullanıcılar sizinle bağlantı kurmayı talep etti. Davetlerini kabul etmek için kişiler sayfasına gidin."
 
 msgid "Owner"
 msgstr "Mal sahibi"
+
+msgid "Owner:"
+msgstr ""
 
 msgid "Page not found"
 msgstr "Sayfa bulunamadı"
@@ -786,11 +785,7 @@ msgid "Please confirm the new password!"
 msgstr "Lütfen yeni şifreyi onaylayın!"
 
 msgid "Please contact us if you do not receive it within a few minutes."
-msgstr ""
-"Birkaç dakika içinde elinize ulaşmazsa lütfen bizimle iletişime geçin."
-
-msgid "Please enter a 6-digit code."
-msgstr "Lütfen 6 haneli kodu giriniz."
+msgstr "Birkaç dakika içinde elinize ulaşmazsa lütfen bizimle iletişime geçin."
 
 msgid "Please enter your password."
 msgstr "Lütfen şifrenizi giriniz."
@@ -801,23 +796,26 @@ msgstr "Birincil adres"
 msgid "Privacy policy"
 msgstr "Gizlilik politikası"
 
-msgid ""
-"Really delete your account? Type in your username and password below to "
-"confirm deletion."
+msgid "Profile image"
 msgstr ""
-"Hesabınız gerçekten silinsin mi? Silme işlemini onaylamak için aşağıya "
-"kullanıcı adınızı ve şifrenizi yazın."
+
+msgid "Profile saved."
+msgstr ""
+
+msgid "Really delete your account? Type in your username and password below to confirm deletion."
+msgstr "Hesabınız gerçekten silinsin mi? Silme işlemini onaylamak için aşağıya kullanıcı adınızı ve şifrenizi yazın."
 
 msgid "Recover with recovery key"
 msgstr "Kurtarma anahtarıyla kurtarın"
+
+msgid "Recovery codes"
+msgstr ""
 
 msgid "Recovery failed: "
 msgstr "Kurtarma başarısız oldu:"
 
 msgid "Recovery failed. Please check your recovery key and try again."
-msgstr ""
-"Kurtarma başarısız oldu. Lütfen kurtarma anahtarınızı kontrol edip tekrar "
-"deneyin."
+msgstr "Kurtarma başarısız oldu. Lütfen kurtarma anahtarınızı kontrol edip tekrar deneyin."
 
 msgid "Recreate"
 msgstr "Yeniden oluştur"
@@ -861,12 +859,8 @@ msgstr "Kaydedilen anlık görüntüler"
 msgid "Saved template"
 msgstr "Kayıtlı şablon"
 
-msgid ""
-"Scan this QR code with your authenticator app (Google Authenticator, Authy, "
-"etc.)"
-msgstr ""
-"Bu QR kodunu kimlik doğrulayıcı uygulamanızla (Google Authenticator, Authy "
-"vb.) tarayın."
+msgid "Scan this QR code with your authenticator app (Google Authenticator, Authy, etc.)"
+msgstr "Bu QR kodunu kimlik doğrulayıcı uygulamanızla (Google Authenticator, Authy vb.) tarayın."
 
 msgid "Search contacts"
 msgstr "Kişileri arayın"
@@ -876,6 +870,9 @@ msgstr "Belgeleri arayın"
 
 msgid "Select a file"
 msgstr "Bir dosya seçin"
+
+msgid "Select all"
+msgstr ""
 
 msgid "Select document template for copies"
 msgstr "Kopyalar için belge şablonunu seçin"
@@ -916,6 +913,9 @@ msgstr "Seçilen belgeleri paylaşın."
 msgid "Share your document with others"
 msgstr "Belgenizi başkalarıyla paylaşın"
 
+msgid "Show password"
+msgstr "Şifreyi göster\""
+
 msgid "Sign up"
 msgstr "Üye olmak"
 
@@ -946,19 +946,17 @@ msgstr "Anlık görüntüler"
 msgid "Social Account Provider"
 msgstr "Sosyal Hesap Sağlayıcı"
 
-msgid ""
-"Some copies of your files may temporarily be kept in our backup system, but "
-"also these will disappear automatically in due time."
+msgid "Social Account Providers"
 msgstr ""
-"Dosyalarınızın bazı kopyaları geçici olarak yedekleme sistemimizde "
-"tutulabileceği gibi, bunlar da zamanla otomatik olarak kaybolacaktır."
+
+msgid "Some copies of your files may temporarily be kept in our backup system, but also these will disappear automatically in due time."
+msgstr "Dosyalarınızın bazı kopyaları geçici olarak yedekleme sistemimizde tutulabileceği gibi, bunlar da zamanla otomatik olarak kaybolacaktır."
 
 msgid "Staff accounts have to be deleted through the admin interface."
-msgstr ""
-"Personel hesaplarının yönetici arayüzü aracılığıyla silinmesi gerekir."
+msgstr "Personel hesaplarının yönetici arayüzü aracılığıyla silinmesi gerekir."
 
-msgid "submit"
-msgstr "göndermek"
+msgid "Store these recovery codes somewhere safe. Each can be used once to sign in if you lose your authenticator device."
+msgstr ""
 
 msgid "Submit"
 msgstr "Gönder"
@@ -971,6 +969,9 @@ msgstr "Teknik destek"
 
 msgid "Technical support"
 msgstr "Teknik destek"
+
+msgid "Template actions"
+msgstr ""
 
 msgid "Template Editor"
 msgstr "Şablon Düzenleyici"
@@ -1035,12 +1036,8 @@ msgstr "Sunucu belge içeriğine erişemiyor."
 msgid "This document will be saved as encrypted."
 msgstr "Bu belge şifrelenmiş olarak kaydedilecek."
 
-msgid ""
-"This e-mail confirmation link expired or is invalid. Please try to open "
-"another account."
-msgstr ""
-"Bu e-posta onay bağlantısının süresi dolmuş veya geçersiz. Lütfen başka bir "
-"hesap açmayı deneyin."
+msgid "This e-mail confirmation link expired or is invalid. Please try to open another account."
+msgstr "Bu e-posta onay bağlantısının süresi dolmuş veya geçersiz. Lütfen başka bir hesap açmayı deneyin."
 
 msgid "This field is required."
 msgstr "Bu alan gereklidir."
@@ -1049,8 +1046,7 @@ msgid "This is not a valid email."
 msgstr "Bu geçerli bir e-posta değil."
 
 msgid "This is optional. You can also use a per-document password instead."
-msgstr ""
-"Bu isteğe bağlıdır. Bunun yerine belge başına şifre de kullanabilirsiniz."
+msgstr "Bu isteğe bağlıdır. Bunun yerine belge başına şifre de kullanabilirsiniz."
 
 msgid "This person is already in your contacts!"
 msgstr "Bu kişi zaten kişileriniz arasında!"
@@ -1073,12 +1069,8 @@ msgstr "Tip"
 msgid "Type @ in the editor to insert a citation or cross-reference:"
 msgstr "Alıntı veya çapraz referans eklemek için düzenleyiciye @ yazın:"
 
-msgid ""
-"Type $ in the editor followed by LaTeX math to insert an equation inline, "
-"e.g. $x^2. Press Enter or Tab to confirm."
-msgstr ""
-"Satır içi bir denklem eklemek için düzenleyiciye $ yazın ve ardından LaTeX "
-"math yazın, ör. $x^2. Onaylamak için Enter veya Sekme tuşuna basın."
+msgid "Type $ in the editor followed by LaTeX math to insert an equation inline, e.g. $x^2. Press Enter or Tab to confirm."
+msgstr "Satır içi bir denklem eklemek için düzenleyiciye $ yazın ve ardından LaTeX math yazın, ör. $x^2. Onaylamak için Enter veya Sekme tuşuna basın."
 
 msgid "Undefined"
 msgstr "Tanımlanmamış"
@@ -1119,14 +1111,8 @@ msgstr "Kullanıcı"
 msgid "Username"
 msgstr "Kullanıcı adı"
 
-msgid "Username or e-mail"
-msgstr "Kullanıcı adı veya e-posta"
-
 msgid "Verified"
 msgstr "Doğrulandı"
-
-msgid "Verify"
-msgstr "Doğrulamak"
 
 msgid "Verify Your E-mail Address"
 msgstr "E-Posta Adresinizi Doğrulayın"
@@ -1137,19 +1123,11 @@ msgstr "Üzgünüz ama kayıt işlemi şu anda kapalı."
 msgid "We cannot reverse an account deletion."
 msgstr "Hesap silme işlemini geri alamayız."
 
-msgid ""
-"We have sent an e-mail to your email address for verification. Follow the "
-"link provided to finalize the signup process."
-msgstr ""
-"Doğrulama için e-posta adresinize bir e-posta gönderdik. Kayıt işlemini "
-"tamamlamak için verilen bağlantıyı takip edin."
+msgid "We have sent an e-mail to your email address for verification. Follow the link provided to finalize the signup process."
+msgstr "Doğrulama için e-posta adresinize bir e-posta gönderdik. Kayıt işlemini tamamlamak için verilen bağlantıyı takip edin."
 
-msgid ""
-"Would you like to set up a personal passphrase now? This will allow you to "
-"unlock all your encrypted documents with a single passphrase."
-msgstr ""
-"Şimdi kişisel bir parola oluşturmak ister misiniz? Bu, tüm şifrelenmiş "
-"belgelerinizin kilidini tek bir parolayla açmanıza olanak tanır."
+msgid "Would you like to set up a personal passphrase now? This will allow you to unlock all your encrypted documents with a single passphrase."
+msgstr "Şimdi kişisel bir parola oluşturmak ister misiniz? Bu, tüm şifrelenmiş belgelerinizin kilidini tek bir parolayla açmanıza olanak tanır."
 
 msgid "You are currently disconnected from the %(appName)s server."
 msgstr "Şu anda %(appName)s sunucusuyla bağlantınız kesilmiş."
@@ -1157,12 +1135,8 @@ msgstr "Şu anda %(appName)s sunucusuyla bağlantınız kesilmiş."
 msgid "You are viewing a cached version of this page."
 msgstr "Bu sayfanın önbelleğe alınmış bir sürümünü görüntülüyorsunuz."
 
-msgid ""
-"You can also upload a ZIP file that contains one file in any of these "
-"formats as well as images and/or bibtex file."
-msgstr ""
-"Ayrıca bu formatlardan herhangi birinde bir dosyanın yanı sıra resimler "
-"ve/veya bibtex dosyası içeren bir ZIP dosyası da yükleyebilirsiniz."
+msgid "You can also upload a ZIP file that contains one file in any of these formats as well as images and/or bibtex file."
+msgstr "Ayrıca bu formatlardan herhangi birinde bir dosyanın yanı sıra resimler ve/veya bibtex dosyası içeren bir ZIP dosyası da yükleyebilirsiniz."
 
 msgid "You can now log in."
 msgstr "Artık giriş yapabilirsiniz."
@@ -1185,33 +1159,21 @@ msgstr "Çevrimdışıyken bir belgeyi açamazsınız."
 msgid "You cannot share documents of other users"
 msgstr "Diğer kullanıcıların belgelerini paylaşamazsınız"
 
-msgid ""
-"You cannot view the revision history of a document while you are offline."
+msgid "You cannot view the revision history of a document while you are offline."
 msgstr "Çevrimdışıyken bir belgenin düzeltme geçmişini görüntüleyemezsiniz."
 
-msgid ""
-"You have indicated that you have forgotten your password. Please enter your "
-"new password in the form twice."
-msgstr ""
-"Şifrenizi unuttuğunuzu belirtmişsiniz. Lütfen yeni şifrenizi forma iki kez "
-"girin."
+msgid "You have indicated that you have forgotten your password. Please enter your new password in the form twice."
+msgstr "Şifrenizi unuttuğunuzu belirtmişsiniz. Lütfen yeni şifrenizi forma iki kez girin."
 
-msgid ""
-"You must share the password with collaborators manually (unless they use a "
-"personal passphrase)."
-msgstr ""
-"Parolayı ortak çalıştığınız kişilerle manuel olarak paylaşmalısınız (kişisel"
-" bir parola kullanmadıkları sürece)."
+msgid "You must share the password with collaborators manually (unless they use a personal passphrase)."
+msgstr "Parolayı ortak çalıştığınız kişilerle manuel olarak paylaşmalısınız (kişisel bir parola kullanmadıkları sürece)."
 
 msgid "You must type the same password each time."
 msgstr "Her seferinde aynı şifreyi yazmalısınız."
 
-msgid ""
-"You need to set up a personal passphrase before you can import documents."
-msgstr ""
-"Belgeleri içe aktarabilmeniz için önce kişisel bir parola oluşturmanız "
-"gerekir."
+msgid "You need to set up a personal passphrase before you can import documents."
+msgstr "Belgeleri içe aktarabilmeniz için önce kişisel bir parola oluşturmanız gerekir."
 
-msgid ""
-"Your password has been reset and you can now log in with the new password."
+msgid "Your password has been reset and you can now log in with the new password."
 msgstr "Şifreniz sıfırlandı, artık yeni şifrenizle giriş yapabilirsiniz."
+

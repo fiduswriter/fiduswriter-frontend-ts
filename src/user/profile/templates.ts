@@ -9,7 +9,9 @@ export const changeAvatarDialogTemplate = (): string =>
     `<span id="upload-avatar-btn" class="fw-button fw-light fw-large">
         ${gettext("Select a file")}
     </span>
-    <label id="uploaded-avatar-name" class="ajax-upload-label"></label>`
+    <label id="uploaded-avatar-name" class="ajax-upload-label"></label>
+    <img id="avatar-preview" class="fw-avatar-preview" alt="" hidden
+        style="display: block; margin-top: 12px; width: 96px; height: 96px; object-fit: cover; border-radius: 50%;">`
 
 /** A template for the confirmation dialog to delete a user account. */
 export const deleteUserDialogTemplate = (): string =>

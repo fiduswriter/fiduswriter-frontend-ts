@@ -76,6 +76,8 @@ export interface TwoFactorSetupResponse {
 export interface TwoFactorVerifyResponse {
     status: string
     message: string
+    /** One-time backup codes, returned when 2FA is enabled. */
+    recovery_codes?: string[]
 }
 
 export interface TwoFactorStatusResponse {

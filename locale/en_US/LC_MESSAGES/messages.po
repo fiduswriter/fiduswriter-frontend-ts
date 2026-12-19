@@ -4,9 +4,14 @@
 #
 msgid ""
 msgstr ""
-"Language: en_US\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_US\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+msgid "%s documents selected"
+msgstr ""
+
+msgid "1 document selected"
+msgstr ""
 
 msgid "Accept all invites"
 msgstr "Accept all invites"
@@ -38,6 +43,9 @@ msgstr "Advantages"
 msgid "All document templates updated!"
 msgstr "All document templates updated!"
 
+msgid "All document types"
+msgstr ""
+
 msgid "All documents updated!"
 msgstr "All documents updated!"
 
@@ -47,15 +55,17 @@ msgstr "All documents, document templates and document snapshots updated!"
 msgid "All fields are required!"
 msgstr "All fields are required!"
 
-msgid ""
-"Are you sure you want to disable two-factor authentication? This will reduce"
-" the security of your account."
+msgid "Already have an account? Log in"
 msgstr ""
-"Are you sure you want to disable two-factor authentication? This will reduce"
-" the security of your account."
+
+msgid "Are you sure you want to disable two-factor authentication? This will reduce the security of your account."
+msgstr "Are you sure you want to disable two-factor authentication? This will reduce the security of your account."
 
 msgid "Authenticator code"
 msgstr "Authenticator code"
+
+msgid "Basics"
+msgstr ""
 
 msgid "Bibliography"
 msgstr "Bibliography"
@@ -78,12 +88,8 @@ msgstr "Change Password"
 msgid "Change picture"
 msgstr "Change picture"
 
-msgid ""
-"Check spelling and grammar while typing with the built-in LingoTweaker "
-"checker. It runs entirely in your browser; no external server is needed."
-msgstr ""
-"Check spelling and grammar while typing with the built-in LingoTweaker "
-"checker. It runs entirely in your browser; no external server is needed."
+msgid "Check spelling and grammar while typing with the built-in LingoTweaker checker. It runs entirely in your browser; no external server is needed."
+msgstr "Check spelling and grammar while typing with the built-in LingoTweaker checker. It runs entirely in your browser; no external server is needed."
 
 msgid "Choose document template"
 msgstr "Choose document template"
@@ -94,12 +100,8 @@ msgstr "Choose encryption type of new document."
 msgid "Choose your username"
 msgstr "Choose your username"
 
-msgid ""
-"Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual"
-" citation: @@entry_key. Multiple sources: @key1;key2"
-msgstr ""
-"Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual"
-" citation: @@entry_key. Multiple sources: @key1;key2"
+msgid "Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual citation: @@entry_key. Multiple sources: @key1;key2"
+msgstr "Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual citation: @@entry_key. Multiple sources: @key1;key2"
 
 msgid "Citations with Citation Style Language"
 msgstr "Citations with Citation Style Language"
@@ -140,10 +142,8 @@ msgstr "Confirm set primary"
 msgid "Confirm the new password"
 msgstr "Confirm the new password"
 
-msgid ""
-"Confirm with your account password and a code from your authenticator app:"
-msgstr ""
-"Confirm with your account password and a code from your authenticator app:"
+msgid "Confirm with your account password and a code from your authenticator app:"
+msgstr "Confirm with your account password and a code from your authenticator app:"
 
 msgid "Confirm your password"
 msgstr "Confirm your password"
@@ -156,6 +156,9 @@ msgstr "Connect"
 
 msgid "Contacts"
 msgstr "Contacts"
+
+msgid "Continue"
+msgstr ""
 
 msgid "Continuous spell and grammar checking"
 msgstr "Continuous spell and grammar checking"
@@ -214,6 +217,9 @@ msgstr "Could not generate QR code. Please use the secret key below."
 msgid "Could not load access rights."
 msgstr "Could not load access rights."
 
+msgid "Could not log in."
+msgstr ""
+
 msgid "Could not move document"
 msgstr "Could not move document"
 
@@ -255,6 +261,9 @@ msgstr "Create new folder"
 
 msgid "Created"
 msgstr "Created"
+
+msgid "Created:"
+msgstr ""
 
 msgid "Cross-reference: @#target-id"
 msgstr "Cross-reference: @#target-id"
@@ -298,14 +307,14 @@ msgstr "Delete the document templates?"
 msgid "Delete the documents that have been selected."
 msgstr "Delete the documents that have been selected."
 
+msgid "Describe briefly what happened."
+msgstr ""
+
 msgid "Description"
 msgstr "Description"
 
 msgid "Did you encounter an error or bug?"
 msgstr "Did you encounter an error or bug?"
-
-msgid "Disable 2FA"
-msgstr "Disable 2FA"
 
 msgid "Disable Two-Factor Authentication"
 msgstr "Disable Two-Factor Authentication"
@@ -361,8 +370,14 @@ msgstr "Document templates loading failed."
 msgid "Document Templates Overview"
 msgstr "Document Templates Overview"
 
+msgid "Document type"
+msgstr ""
+
 msgid "Documents"
 msgstr "Documents"
+
+msgid "Done"
+msgstr ""
 
 msgid "Download"
 msgstr "Download"
@@ -397,6 +412,9 @@ msgstr "edit documents"
 msgid "Edit profile picture"
 msgstr "Edit profile picture"
 
+msgid "Edit template"
+msgstr ""
+
 msgid "Editing with ProseMirror"
 msgstr "Editing with ProseMirror"
 
@@ -414,9 +432,6 @@ msgstr "Email successfully deleted!"
 
 msgid "Email verified!"
 msgstr "Email verified!"
-
-msgid "Enable 2FA"
-msgstr "Enable 2FA"
 
 msgid "Enable inline math typing ($)"
 msgstr "Enable inline math typing ($)"
@@ -436,12 +451,8 @@ msgstr "Encrypted"
 msgid "Encrypted Document"
 msgstr "Encrypted Document"
 
-msgid ""
-"Encrypted documents protect your content so that only people with the "
-"password can read it."
-msgstr ""
-"Encrypted documents protect your content so that only people with the "
-"password can read it."
+msgid "Encrypted documents protect your content so that only people with the password can read it."
+msgstr "Encrypted documents protect your content so that only people with the password can read it."
 
 msgid "End-to-end encrypted document"
 msgstr "End-to-end encrypted document"
@@ -503,19 +514,11 @@ msgstr "Export the documents that have been selected as BITS files."
 msgid "Export the documents that have been selected as Epub files."
 msgstr "Export the documents that have been selected as Epub files."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files including their "
-"templates."
-msgstr ""
-"Export the documents that have been selected as FIDUS files including their "
-"templates."
+msgid "Export the documents that have been selected as FIDUS files including their templates."
+msgstr "Export the documents that have been selected as FIDUS files including their templates."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files without their "
-"templates."
-msgstr ""
-"Export the documents that have been selected as FIDUS files without their "
-"templates."
+msgid "Export the documents that have been selected as FIDUS files without their templates."
+msgstr "Export the documents that have been selected as FIDUS files without their templates."
 
 msgid "Export the documents that have been selected as HTML files."
 msgstr "Export the documents that have been selected as HTML files."
@@ -541,6 +544,9 @@ msgstr "Export the documents that have been selected as Typst files."
 msgid "Exporting..."
 msgstr "Exporting..."
 
+msgid "Extensions"
+msgstr ""
+
 msgid "Failed to change passphrase: "
 msgstr "Failed to change passphrase:"
 
@@ -557,8 +563,7 @@ msgid "Forgot Password?"
 msgstr "Forgot Password?"
 
 msgid "Full access rights options including tracked changes and review modes."
-msgstr ""
-"Full access rights options including tracked changes and review modes."
+msgstr "Full access rights options including tracked changes and review modes."
 
 msgid "Give a brief description of what has happened."
 msgstr "Give a brief description of what has happened."
@@ -566,19 +571,14 @@ msgstr "Give a brief description of what has happened."
 msgid "Go to contacts"
 msgstr "Go to contacts"
 
-msgid ""
-"I am aware that I am signing up for a test account and that service may be "
-"ended abruptly and without notice, leaving me without my files."
+msgid "Hey!"
 msgstr ""
-"I am aware that I am signing up for a test account and that service may be "
-"ended abruptly and without notice, leaving me without my files."
 
-msgid ""
-"If you lose the password or passphrase, there is no way to recover the "
-"document."
-msgstr ""
-"If you lose the password or passphrase, there is no way to recover the "
-"document."
+msgid "I am aware that I am signing up for a test account and that service may be ended abruptly and without notice, leaving me without my files."
+msgstr "I am aware that I am signing up for a test account and that service may be ended abruptly and without notice, leaving me without my files."
+
+msgid "If you lose the password or passphrase, there is no way to recover the document."
+msgstr "If you lose the password or passphrase, there is no way to recover the document."
 
 msgid "Images"
 msgstr "Images"
@@ -625,15 +625,14 @@ msgstr "Language"
 msgid "Last changed"
 msgstr "Last changed"
 
+msgid "Last changed:"
+msgstr ""
+
 msgid "Last name"
 msgstr "Last name"
 
-msgid ""
-"Leaving an empty folder will delete it. Do you really want to delete this "
-"folder?"
-msgstr ""
-"Leaving an empty folder will delete it. Do you really want to delete this "
-"folder?"
+msgid "Leaving an empty folder will delete it. Do you really want to delete this folder?"
+msgstr "Leaving an empty folder will delete it. Do you really want to delete this folder?"
 
 msgid "Limited access rights options (no tracked changes or review modes)."
 msgstr "Limited access rights options (no tracked changes or review modes)."
@@ -659,11 +658,17 @@ msgstr "manage bibliography library"
 msgid "manage image files"
 msgstr "manage image files"
 
+msgid "Menu"
+msgstr ""
+
 msgid "Message delivered"
 msgstr "Message delivered"
 
 msgid "Message delivered successfully!"
 msgstr "Message delivered successfully!"
+
+msgid "More actions"
+msgstr ""
 
 msgid "Move document"
 msgstr "Move document"
@@ -683,8 +688,8 @@ msgstr "Name"
 msgid "New email address is required!"
 msgstr "New email address is required!"
 
-msgid "New here?"
-msgstr "New here?"
+msgid "New here? Sign up"
+msgstr ""
 
 msgid "New password"
 msgstr "New password"
@@ -746,15 +751,14 @@ msgstr "Only people with the password can read the document."
 msgid "Or enter this code manually:"
 msgstr "Or enter this code manually:"
 
-msgid ""
-"Other users have requested to connect with you. Go to the contacts page to "
-"accept their invites."
-msgstr ""
-"Other users have requested to connect with you. Go to the contacts page to "
-"accept their invites."
+msgid "Other users have requested to connect with you. Go to the contacts page to accept their invites."
+msgstr "Other users have requested to connect with you. Go to the contacts page to accept their invites."
 
 msgid "Owner"
 msgstr "Owner"
+
+msgid "Owner:"
+msgstr ""
 
 msgid "Page not found"
 msgstr "Page not found"
@@ -783,9 +787,6 @@ msgstr "Please confirm the new password!"
 msgid "Please contact us if you do not receive it within a few minutes."
 msgstr "Please contact us if you do not receive it within a few minutes."
 
-msgid "Please enter a 6-digit code."
-msgstr "Please enter a 6-digit code."
-
 msgid "Please enter your password."
 msgstr "Please enter your password."
 
@@ -795,15 +796,20 @@ msgstr "Primary address"
 msgid "Privacy policy"
 msgstr "Privacy policy"
 
-msgid ""
-"Really delete your account? Type in your username and password below to "
-"confirm deletion."
+msgid "Profile image"
 msgstr ""
-"Really delete your account? Type in your username and password below to "
-"confirm deletion."
+
+msgid "Profile saved."
+msgstr ""
+
+msgid "Really delete your account? Type in your username and password below to confirm deletion."
+msgstr "Really delete your account? Type in your username and password below to confirm deletion."
 
 msgid "Recover with recovery key"
 msgstr "Recover with recovery key"
+
+msgid "Recovery codes"
+msgstr ""
 
 msgid "Recovery failed: "
 msgstr "Recovery failed:"
@@ -853,12 +859,8 @@ msgstr "Saved snapshots of"
 msgid "Saved template"
 msgstr "Saved template"
 
-msgid ""
-"Scan this QR code with your authenticator app (Google Authenticator, Authy, "
-"etc.)"
-msgstr ""
-"Scan this QR code with your authenticator app (Google Authenticator, Authy, "
-"etc.)"
+msgid "Scan this QR code with your authenticator app (Google Authenticator, Authy, etc.)"
+msgstr "Scan this QR code with your authenticator app (Google Authenticator, Authy, etc.)"
 
 msgid "Search contacts"
 msgstr "Search contacts"
@@ -868,6 +870,9 @@ msgstr "Search documents"
 
 msgid "Select a file"
 msgstr "Select a file"
+
+msgid "Select all"
+msgstr ""
 
 msgid "Select document template for copies"
 msgstr "Select document template for copies"
@@ -908,6 +913,9 @@ msgstr "Share the documents that have been selected."
 msgid "Share your document with others"
 msgstr "Share your document with others"
 
+msgid "Show password"
+msgstr "Show password\""
+
 msgid "Sign up"
 msgstr "Sign up"
 
@@ -938,18 +946,17 @@ msgstr "Snapshots"
 msgid "Social Account Provider"
 msgstr "Social Account Provider"
 
-msgid ""
-"Some copies of your files may temporarily be kept in our backup system, but "
-"also these will disappear automatically in due time."
+msgid "Social Account Providers"
 msgstr ""
-"Some copies of your files may temporarily be kept in our backup system, but "
-"also these will disappear automatically in due time."
+
+msgid "Some copies of your files may temporarily be kept in our backup system, but also these will disappear automatically in due time."
+msgstr "Some copies of your files may temporarily be kept in our backup system, but also these will disappear automatically in due time."
 
 msgid "Staff accounts have to be deleted through the admin interface."
 msgstr "Staff accounts have to be deleted through the admin interface."
 
-msgid "submit"
-msgstr "submit"
+msgid "Store these recovery codes somewhere safe. Each can be used once to sign in if you lose your authenticator device."
+msgstr ""
 
 msgid "Submit"
 msgstr "Submit"
@@ -962,6 +969,9 @@ msgstr "Tech support"
 
 msgid "Technical support"
 msgstr "Technical support"
+
+msgid "Template actions"
+msgstr ""
 
 msgid "Template Editor"
 msgstr "Template Editor"
@@ -1026,12 +1036,8 @@ msgstr "The server cannot access the document contents."
 msgid "This document will be saved as encrypted."
 msgstr "This document will be saved as encrypted."
 
-msgid ""
-"This e-mail confirmation link expired or is invalid. Please try to open "
-"another account."
-msgstr ""
-"This e-mail confirmation link expired or is invalid. Please try to open "
-"another account."
+msgid "This e-mail confirmation link expired or is invalid. Please try to open another account."
+msgstr "This e-mail confirmation link expired or is invalid. Please try to open another account."
 
 msgid "This field is required."
 msgstr "This field is required."
@@ -1063,12 +1069,8 @@ msgstr "Type"
 msgid "Type @ in the editor to insert a citation or cross-reference:"
 msgstr "Type @ in the editor to insert a citation or cross-reference:"
 
-msgid ""
-"Type $ in the editor followed by LaTeX math to insert an equation inline, "
-"e.g. $x^2. Press Enter or Tab to confirm."
-msgstr ""
-"Type $ in the editor followed by LaTeX math to insert an equation inline, "
-"e.g. $x^2. Press Enter or Tab to confirm."
+msgid "Type $ in the editor followed by LaTeX math to insert an equation inline, e.g. $x^2. Press Enter or Tab to confirm."
+msgstr "Type $ in the editor followed by LaTeX math to insert an equation inline, e.g. $x^2. Press Enter or Tab to confirm."
 
 msgid "Undefined"
 msgstr "Undefined"
@@ -1109,14 +1111,8 @@ msgstr "User"
 msgid "Username"
 msgstr "Username"
 
-msgid "Username or e-mail"
-msgstr "Username or e-mail"
-
 msgid "Verified"
 msgstr "Verified"
-
-msgid "Verify"
-msgstr "Verify"
 
 msgid "Verify Your E-mail Address"
 msgstr "Verify Your E-mail Address"
@@ -1127,19 +1123,11 @@ msgstr "We are sorry, but the sign up is currently closed."
 msgid "We cannot reverse an account deletion."
 msgstr "We cannot reverse an account deletion."
 
-msgid ""
-"We have sent an e-mail to your email address for verification. Follow the "
-"link provided to finalize the signup process."
-msgstr ""
-"We have sent an e-mail to your email address for verification. Follow the "
-"link provided to finalize the signup process."
+msgid "We have sent an e-mail to your email address for verification. Follow the link provided to finalize the signup process."
+msgstr "We have sent an e-mail to your email address for verification. Follow the link provided to finalize the signup process."
 
-msgid ""
-"Would you like to set up a personal passphrase now? This will allow you to "
-"unlock all your encrypted documents with a single passphrase."
-msgstr ""
-"Would you like to set up a personal passphrase now? This will allow you to "
-"unlock all your encrypted documents with a single passphrase."
+msgid "Would you like to set up a personal passphrase now? This will allow you to unlock all your encrypted documents with a single passphrase."
+msgstr "Would you like to set up a personal passphrase now? This will allow you to unlock all your encrypted documents with a single passphrase."
 
 msgid "You are currently disconnected from the %(appName)s server."
 msgstr "You are currently disconnected from the %(appName)s server."
@@ -1147,12 +1135,8 @@ msgstr "You are currently disconnected from the %(appName)s server."
 msgid "You are viewing a cached version of this page."
 msgstr "You are viewing a cached version of this page."
 
-msgid ""
-"You can also upload a ZIP file that contains one file in any of these "
-"formats as well as images and/or bibtex file."
-msgstr ""
-"You can also upload a ZIP file that contains one file in any of these "
-"formats as well as images and/or bibtex file."
+msgid "You can also upload a ZIP file that contains one file in any of these formats as well as images and/or bibtex file."
+msgstr "You can also upload a ZIP file that contains one file in any of these formats as well as images and/or bibtex file."
 
 msgid "You can now log in."
 msgstr "You can now log in."
@@ -1175,34 +1159,21 @@ msgstr "You cannot open a document while you are offline."
 msgid "You cannot share documents of other users"
 msgstr "You cannot share documents of other users"
 
-msgid ""
-"You cannot view the revision history of a document while you are offline."
-msgstr ""
-"You cannot view the revision history of a document while you are offline."
+msgid "You cannot view the revision history of a document while you are offline."
+msgstr "You cannot view the revision history of a document while you are offline."
 
-msgid ""
-"You have indicated that you have forgotten your password. Please enter your "
-"new password in the form twice."
-msgstr ""
-"You have indicated that you have forgotten your password. Please enter your "
-"new password in the form twice."
+msgid "You have indicated that you have forgotten your password. Please enter your new password in the form twice."
+msgstr "You have indicated that you have forgotten your password. Please enter your new password in the form twice."
 
-msgid ""
-"You must share the password with collaborators manually (unless they use a "
-"personal passphrase)."
-msgstr ""
-"You must share the password with collaborators manually (unless they use a "
-"personal passphrase)."
+msgid "You must share the password with collaborators manually (unless they use a personal passphrase)."
+msgstr "You must share the password with collaborators manually (unless they use a personal passphrase)."
 
 msgid "You must type the same password each time."
 msgstr "You must type the same password each time."
 
-msgid ""
-"You need to set up a personal passphrase before you can import documents."
-msgstr ""
-"You need to set up a personal passphrase before you can import documents."
+msgid "You need to set up a personal passphrase before you can import documents."
+msgstr "You need to set up a personal passphrase before you can import documents."
 
-msgid ""
-"Your password has been reset and you can now log in with the new password."
-msgstr ""
-"Your password has been reset and you can now log in with the new password."
+msgid "Your password has been reset and you can now log in with the new password."
+msgstr "Your password has been reset and you can now log in with the new password."
+

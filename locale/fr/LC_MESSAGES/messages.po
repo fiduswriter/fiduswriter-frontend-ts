@@ -4,9 +4,14 @@
 #
 msgid ""
 msgstr ""
-"Language: fr\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+msgid "%s documents selected"
+msgstr ""
+
+msgid "1 document selected"
+msgstr ""
 
 msgid "Accept all invites"
 msgstr "Accepter toutes les invitations"
@@ -38,26 +43,29 @@ msgstr "Avantages"
 msgid "All document templates updated!"
 msgstr "Tous les modèles de documents mis à jour!"
 
+msgid "All document types"
+msgstr ""
+
 msgid "All documents updated!"
 msgstr "Tous les documents mis à jour!"
 
 msgid "All documents, document templates and document snapshots updated!"
-msgstr ""
-"Tous les documents, modèles de documents et révisions de documents mis à "
-"jour!"
+msgstr "Tous les documents, modèles de documents et révisions de documents mis à jour!"
 
 msgid "All fields are required!"
 msgstr "Tous les champs sont requis!"
 
-msgid ""
-"Are you sure you want to disable two-factor authentication? This will reduce"
-" the security of your account."
+msgid "Already have an account? Log in"
 msgstr ""
-"Êtes-vous sûr de vouloir désactiver l'authentification à deux facteurs ? "
-"Cela réduira la sécurité de votre compte."
+
+msgid "Are you sure you want to disable two-factor authentication? This will reduce the security of your account."
+msgstr "Êtes-vous sûr de vouloir désactiver l'authentification à deux facteurs ? Cela réduira la sécurité de votre compte."
 
 msgid "Authenticator code"
 msgstr "Code d'authentification"
+
+msgid "Basics"
+msgstr ""
 
 msgid "Bibliography"
 msgstr "Bibliographie"
@@ -80,13 +88,8 @@ msgstr "Changer le mot de passe"
 msgid "Change picture"
 msgstr "Changer l'image"
 
-msgid ""
-"Check spelling and grammar while typing with the built-in LingoTweaker "
-"checker. It runs entirely in your browser; no external server is needed."
-msgstr ""
-"Vérifiez l'orthographe et la grammaire lors de la saisie avec le "
-"vérificateur LingoTweaker intégré. Il s'exécute entièrement dans votre "
-"navigateur ; aucun serveur externe n'est nécessaire."
+msgid "Check spelling and grammar while typing with the built-in LingoTweaker checker. It runs entirely in your browser; no external server is needed."
+msgstr "Vérifiez l'orthographe et la grammaire lors de la saisie avec le vérificateur LingoTweaker intégré. Il s'exécute entièrement dans votre navigateur ; aucun serveur externe n'est nécessaire."
 
 msgid "Choose document template"
 msgstr "Choisissez un modèle de document"
@@ -97,12 +100,8 @@ msgstr "Choisissez le type de cryptage du nouveau document."
 msgid "Choose your username"
 msgstr "Choisissez votre nom d'utilisateur"
 
-msgid ""
-"Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual"
-" citation: @@entry_key. Multiple sources: @key1;key2"
-msgstr ""
-"Citation : @entry_key – suffixe facultatif : @entry_key[prefix][locator]. "
-"Citation textuelle : @@entry_key. Sources multiples : @key1;key2"
+msgid "Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual citation: @@entry_key. Multiple sources: @key1;key2"
+msgstr "Citation : @entry_key – suffixe facultatif : @entry_key[prefix][locator]. Citation textuelle : @@entry_key. Sources multiples : @key1;key2"
 
 msgid "Citations with Citation Style Language"
 msgstr "Citations avec Citation Style Language"
@@ -143,11 +142,8 @@ msgstr "Confirmer le paramétrage principal"
 msgid "Confirm the new password"
 msgstr "Confirmez le nouveau mot de passe"
 
-msgid ""
-"Confirm with your account password and a code from your authenticator app:"
-msgstr ""
-"Confirmez avec le mot de passe de votre compte et un code de votre "
-"application d'authentification :"
+msgid "Confirm with your account password and a code from your authenticator app:"
+msgstr "Confirmez avec le mot de passe de votre compte et un code de votre application d'authentification :"
 
 msgid "Confirm your password"
 msgstr "Confirmez votre mot de passe"
@@ -160,6 +156,9 @@ msgstr "Relier"
 
 msgid "Contacts"
 msgstr "Contacts"
+
+msgid "Continue"
+msgstr ""
 
 msgid "Continuous spell and grammar checking"
 msgstr "Vérification continue de l'orthographe et de la grammaire"
@@ -213,12 +212,13 @@ msgid "Could not download batch"
 msgstr "Impossible de télécharger le lot"
 
 msgid "Could not generate QR code. Please use the secret key below."
-msgstr ""
-"Impossible de générer le code QR. Veuillez utiliser la clé secrète ci-"
-"dessous."
+msgstr "Impossible de générer le code QR. Veuillez utiliser la clé secrète ci-dessous."
 
 msgid "Could not load access rights."
 msgstr "Impossible de charger les droits d'accès."
+
+msgid "Could not log in."
+msgstr ""
 
 msgid "Could not move document"
 msgstr "Impossible de déplacer le document"
@@ -262,6 +262,9 @@ msgstr "Créer un nouveau dossier"
 msgid "Created"
 msgstr "Créé"
 
+msgid "Created:"
+msgstr ""
+
 msgid "Cross-reference: @#target-id"
 msgstr "Référence croisée : @#target-id"
 
@@ -304,14 +307,14 @@ msgstr "Supprimer les modèles de document?"
 msgid "Delete the documents that have been selected."
 msgstr "Supprimez les documents sélectionnés."
 
+msgid "Describe briefly what happened."
+msgstr ""
+
 msgid "Description"
 msgstr "Description"
 
 msgid "Did you encounter an error or bug?"
 msgstr "Avez-vous rencontré une erreur ou un bug?"
-
-msgid "Disable 2FA"
-msgstr "Désactiver 2FA"
 
 msgid "Disable Two-Factor Authentication"
 msgstr "Désactiver l'authentification à deux facteurs"
@@ -367,8 +370,14 @@ msgstr "Le chargement des modèles de document a échoué."
 msgid "Document Templates Overview"
 msgstr "Présentation des modèles de document"
 
+msgid "Document type"
+msgstr ""
+
 msgid "Documents"
 msgstr "Documents"
+
+msgid "Done"
+msgstr ""
 
 msgid "Download"
 msgstr "Télécharger"
@@ -395,15 +404,16 @@ msgid "E-mail address or username"
 msgstr "Adresse email ou nom d'utilisateur"
 
 msgid "Easier collaboration — no need to share passwords with collaborators."
-msgstr ""
-"Collaboration plus facile : pas besoin de partager des mots de passe avec "
-"des collaborateurs."
+msgstr "Collaboration plus facile : pas besoin de partager des mots de passe avec des collaborateurs."
 
 msgid "edit documents"
 msgstr "modifier des documents"
 
 msgid "Edit profile picture"
 msgstr "Changer l'image de profil"
+
+msgid "Edit template"
+msgstr ""
 
 msgid "Editing with ProseMirror"
 msgstr "Édité avec ProseMirror"
@@ -423,9 +433,6 @@ msgstr "E-mail supprimé avec succès!"
 msgid "Email verified!"
 msgstr "Email verifié!"
 
-msgid "Enable 2FA"
-msgstr "Activer 2FA"
-
 msgid "Enable inline math typing ($)"
 msgstr "Activer la saisie mathématique en ligne ($)"
 
@@ -444,12 +451,8 @@ msgstr "Crypté"
 msgid "Encrypted Document"
 msgstr "Document crypté"
 
-msgid ""
-"Encrypted documents protect your content so that only people with the "
-"password can read it."
-msgstr ""
-"Les documents cryptés protègent votre contenu afin que seules les personnes "
-"disposant du mot de passe puissent le lire."
+msgid "Encrypted documents protect your content so that only people with the password can read it."
+msgstr "Les documents cryptés protègent votre contenu afin que seules les personnes disposant du mot de passe puissent le lire."
 
 msgid "End-to-end encrypted document"
 msgstr "Document chiffré de bout en bout"
@@ -458,13 +461,10 @@ msgid "End-to-End Encryption"
 msgstr "Chiffrement de bout en bout"
 
 msgid "Enter the 6-digit code from your authenticator app to verify:"
-msgstr ""
-"Saisissez le code à 6 chiffres de votre application d'authentification pour "
-"vérifier :"
+msgstr "Saisissez le code à 6 chiffres de votre application d'authentification pour vérifier :"
 
 msgid "Enter the 6-digit code from your authenticator app:"
-msgstr ""
-"Saisissez le code à 6 chiffres de votre application d'authentification :"
+msgstr "Saisissez le code à 6 chiffres de votre application d'authentification :"
 
 msgid "Enter the new E-mail address"
 msgstr "Entrez la nouvelle adresse e-mail"
@@ -512,22 +512,13 @@ msgid "Export the documents that have been selected as BITS files."
 msgstr "Exportez les documents sélectionnés sous forme de fichiers BITS."
 
 msgid "Export the documents that have been selected as Epub files."
-msgstr ""
-"Exportez les documents qui ont été sélectionnés en tant que fichiers Epub."
+msgstr "Exportez les documents qui ont été sélectionnés en tant que fichiers Epub."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files including their "
-"templates."
-msgstr ""
-"Exportez les documents qui ont été sélectionnés en tant que fichiers FIDUS, "
-"y compris leurs modèles."
+msgid "Export the documents that have been selected as FIDUS files including their templates."
+msgstr "Exportez les documents qui ont été sélectionnés en tant que fichiers FIDUS, y compris leurs modèles."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files without their "
-"templates."
-msgstr ""
-"Exportez les documents qui ont été sélectionnés en tant que fichiers FIDUS "
-"sans leurs modèles."
+msgid "Export the documents that have been selected as FIDUS files without their templates."
+msgstr "Exportez les documents qui ont été sélectionnés en tant que fichiers FIDUS sans leurs modèles."
 
 msgid "Export the documents that have been selected as HTML files."
 msgstr "Exportez les documents sélectionnés en tant que fichiers HTML."
@@ -553,6 +544,9 @@ msgstr "Exportez les documents sélectionnés sous forme de fichiers Typst."
 msgid "Exporting..."
 msgstr "Exportation..."
 
+msgid "Extensions"
+msgstr ""
+
 msgid "Failed to change passphrase: "
 msgstr "Échec de la modification de la phrase secrète :"
 
@@ -569,9 +563,7 @@ msgid "Forgot Password?"
 msgstr "Mot de passe oublié?"
 
 msgid "Full access rights options including tracked changes and review modes."
-msgstr ""
-"Options de droits d'accès complets, y compris le suivi des modifications et "
-"les modes de révision."
+msgstr "Options de droits d'accès complets, y compris le suivi des modifications et les modes de révision."
 
 msgid "Give a brief description of what has happened."
 msgstr "Décrivez brièvement ce qui s'est passé."
@@ -579,20 +571,14 @@ msgstr "Décrivez brièvement ce qui s'est passé."
 msgid "Go to contacts"
 msgstr "Aller aux contacts"
 
-msgid ""
-"I am aware that I am signing up for a test account and that service may be "
-"ended abruptly and without notice, leaving me without my files."
+msgid "Hey!"
 msgstr ""
-"Je suis conscient que je m'inscris pour un compte de test et que le service "
-"peut être interrompu brusquement et sans préavis, me laissant sans mes "
-"fichiers."
 
-msgid ""
-"If you lose the password or passphrase, there is no way to recover the "
-"document."
-msgstr ""
-"Si vous perdez le mot de passe ou la phrase secrète, il n'y a aucun moyen de"
-" récupérer le document."
+msgid "I am aware that I am signing up for a test account and that service may be ended abruptly and without notice, leaving me without my files."
+msgstr "Je suis conscient que je m'inscris pour un compte de test et que le service peut être interrompu brusquement et sans préavis, me laissant sans mes fichiers."
+
+msgid "If you lose the password or passphrase, there is no way to recover the document."
+msgstr "Si vous perdez le mot de passe ou la phrase secrète, il n'y a aucun moyen de récupérer le document."
 
 msgid "Images"
 msgstr "Images"
@@ -639,20 +625,17 @@ msgstr "Langue"
 msgid "Last changed"
 msgstr "Dernière modification"
 
+msgid "Last changed:"
+msgstr ""
+
 msgid "Last name"
 msgstr "Nom"
 
-msgid ""
-"Leaving an empty folder will delete it. Do you really want to delete this "
-"folder?"
-msgstr ""
-"Laisser un dossier vide le supprimera. Voulez-vous vraiment supprimer ce "
-"dossier ?"
+msgid "Leaving an empty folder will delete it. Do you really want to delete this folder?"
+msgstr "Laisser un dossier vide le supprimera. Voulez-vous vraiment supprimer ce dossier ?"
 
 msgid "Limited access rights options (no tracked changes or review modes)."
-msgstr ""
-"Options de droits d'accès limitées (pas de suivi des modifications ni de "
-"modes de révision)."
+msgstr "Options de droits d'accès limitées (pas de suivi des modifications ni de modes de révision)."
 
 msgid "Loading access rights…"
 msgstr "Chargement des droits d'accès…"
@@ -675,11 +658,17 @@ msgstr "gérer la bibliothèque bibliographique"
 msgid "manage image files"
 msgstr "gérer les fichiers images"
 
+msgid "Menu"
+msgstr ""
+
 msgid "Message delivered"
 msgstr "Message délivré"
 
 msgid "Message delivered successfully!"
 msgstr "Message livré avec succès!"
+
+msgid "More actions"
+msgstr ""
 
 msgid "Move document"
 msgstr "Déplacer le document"
@@ -699,15 +688,14 @@ msgstr "Nom"
 msgid "New email address is required!"
 msgstr "Une nouvelle adresse e-mail est requise!"
 
-msgid "New here?"
-msgstr "Nouveau dans le coin?"
+msgid "New here? Sign up"
+msgstr ""
 
 msgid "New password"
 msgstr "Nouveau mot de passe"
 
 msgid "No additional protection beyond your account password."
-msgstr ""
-"Aucune protection supplémentaire au-delà du mot de passe de votre compte."
+msgstr "Aucune protection supplémentaire au-delà du mot de passe de votre compte."
 
 msgid "No contacts available"
 msgstr "Aucun contact disponible"
@@ -758,21 +746,19 @@ msgid "Old password"
 msgstr "Ancien mot de passe"
 
 msgid "Only people with the password can read the document."
-msgstr ""
-"Seules les personnes disposant du mot de passe peuvent lire le document."
+msgstr "Seules les personnes disposant du mot de passe peuvent lire le document."
 
 msgid "Or enter this code manually:"
 msgstr "Ou saisissez ce code manuellement :"
 
-msgid ""
-"Other users have requested to connect with you. Go to the contacts page to "
-"accept their invites."
-msgstr ""
-"D'autres utilisateurs ont demandé à se connecter avec vous. Accédez à la "
-"page des contacts pour accepter leurs invitations."
+msgid "Other users have requested to connect with you. Go to the contacts page to accept their invites."
+msgstr "D'autres utilisateurs ont demandé à se connecter avec vous. Accédez à la page des contacts pour accepter leurs invitations."
 
 msgid "Owner"
 msgstr "Propriétaire"
+
+msgid "Owner:"
+msgstr ""
 
 msgid "Page not found"
 msgstr "Page non trouvée"
@@ -799,11 +785,7 @@ msgid "Please confirm the new password!"
 msgstr "Veuillez confirmer le nouveau mot de passe!"
 
 msgid "Please contact us if you do not receive it within a few minutes."
-msgstr ""
-"Veuillez nous contacter si vous ne le recevez pas dans quelques minutes."
-
-msgid "Please enter a 6-digit code."
-msgstr "Veuillez saisir un code à 6 chiffres."
+msgstr "Veuillez nous contacter si vous ne le recevez pas dans quelques minutes."
 
 msgid "Please enter your password."
 msgstr "Veuillez entrer votre mot de passe."
@@ -814,32 +796,32 @@ msgstr "Adresse Principale"
 msgid "Privacy policy"
 msgstr "Politique de confidentialité"
 
-msgid ""
-"Really delete your account? Type in your username and password below to "
-"confirm deletion."
+msgid "Profile image"
 msgstr ""
-"Voulez-vous vraiment supprimer votre compte? Saisissez votre nom "
-"d'utilisateur et votre mot de passe ci-dessous pour confirmer la "
-"suppression."
+
+msgid "Profile saved."
+msgstr ""
+
+msgid "Really delete your account? Type in your username and password below to confirm deletion."
+msgstr "Voulez-vous vraiment supprimer votre compte? Saisissez votre nom d'utilisateur et votre mot de passe ci-dessous pour confirmer la suppression."
 
 msgid "Recover with recovery key"
 msgstr "Récupérer avec la clé de récupération"
+
+msgid "Recovery codes"
+msgstr ""
 
 msgid "Recovery failed: "
 msgstr "Échec de la récupération :"
 
 msgid "Recovery failed. Please check your recovery key and try again."
-msgstr ""
-"La récupération a échoué. Veuillez vérifier votre clé de récupération et "
-"réessayer."
+msgstr "La récupération a échoué. Veuillez vérifier votre clé de récupération et réessayer."
 
 msgid "Recreate"
 msgstr "Recréer"
 
 msgid "Regular documents are the default and work well for most users."
-msgstr ""
-"Les documents ordinaires sont la valeur par défaut et fonctionnent bien pour"
-" la plupart des utilisateurs."
+msgstr "Les documents ordinaires sont la valeur par défaut et fonctionnent bien pour la plupart des utilisateurs."
 
 msgid "Reload page"
 msgstr "Rafraîchir la page"
@@ -877,12 +859,8 @@ msgstr "Instantanés enregistrés de"
 msgid "Saved template"
 msgstr "Modèle enregistré"
 
-msgid ""
-"Scan this QR code with your authenticator app (Google Authenticator, Authy, "
-"etc.)"
-msgstr ""
-"Scannez ce QR code avec votre application d'authentification (Google "
-"Authenticator, Authy, etc.)"
+msgid "Scan this QR code with your authenticator app (Google Authenticator, Authy, etc.)"
+msgstr "Scannez ce QR code avec votre application d'authentification (Google Authenticator, Authy, etc.)"
 
 msgid "Search contacts"
 msgstr "Rechercher des contacts"
@@ -892,6 +870,9 @@ msgstr "Rechercher des documents"
 
 msgid "Select a file"
 msgstr "Sélectionner un fichier"
+
+msgid "Select all"
+msgstr ""
 
 msgid "Select document template for copies"
 msgstr "Sélectionnez le modèle de document pour les copies"
@@ -932,6 +913,9 @@ msgstr "Partagez les documents sélectionnés."
 msgid "Share your document with others"
 msgstr "Partagez votre document avec  d'autres"
 
+msgid "Show password"
+msgstr "Afficher le mot de passe\""
+
 msgid "Sign up"
 msgstr "S'inscrire"
 
@@ -962,21 +946,17 @@ msgstr "Instantanés"
 msgid "Social Account Provider"
 msgstr "Fournisseur de compte social"
 
-msgid ""
-"Some copies of your files may temporarily be kept in our backup system, but "
-"also these will disappear automatically in due time."
+msgid "Social Account Providers"
 msgstr ""
-"Certaines copies de vos fichiers peuvent être temporairement conservées dans"
-" notre système de sauvegarde, mais elles disparaîtront également "
-"automatiquement en temps voulu."
+
+msgid "Some copies of your files may temporarily be kept in our backup system, but also these will disappear automatically in due time."
+msgstr "Certaines copies de vos fichiers peuvent être temporairement conservées dans notre système de sauvegarde, mais elles disparaîtront également automatiquement en temps voulu."
 
 msgid "Staff accounts have to be deleted through the admin interface."
-msgstr ""
-"Les comptes du personnel doivent être supprimés via l'interface "
-"d'administration."
+msgstr "Les comptes du personnel doivent être supprimés via l'interface d'administration."
 
-msgid "submit"
-msgstr "soumettre"
+msgid "Store these recovery codes somewhere safe. Each can be used once to sign in if you lose your authenticator device."
+msgstr ""
 
 msgid "Submit"
 msgstr "Soumettre"
@@ -989,6 +969,9 @@ msgstr "Support technique"
 
 msgid "Technical support"
 msgstr "Support technique"
+
+msgid "Template actions"
+msgstr ""
 
 msgid "Template Editor"
 msgstr "Éditeur de modèles"
@@ -1003,9 +986,7 @@ msgid "Thanks for verifying!"
 msgstr "Merci d'avoir vérifié!"
 
 msgid "The %(appName)s server is currently being updated. Please wait."
-msgstr ""
-"Le serveur %(appName)s est en cours de mise à jour. S'il vous plaît, "
-"attendez."
+msgstr "Le serveur %(appName)s est en cours de mise à jour. S'il vous plaît, attendez."
 
 msgid "The account could not be deleted!"
 msgstr "Le compte n'a pas pu être supprimé!"
@@ -1055,12 +1036,8 @@ msgstr "Le serveur ne peut pas accéder au contenu du document."
 msgid "This document will be saved as encrypted."
 msgstr "Ce document sera enregistré sous forme cryptée."
 
-msgid ""
-"This e-mail confirmation link expired or is invalid. Please try to open "
-"another account."
-msgstr ""
-"Ce lien de confirmation par e-mail a expiré ou n'est pas valide. Veuillez "
-"essayer d'ouvrir un autre compte."
+msgid "This e-mail confirmation link expired or is invalid. Please try to open another account."
+msgstr "Ce lien de confirmation par e-mail a expiré ou n'est pas valide. Veuillez essayer d'ouvrir un autre compte."
 
 msgid "This field is required."
 msgstr "Ce champ est requis."
@@ -1069,9 +1046,7 @@ msgid "This is not a valid email."
 msgstr "Ce n'est pas un e-mail valide."
 
 msgid "This is optional. You can also use a per-document password instead."
-msgstr ""
-"Ceci est facultatif. Vous pouvez également utiliser un mot de passe par "
-"document à la place."
+msgstr "Ceci est facultatif. Vous pouvez également utiliser un mot de passe par document à la place."
 
 msgid "This person is already in your contacts!"
 msgstr "Cette personne est déjà dans vos contacts !"
@@ -1092,15 +1067,10 @@ msgid "Type"
 msgstr "Taper"
 
 msgid "Type @ in the editor to insert a citation or cross-reference:"
-msgstr ""
-"Tapez @ dans l'éditeur pour insérer une citation ou une référence croisée :"
+msgstr "Tapez @ dans l'éditeur pour insérer une citation ou une référence croisée :"
 
-msgid ""
-"Type $ in the editor followed by LaTeX math to insert an equation inline, "
-"e.g. $x^2. Press Enter or Tab to confirm."
-msgstr ""
-"Tapez $ dans l'éditeur suivi de mathématiques LaTeX pour insérer une "
-"équation en ligne, par ex. $x^2. Appuyez sur Entrée ou Tab pour confirmer."
+msgid "Type $ in the editor followed by LaTeX math to insert an equation inline, e.g. $x^2. Press Enter or Tab to confirm."
+msgstr "Tapez $ dans l'éditeur suivi de mathématiques LaTeX pour insérer une équation en ligne, par ex. $x^2. Appuyez sur Entrée ou Tab pour confirmer."
 
 msgid "Undefined"
 msgstr "Indéfini"
@@ -1141,14 +1111,8 @@ msgstr "Utilisateur"
 msgid "Username"
 msgstr "Nom d'utilisateur"
 
-msgid "Username or e-mail"
-msgstr "Nom d'utilisateur ou email"
-
 msgid "Verified"
 msgstr "Vérifié"
-
-msgid "Verify"
-msgstr "Vérifier"
 
 msgid "Verify Your E-mail Address"
 msgstr "Vérifiez Votre Adresse E-mail"
@@ -1159,20 +1123,11 @@ msgstr "Nous sommes désolés, mais les inscriptions sont actuellement fermées.
 msgid "We cannot reverse an account deletion."
 msgstr "Nous ne pouvons pas annuler une suppression de compte."
 
-msgid ""
-"We have sent an e-mail to your email address for verification. Follow the "
-"link provided to finalize the signup process."
-msgstr ""
-"Nous avons envoyé un e-mail à votre adresse e-mail pour vérification. Suivez"
-" le lien fourni pour finaliser le processus d'inscription."
+msgid "We have sent an e-mail to your email address for verification. Follow the link provided to finalize the signup process."
+msgstr "Nous avons envoyé un e-mail à votre adresse e-mail pour vérification. Suivez le lien fourni pour finaliser le processus d'inscription."
 
-msgid ""
-"Would you like to set up a personal passphrase now? This will allow you to "
-"unlock all your encrypted documents with a single passphrase."
-msgstr ""
-"Souhaitez-vous configurer une phrase secrète personnelle maintenant ? Cela "
-"vous permettra de déverrouiller tous vos documents cryptés avec une seule "
-"phrase secrète."
+msgid "Would you like to set up a personal passphrase now? This will allow you to unlock all your encrypted documents with a single passphrase."
+msgstr "Souhaitez-vous configurer une phrase secrète personnelle maintenant ? Cela vous permettra de déverrouiller tous vos documents cryptés avec une seule phrase secrète."
 
 msgid "You are currently disconnected from the %(appName)s server."
 msgstr "Vous êtes actuellement déconnecté du serveur %(appName)s."
@@ -1180,12 +1135,8 @@ msgstr "Vous êtes actuellement déconnecté du serveur %(appName)s."
 msgid "You are viewing a cached version of this page."
 msgstr "Vous consultez une version mise en cache de cette page."
 
-msgid ""
-"You can also upload a ZIP file that contains one file in any of these "
-"formats as well as images and/or bibtex file."
-msgstr ""
-"Vous pouvez également télécharger un fichier ZIP contenant un fichier dans "
-"l'un de ces formats ainsi que des images et/ou un fichier bibtex."
+msgid "You can also upload a ZIP file that contains one file in any of these formats as well as images and/or bibtex file."
+msgstr "Vous pouvez également télécharger un fichier ZIP contenant un fichier dans l'un de ces formats ainsi que des images et/ou un fichier bibtex."
 
 msgid "You can now log in."
 msgstr "Vous pouvez maintenant vous connecter."
@@ -1194,8 +1145,7 @@ msgid "You cannot add yourself to your contacts!"
 msgstr "Vous ne pouvez pas vous ajouter à vos contacts!"
 
 msgid "You cannot delete a document while you are offline."
-msgstr ""
-"Vous ne pouvez pas supprimer un document lorsque vous êtes hors ligne."
+msgstr "Vous ne pouvez pas supprimer un document lorsque vous êtes hors ligne."
 
 msgid "You cannot delete documents of other users"
 msgstr "Vous ne pouvez pas supprimer les documents d'autres utilisateurs"
@@ -1209,37 +1159,21 @@ msgstr "Vous ne pouvez pas ouvrir un document lorsque vous êtes hors ligne."
 msgid "You cannot share documents of other users"
 msgstr "Vous ne pouvez pas partager les documents d'autres utilisateurs"
 
-msgid ""
-"You cannot view the revision history of a document while you are offline."
-msgstr ""
-"Vous ne pouvez pas afficher l'historique des révisions d'un document lorsque"
-" vous êtes hors ligne."
+msgid "You cannot view the revision history of a document while you are offline."
+msgstr "Vous ne pouvez pas afficher l'historique des révisions d'un document lorsque vous êtes hors ligne."
 
-msgid ""
-"You have indicated that you have forgotten your password. Please enter your "
-"new password in the form twice."
-msgstr ""
-"Vous avez indiqué que vous avez oublié votre mot de passe. Veuillez entrer "
-"votre nouveau mot de passe dans le formulaire deux fois."
+msgid "You have indicated that you have forgotten your password. Please enter your new password in the form twice."
+msgstr "Vous avez indiqué que vous avez oublié votre mot de passe. Veuillez entrer votre nouveau mot de passe dans le formulaire deux fois."
 
-msgid ""
-"You must share the password with collaborators manually (unless they use a "
-"personal passphrase)."
-msgstr ""
-"Vous devez partager le mot de passe avec les collaborateurs manuellement "
-"(sauf s'ils utilisent une phrase secrète personnelle)."
+msgid "You must share the password with collaborators manually (unless they use a personal passphrase)."
+msgstr "Vous devez partager le mot de passe avec les collaborateurs manuellement (sauf s'ils utilisent une phrase secrète personnelle)."
 
 msgid "You must type the same password each time."
 msgstr "Vous devez taper le même mot de passe à chaque fois."
 
-msgid ""
-"You need to set up a personal passphrase before you can import documents."
-msgstr ""
-"Vous devez configurer une phrase secrète personnelle avant de pouvoir "
-"importer des documents."
+msgid "You need to set up a personal passphrase before you can import documents."
+msgstr "Vous devez configurer une phrase secrète personnelle avant de pouvoir importer des documents."
 
-msgid ""
-"Your password has been reset and you can now log in with the new password."
-msgstr ""
-"Votre mot de passe a été réinitialisé et vous pouvez maintenant vous "
-"connecter avec le nouveau mot de passe."
+msgid "Your password has been reset and you can now log in with the new password."
+msgstr "Votre mot de passe a été réinitialisé et vous pouvez maintenant vous connecter avec le nouveau mot de passe."
+

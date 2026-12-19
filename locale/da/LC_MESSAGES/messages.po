@@ -4,9 +4,14 @@
 #
 msgid ""
 msgstr ""
-"Language: da\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: da\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+msgid "%s documents selected"
+msgstr ""
+
+msgid "1 document selected"
+msgstr ""
 
 msgid "Accept all invites"
 msgstr "Accepter alle invitationer"
@@ -38,6 +43,9 @@ msgstr "Fordele"
 msgid "All document templates updated!"
 msgstr "Alle dokumentskabeloner opdateret!"
 
+msgid "All document types"
+msgstr ""
+
 msgid "All documents updated!"
 msgstr "Alle dokumenter opdateret!"
 
@@ -47,15 +55,17 @@ msgstr "Alle dokumenter, dokumentskabeloner og dokumentsnapshots opdateret!"
 msgid "All fields are required!"
 msgstr "Alle felter er obligatoriske!"
 
-msgid ""
-"Are you sure you want to disable two-factor authentication? This will reduce"
-" the security of your account."
+msgid "Already have an account? Log in"
 msgstr ""
-"Er du sikker på, at du vil deaktivere to-faktor-godkendelse? Dette vil "
-"reducere sikkerheden på din konto."
+
+msgid "Are you sure you want to disable two-factor authentication? This will reduce the security of your account."
+msgstr "Er du sikker på, at du vil deaktivere to-faktor-godkendelse? Dette vil reducere sikkerheden på din konto."
 
 msgid "Authenticator code"
 msgstr "Autentificeringskode"
+
+msgid "Basics"
+msgstr ""
 
 msgid "Bibliography"
 msgstr "Bibliografi"
@@ -78,13 +88,8 @@ msgstr "Skift adgangskode"
 msgid "Change picture"
 msgstr "Skift billede"
 
-msgid ""
-"Check spelling and grammar while typing with the built-in LingoTweaker "
-"checker. It runs entirely in your browser; no external server is needed."
-msgstr ""
-"Kontroller stavning og grammatik, mens du skriver med den indbyggede "
-"LingoTweaker-kontrol. Det kører udelukkende i din browser; ingen ekstern "
-"server er nødvendig."
+msgid "Check spelling and grammar while typing with the built-in LingoTweaker checker. It runs entirely in your browser; no external server is needed."
+msgstr "Kontroller stavning og grammatik, mens du skriver med den indbyggede LingoTweaker-kontrol. Det kører udelukkende i din browser; ingen ekstern server er nødvendig."
 
 msgid "Choose document template"
 msgstr "Vælg dokumentskabelon"
@@ -95,12 +100,8 @@ msgstr "Vælg krypteringstype for nyt dokument."
 msgid "Choose your username"
 msgstr "Vælg dit brugernavn"
 
-msgid ""
-"Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual"
-" citation: @@entry_key. Multiple sources: @key1;key2"
-msgstr ""
-"Citation: @entry_key – valgfrit suffiks: @entry_key[præfiks][locator]. "
-"Teksthenvisning: @@entry_key. Flere kilder: @key1;key2"
+msgid "Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual citation: @@entry_key. Multiple sources: @key1;key2"
+msgstr "Citation: @entry_key – valgfrit suffiks: @entry_key[præfiks][locator]. Teksthenvisning: @@entry_key. Flere kilder: @key1;key2"
 
 msgid "Citations with Citation Style Language"
 msgstr "Citater med Citation Style Language"
@@ -141,10 +142,8 @@ msgstr "Bekræft sæt primær"
 msgid "Confirm the new password"
 msgstr "Bekræft den nye adgangskode"
 
-msgid ""
-"Confirm with your account password and a code from your authenticator app:"
-msgstr ""
-"Bekræft med din kontoadgangskode og en kode fra din autentificeringsapp:"
+msgid "Confirm with your account password and a code from your authenticator app:"
+msgstr "Bekræft med din kontoadgangskode og en kode fra din autentificeringsapp:"
 
 msgid "Confirm your password"
 msgstr "Bekræft din adgangskode"
@@ -157,6 +156,9 @@ msgstr "Forbinde"
 
 msgid "Contacts"
 msgstr "Kontaktpersoner"
+
+msgid "Continue"
+msgstr ""
 
 msgid "Continuous spell and grammar checking"
 msgstr "Kontinuerlig stave- og grammatikkontrol"
@@ -210,11 +212,13 @@ msgid "Could not download batch"
 msgstr "Batch kunne ikke downloades"
 
 msgid "Could not generate QR code. Please use the secret key below."
-msgstr ""
-"Kunne ikke generere QR-kode. Brug venligst den hemmelige nøgle nedenfor."
+msgstr "Kunne ikke generere QR-kode. Brug venligst den hemmelige nøgle nedenfor."
 
 msgid "Could not load access rights."
 msgstr "Kunne ikke indlæse adgangsrettigheder."
+
+msgid "Could not log in."
+msgstr ""
 
 msgid "Could not move document"
 msgstr "Dokumentet kunne ikke flyttes"
@@ -258,6 +262,9 @@ msgstr "Opret ny mappe"
 msgid "Created"
 msgstr "Oprettet"
 
+msgid "Created:"
+msgstr ""
+
 msgid "Cross-reference: @#target-id"
 msgstr "Krydsreference: @#target-id"
 
@@ -300,14 +307,14 @@ msgstr "Vil du slette dokumentskabelonerne?"
 msgid "Delete the documents that have been selected."
 msgstr "Slet de dokumenter, der er valgt."
 
+msgid "Describe briefly what happened."
+msgstr ""
+
 msgid "Description"
 msgstr "Beskrivelse"
 
 msgid "Did you encounter an error or bug?"
 msgstr "Stød du på en fejl eller fejl?"
-
-msgid "Disable 2FA"
-msgstr "Deaktiver 2FA"
 
 msgid "Disable Two-Factor Authentication"
 msgstr "Deaktiver to-faktor-godkendelse"
@@ -363,8 +370,14 @@ msgstr "Indlæsning af dokumentskabeloner mislykkedes."
 msgid "Document Templates Overview"
 msgstr "Oversigt over dokumentskabeloner"
 
+msgid "Document type"
+msgstr ""
+
 msgid "Documents"
 msgstr "Dokumenter"
+
+msgid "Done"
+msgstr ""
 
 msgid "Download"
 msgstr "Download"
@@ -391,15 +404,16 @@ msgid "E-mail address or username"
 msgstr "E-mailadresse eller brugernavn"
 
 msgid "Easier collaboration — no need to share passwords with collaborators."
-msgstr ""
-"Nemmere samarbejde — ingen grund til at dele adgangskoder med "
-"samarbejdspartnere."
+msgstr "Nemmere samarbejde — ingen grund til at dele adgangskoder med samarbejdspartnere."
 
 msgid "edit documents"
 msgstr "redigere dokumenter"
 
 msgid "Edit profile picture"
 msgstr "Rediger profilbillede"
+
+msgid "Edit template"
+msgstr ""
 
 msgid "Editing with ProseMirror"
 msgstr "Redigering med ProseMirror"
@@ -419,9 +433,6 @@ msgstr "E-mail blev slettet!"
 msgid "Email verified!"
 msgstr "E-mail bekræftet!"
 
-msgid "Enable 2FA"
-msgstr "Aktiver 2FA"
-
 msgid "Enable inline math typing ($)"
 msgstr "Aktiver indlejret matematisk indtastning ($)"
 
@@ -440,12 +451,8 @@ msgstr "Krypteret"
 msgid "Encrypted Document"
 msgstr "Krypteret dokument"
 
-msgid ""
-"Encrypted documents protect your content so that only people with the "
-"password can read it."
-msgstr ""
-"Krypterede dokumenter beskytter dit indhold, så kun personer med "
-"adgangskoden kan læse det."
+msgid "Encrypted documents protect your content so that only people with the password can read it."
+msgstr "Krypterede dokumenter beskytter dit indhold, så kun personer med adgangskoden kan læse det."
 
 msgid "End-to-end encrypted document"
 msgstr "End-to-end krypteret dokument"
@@ -454,8 +461,7 @@ msgid "End-to-End Encryption"
 msgstr "End-to-end-kryptering"
 
 msgid "Enter the 6-digit code from your authenticator app to verify:"
-msgstr ""
-"Indtast den 6-cifrede kode fra din autentificeringsapp for at bekræfte:"
+msgstr "Indtast den 6-cifrede kode fra din autentificeringsapp for at bekræfte:"
 
 msgid "Enter the 6-digit code from your authenticator app:"
 msgstr "Indtast den 6-cifrede kode fra din autentificeringsapp:"
@@ -508,19 +514,11 @@ msgstr "Eksporter de dokumenter, der er valgt som BITS-filer."
 msgid "Export the documents that have been selected as Epub files."
 msgstr "Eksporter de dokumenter, der er valgt som Epub-filer."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files including their "
-"templates."
-msgstr ""
-"Eksporter de dokumenter, der er blevet valgt som FIDUS-filer, inklusive "
-"deres skabeloner."
+msgid "Export the documents that have been selected as FIDUS files including their templates."
+msgstr "Eksporter de dokumenter, der er blevet valgt som FIDUS-filer, inklusive deres skabeloner."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files without their "
-"templates."
-msgstr ""
-"Eksporter de dokumenter, der er blevet valgt som FIDUS-filer uden deres "
-"skabeloner."
+msgid "Export the documents that have been selected as FIDUS files without their templates."
+msgstr "Eksporter de dokumenter, der er blevet valgt som FIDUS-filer uden deres skabeloner."
 
 msgid "Export the documents that have been selected as HTML files."
 msgstr "Eksporter de dokumenter, der er valgt som HTML-filer."
@@ -546,6 +544,9 @@ msgstr "Eksporter de dokumenter, der er valgt som Typst-filer."
 msgid "Exporting..."
 msgstr "Eksporterer..."
 
+msgid "Extensions"
+msgstr ""
+
 msgid "Failed to change passphrase: "
 msgstr "Kunne ikke ændre adgangssætning:"
 
@@ -562,9 +563,7 @@ msgid "Forgot Password?"
 msgstr "Glemt adgangskode?"
 
 msgid "Full access rights options including tracked changes and review modes."
-msgstr ""
-"Muligheder for fulde adgangsrettigheder inklusive sporede ændringer og "
-"gennemgangstilstande."
+msgstr "Muligheder for fulde adgangsrettigheder inklusive sporede ændringer og gennemgangstilstande."
 
 msgid "Give a brief description of what has happened."
 msgstr "Giv en kort beskrivelse af, hvad der er sket."
@@ -572,19 +571,14 @@ msgstr "Giv en kort beskrivelse af, hvad der er sket."
 msgid "Go to contacts"
 msgstr "Gå til kontakter"
 
-msgid ""
-"I am aware that I am signing up for a test account and that service may be "
-"ended abruptly and without notice, leaving me without my files."
+msgid "Hey!"
 msgstr ""
-"Jeg er klar over, at jeg tilmelder mig en testkonto, og at tjenesten kan "
-"blive afsluttet brat og uden varsel, hvilket efterlader mig uden mine filer."
 
-msgid ""
-"If you lose the password or passphrase, there is no way to recover the "
-"document."
-msgstr ""
-"Hvis du mister adgangskoden eller adgangssætningen, er der ingen måde at "
-"gendanne dokumentet på."
+msgid "I am aware that I am signing up for a test account and that service may be ended abruptly and without notice, leaving me without my files."
+msgstr "Jeg er klar over, at jeg tilmelder mig en testkonto, og at tjenesten kan blive afsluttet brat og uden varsel, hvilket efterlader mig uden mine filer."
+
+msgid "If you lose the password or passphrase, there is no way to recover the document."
+msgstr "Hvis du mister adgangskoden eller adgangssætningen, er der ingen måde at gendanne dokumentet på."
 
 msgid "Images"
 msgstr "Billeder"
@@ -631,20 +625,17 @@ msgstr "Sprog"
 msgid "Last changed"
 msgstr "Sidst ændret"
 
+msgid "Last changed:"
+msgstr ""
+
 msgid "Last name"
 msgstr "Efternavn"
 
-msgid ""
-"Leaving an empty folder will delete it. Do you really want to delete this "
-"folder?"
-msgstr ""
-"Hvis du efterlader en tom mappe, slettes den. Vil du virkelig slette denne "
-"mappe?"
+msgid "Leaving an empty folder will delete it. Do you really want to delete this folder?"
+msgstr "Hvis du efterlader en tom mappe, slettes den. Vil du virkelig slette denne mappe?"
 
 msgid "Limited access rights options (no tracked changes or review modes)."
-msgstr ""
-"Muligheder for begrænsede adgangsrettigheder (ingen sporede ændringer eller "
-"gennemgangstilstande)."
+msgstr "Muligheder for begrænsede adgangsrettigheder (ingen sporede ændringer eller gennemgangstilstande)."
 
 msgid "Loading access rights…"
 msgstr "Indlæser adgangsrettigheder..."
@@ -667,11 +658,17 @@ msgstr "administrere bibliografibiblioteket"
 msgid "manage image files"
 msgstr "administrere billedfiler"
 
+msgid "Menu"
+msgstr ""
+
 msgid "Message delivered"
 msgstr "Besked leveret"
 
 msgid "Message delivered successfully!"
 msgstr "Beskeden blev leveret med succes!"
+
+msgid "More actions"
+msgstr ""
 
 msgid "Move document"
 msgstr "Flyt dokument"
@@ -691,8 +688,8 @@ msgstr "Navn"
 msgid "New email address is required!"
 msgstr "Ny e-mailadresse er påkrævet!"
 
-msgid "New here?"
-msgstr "Ny her?"
+msgid "New here? Sign up"
+msgstr ""
 
 msgid "New password"
 msgstr "Ny adgangskode"
@@ -754,15 +751,14 @@ msgstr "Kun personer med adgangskoden kan læse dokumentet."
 msgid "Or enter this code manually:"
 msgstr "Eller indtast denne kode manuelt:"
 
-msgid ""
-"Other users have requested to connect with you. Go to the contacts page to "
-"accept their invites."
-msgstr ""
-"Andre brugere har anmodet om at få forbindelse til dig. Gå til kontaktsiden "
-"for at acceptere deres invitationer."
+msgid "Other users have requested to connect with you. Go to the contacts page to accept their invites."
+msgstr "Andre brugere har anmodet om at få forbindelse til dig. Gå til kontaktsiden for at acceptere deres invitationer."
 
 msgid "Owner"
 msgstr "Ejer"
+
+msgid "Owner:"
+msgstr ""
 
 msgid "Page not found"
 msgstr "Siden blev ikke fundet"
@@ -789,11 +785,7 @@ msgid "Please confirm the new password!"
 msgstr "Bekræft venligst den nye adgangskode!"
 
 msgid "Please contact us if you do not receive it within a few minutes."
-msgstr ""
-"Kontakt os venligst, hvis du ikke modtager den inden for et par minutter."
-
-msgid "Please enter a 6-digit code."
-msgstr "Indtast venligst en 6-cifret kode."
+msgstr "Kontakt os venligst, hvis du ikke modtager den inden for et par minutter."
 
 msgid "Please enter your password."
 msgstr "Indtast venligst din adgangskode."
@@ -804,29 +796,32 @@ msgstr "Primær adresse"
 msgid "Privacy policy"
 msgstr "Privatlivspolitik"
 
-msgid ""
-"Really delete your account? Type in your username and password below to "
-"confirm deletion."
+msgid "Profile image"
 msgstr ""
-"Vil du virkelig slette din konto? Indtast dit brugernavn og din adgangskode "
-"nedenfor for at bekræfte sletningen."
+
+msgid "Profile saved."
+msgstr ""
+
+msgid "Really delete your account? Type in your username and password below to confirm deletion."
+msgstr "Vil du virkelig slette din konto? Indtast dit brugernavn og din adgangskode nedenfor for at bekræfte sletningen."
 
 msgid "Recover with recovery key"
 msgstr "Gendan med gendannelsesnøgle"
+
+msgid "Recovery codes"
+msgstr ""
 
 msgid "Recovery failed: "
 msgstr "Gendannelse mislykkedes:"
 
 msgid "Recovery failed. Please check your recovery key and try again."
-msgstr ""
-"Gendannelse mislykkedes. Tjek venligst din gendannelsesnøgle, og prøv igen."
+msgstr "Gendannelse mislykkedes. Tjek venligst din gendannelsesnøgle, og prøv igen."
 
 msgid "Recreate"
 msgstr "Genskab"
 
 msgid "Regular documents are the default and work well for most users."
-msgstr ""
-"Almindelige dokumenter er standard og fungerer godt for de fleste brugere."
+msgstr "Almindelige dokumenter er standard og fungerer godt for de fleste brugere."
 
 msgid "Reload page"
 msgstr "Genindlæs siden"
@@ -864,12 +859,8 @@ msgstr "Gemte snapshots af"
 msgid "Saved template"
 msgstr "Gemt skabelon"
 
-msgid ""
-"Scan this QR code with your authenticator app (Google Authenticator, Authy, "
-"etc.)"
-msgstr ""
-"Scan denne QR-kode med din autentificeringsapp (Google Authenticator, Authy "
-"osv.)"
+msgid "Scan this QR code with your authenticator app (Google Authenticator, Authy, etc.)"
+msgstr "Scan denne QR-kode med din autentificeringsapp (Google Authenticator, Authy osv.)"
 
 msgid "Search contacts"
 msgstr "Søg kontakter"
@@ -879,6 +870,9 @@ msgstr "Søg i dokumenter"
 
 msgid "Select a file"
 msgstr "Vælg en fil"
+
+msgid "Select all"
+msgstr ""
 
 msgid "Select document template for copies"
 msgstr "Vælg dokumentskabelon til kopier"
@@ -919,6 +913,9 @@ msgstr "Del de dokumenter, der er blevet udvalgt."
 msgid "Share your document with others"
 msgstr "Del dit dokument med andre"
 
+msgid "Show password"
+msgstr "Vis adgangskode\""
+
 msgid "Sign up"
 msgstr "Tilmeld dig"
 
@@ -949,18 +946,17 @@ msgstr "Snapshots"
 msgid "Social Account Provider"
 msgstr "Udbyder af social konto"
 
-msgid ""
-"Some copies of your files may temporarily be kept in our backup system, but "
-"also these will disappear automatically in due time."
+msgid "Social Account Providers"
 msgstr ""
-"Nogle kopier af dine filer opbevares muligvis midlertidigt i vores backup-"
-"system, men også disse forsvinder automatisk med tiden."
+
+msgid "Some copies of your files may temporarily be kept in our backup system, but also these will disappear automatically in due time."
+msgstr "Nogle kopier af dine filer opbevares muligvis midlertidigt i vores backup-system, men også disse forsvinder automatisk med tiden."
 
 msgid "Staff accounts have to be deleted through the admin interface."
 msgstr "Personalekonti skal slettes via admin-grænsefladen."
 
-msgid "submit"
-msgstr "indsende"
+msgid "Store these recovery codes somewhere safe. Each can be used once to sign in if you lose your authenticator device."
+msgstr ""
 
 msgid "Submit"
 msgstr "Indsend"
@@ -973,6 +969,9 @@ msgstr "Teknisk support"
 
 msgid "Technical support"
 msgstr "Teknisk support"
+
+msgid "Template actions"
+msgstr ""
 
 msgid "Template Editor"
 msgstr "Skabeloneditor"
@@ -1037,12 +1036,8 @@ msgstr "Serveren kan ikke få adgang til dokumentindholdet."
 msgid "This document will be saved as encrypted."
 msgstr "Dette dokument vil blive gemt som krypteret."
 
-msgid ""
-"This e-mail confirmation link expired or is invalid. Please try to open "
-"another account."
-msgstr ""
-"Dette e-mail-bekræftelseslink er udløbet eller er ugyldigt. Prøv at åbne en "
-"anden konto."
+msgid "This e-mail confirmation link expired or is invalid. Please try to open another account."
+msgstr "Dette e-mail-bekræftelseslink er udløbet eller er ugyldigt. Prøv at åbne en anden konto."
 
 msgid "This field is required."
 msgstr "Dette felt er påkrævet."
@@ -1051,8 +1046,7 @@ msgid "This is not a valid email."
 msgstr "Dette er ikke en gyldig e-mail."
 
 msgid "This is optional. You can also use a per-document password instead."
-msgstr ""
-"Dette er valgfrit. Du kan også bruge en adgangskode pr. dokument i stedet."
+msgstr "Dette er valgfrit. Du kan også bruge en adgangskode pr. dokument i stedet."
 
 msgid "This person is already in your contacts!"
 msgstr "Denne person er allerede i dine kontakter!"
@@ -1075,12 +1069,8 @@ msgstr "Type"
 msgid "Type @ in the editor to insert a citation or cross-reference:"
 msgstr "Skriv @ i editoren for at indsætte et citat eller krydshenvisning:"
 
-msgid ""
-"Type $ in the editor followed by LaTeX math to insert an equation inline, "
-"e.g. $x^2. Press Enter or Tab to confirm."
-msgstr ""
-"Skriv $ i editoren efterfulgt af LaTeX matematik for at indsætte en ligning "
-"inline, f.eks. $x^2. Tryk på Enter eller Tab for at bekræfte."
+msgid "Type $ in the editor followed by LaTeX math to insert an equation inline, e.g. $x^2. Press Enter or Tab to confirm."
+msgstr "Skriv $ i editoren efterfulgt af LaTeX matematik for at indsætte en ligning inline, f.eks. $x^2. Tryk på Enter eller Tab for at bekræfte."
 
 msgid "Undefined"
 msgstr "Udefineret"
@@ -1121,14 +1111,8 @@ msgstr "Bruger"
 msgid "Username"
 msgstr "Brugernavn"
 
-msgid "Username or e-mail"
-msgstr "Brugernavn eller e-mail"
-
 msgid "Verified"
 msgstr "Verificeret"
-
-msgid "Verify"
-msgstr "Verificere"
 
 msgid "Verify Your E-mail Address"
 msgstr "Bekræft din e-mail-adresse"
@@ -1139,19 +1123,11 @@ msgstr "Vi beklager, men tilmeldingen er lukket i øjeblikket."
 msgid "We cannot reverse an account deletion."
 msgstr "Vi kan ikke fortryde en kontosletning."
 
-msgid ""
-"We have sent an e-mail to your email address for verification. Follow the "
-"link provided to finalize the signup process."
-msgstr ""
-"Vi har sendt en e-mail til din e-mailadresse til bekræftelse. Følg linket "
-"for at afslutte tilmeldingsprocessen."
+msgid "We have sent an e-mail to your email address for verification. Follow the link provided to finalize the signup process."
+msgstr "Vi har sendt en e-mail til din e-mailadresse til bekræftelse. Følg linket for at afslutte tilmeldingsprocessen."
 
-msgid ""
-"Would you like to set up a personal passphrase now? This will allow you to "
-"unlock all your encrypted documents with a single passphrase."
-msgstr ""
-"Vil du konfigurere en personlig adgangssætning nu? Dette giver dig mulighed "
-"for at låse alle dine krypterede dokumenter op med en enkelt adgangssætning."
+msgid "Would you like to set up a personal passphrase now? This will allow you to unlock all your encrypted documents with a single passphrase."
+msgstr "Vil du konfigurere en personlig adgangssætning nu? Dette giver dig mulighed for at låse alle dine krypterede dokumenter op med en enkelt adgangssætning."
 
 msgid "You are currently disconnected from the %(appName)s server."
 msgstr "Du er i øjeblikket afbrudt fra %(appName)s server."
@@ -1159,12 +1135,8 @@ msgstr "Du er i øjeblikket afbrudt fra %(appName)s server."
 msgid "You are viewing a cached version of this page."
 msgstr "Du ser en cachelagret version af denne side."
 
-msgid ""
-"You can also upload a ZIP file that contains one file in any of these "
-"formats as well as images and/or bibtex file."
-msgstr ""
-"Du kan også uploade en ZIP-fil, der indeholder én fil i et af disse formater"
-" samt billeder og/eller bibtex-fil."
+msgid "You can also upload a ZIP file that contains one file in any of these formats as well as images and/or bibtex file."
+msgstr "Du kan også uploade en ZIP-fil, der indeholder én fil i et af disse formater samt billeder og/eller bibtex-fil."
 
 msgid "You can now log in."
 msgstr "Du kan nu logge ind."
@@ -1187,36 +1159,21 @@ msgstr "Du kan ikke åbne et dokument, mens du er offline."
 msgid "You cannot share documents of other users"
 msgstr "Du kan ikke dele andre brugeres dokumenter"
 
-msgid ""
-"You cannot view the revision history of a document while you are offline."
-msgstr ""
-"Du kan ikke se revisionshistorikken for et dokument, mens du er offline."
+msgid "You cannot view the revision history of a document while you are offline."
+msgstr "Du kan ikke se revisionshistorikken for et dokument, mens du er offline."
 
-msgid ""
-"You have indicated that you have forgotten your password. Please enter your "
-"new password in the form twice."
-msgstr ""
-"Du har angivet, at du har glemt din adgangskode. Indtast venligst din nye "
-"adgangskode i formularen to gange."
+msgid "You have indicated that you have forgotten your password. Please enter your new password in the form twice."
+msgstr "Du har angivet, at du har glemt din adgangskode. Indtast venligst din nye adgangskode i formularen to gange."
 
-msgid ""
-"You must share the password with collaborators manually (unless they use a "
-"personal passphrase)."
-msgstr ""
-"Du skal dele adgangskoden med samarbejdspartnere manuelt (medmindre de "
-"bruger en personlig adgangssætning)."
+msgid "You must share the password with collaborators manually (unless they use a personal passphrase)."
+msgstr "Du skal dele adgangskoden med samarbejdspartnere manuelt (medmindre de bruger en personlig adgangssætning)."
 
 msgid "You must type the same password each time."
 msgstr "Du skal indtaste den samme adgangskode hver gang."
 
-msgid ""
-"You need to set up a personal passphrase before you can import documents."
-msgstr ""
-"Du skal konfigurere en personlig adgangssætning, før du kan importere "
-"dokumenter."
+msgid "You need to set up a personal passphrase before you can import documents."
+msgstr "Du skal konfigurere en personlig adgangssætning, før du kan importere dokumenter."
 
-msgid ""
-"Your password has been reset and you can now log in with the new password."
-msgstr ""
-"Din adgangskode er blevet nulstillet, og du kan nu logge på med den nye "
-"adgangskode."
+msgid "Your password has been reset and you can now log in with the new password."
+msgstr "Din adgangskode er blevet nulstillet, og du kan nu logge på med den nye adgangskode."
+

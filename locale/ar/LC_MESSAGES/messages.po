@@ -4,9 +4,14 @@
 #
 msgid ""
 msgstr ""
-"Language: ar\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+msgid "%s documents selected"
+msgstr ""
+
+msgid "1 document selected"
+msgstr ""
 
 msgid "Accept all invites"
 msgstr "قبول جميع الدعوات"
@@ -38,6 +43,9 @@ msgstr "المزايا"
 msgid "All document templates updated!"
 msgstr "تم تحديث جميع قوالب المستندات!"
 
+msgid "All document types"
+msgstr ""
+
 msgid "All documents updated!"
 msgstr "تم تحديث جميع المستندات!"
 
@@ -47,15 +55,17 @@ msgstr "تم تحديث جميع المستندات وقوالب المستند�
 msgid "All fields are required!"
 msgstr "جميع الحقول مطلوبة!"
 
-msgid ""
-"Are you sure you want to disable two-factor authentication? This will reduce"
-" the security of your account."
+msgid "Already have an account? Log in"
 msgstr ""
-"هل أنت متأكد أنك تريد تعطيل المصادقة الثنائية؟ سيؤدي هذا إلى تقليل أمان "
-"حسابك."
+
+msgid "Are you sure you want to disable two-factor authentication? This will reduce the security of your account."
+msgstr "هل أنت متأكد أنك تريد تعطيل المصادقة الثنائية؟ سيؤدي هذا إلى تقليل أمان حسابك."
 
 msgid "Authenticator code"
 msgstr "رمز المصادقة"
+
+msgid "Basics"
+msgstr ""
 
 msgid "Bibliography"
 msgstr "فهرس"
@@ -78,12 +88,8 @@ msgstr "تغيير كلمة المرور"
 msgid "Change picture"
 msgstr "تغيير الصورة"
 
-msgid ""
-"Check spelling and grammar while typing with the built-in LingoTweaker "
-"checker. It runs entirely in your browser; no external server is needed."
-msgstr ""
-"قم بإجراء التدقيق الإملائي والنحوي أثناء الكتابة باستخدام مدقق LingoTweaker "
-"المدمج. يتم تشغيله بالكامل في متصفحك؛ ليست هناك حاجة لخادم خارجي."
+msgid "Check spelling and grammar while typing with the built-in LingoTweaker checker. It runs entirely in your browser; no external server is needed."
+msgstr "قم بإجراء التدقيق الإملائي والنحوي أثناء الكتابة باستخدام مدقق LingoTweaker المدمج. يتم تشغيله بالكامل في متصفحك؛ ليست هناك حاجة لخادم خارجي."
 
 msgid "Choose document template"
 msgstr "اختر قالب المستند"
@@ -94,12 +100,8 @@ msgstr "اختر نوع التشفير للمستند الجديد."
 msgid "Choose your username"
 msgstr "اختار إسم المستخدم الخاص بك"
 
-msgid ""
-"Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual"
-" citation: @@entry_key. Multiple sources: @key1;key2"
-msgstr ""
-"الاقتباس: @entry_key - لاحقة اختيارية: @entry_key[بادئة] [محدد الموقع]. "
-"الاقتباس النصي: @@entry_key. مصادر متعددة: @key1;key2"
+msgid "Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual citation: @@entry_key. Multiple sources: @key1;key2"
+msgstr "الاقتباس: @entry_key - لاحقة اختيارية: @entry_key[بادئة] [محدد الموقع]. الاقتباس النصي: @@entry_key. مصادر متعددة: @key1;key2"
 
 msgid "Citations with Citation Style Language"
 msgstr "الاقتباسات باستخدام لغة نمط الاقتباس"
@@ -140,10 +142,8 @@ msgstr "تأكيد التعيين الأساسي"
 msgid "Confirm the new password"
 msgstr "قم بتأكيد كلمة المرور الجديدة"
 
-msgid ""
-"Confirm with your account password and a code from your authenticator app:"
-msgstr ""
-"قم بالتأكيد باستخدام كلمة مرور حسابك والرمز من تطبيق المصادقة الخاص بك:"
+msgid "Confirm with your account password and a code from your authenticator app:"
+msgstr "قم بالتأكيد باستخدام كلمة مرور حسابك والرمز من تطبيق المصادقة الخاص بك:"
 
 msgid "Confirm your password"
 msgstr "قم بتأكيد كلمة المرور الخاصة بك"
@@ -156,6 +156,9 @@ msgstr "يتصل"
 
 msgid "Contacts"
 msgstr "اتصالات"
+
+msgid "Continue"
+msgstr ""
 
 msgid "Continuous spell and grammar checking"
 msgstr "التدقيق الإملائي والنحوي المستمر"
@@ -209,11 +212,13 @@ msgid "Could not download batch"
 msgstr "تعذر تنزيل الدفعة"
 
 msgid "Could not generate QR code. Please use the secret key below."
-msgstr ""
-"لا يمكن إنشاء رمز الاستجابة السريعة. الرجاء استخدام المفتاح السري أدناه."
+msgstr "لا يمكن إنشاء رمز الاستجابة السريعة. الرجاء استخدام المفتاح السري أدناه."
 
 msgid "Could not load access rights."
 msgstr "لا يمكن تحميل حقوق الوصول."
+
+msgid "Could not log in."
+msgstr ""
 
 msgid "Could not move document"
 msgstr "تعذر نقل المستند"
@@ -257,6 +262,9 @@ msgstr "إنشاء مجلد جديد"
 msgid "Created"
 msgstr "مخلوق"
 
+msgid "Created:"
+msgstr ""
+
 msgid "Cross-reference: @#target-id"
 msgstr "الإسناد الترافقي: @#target-id"
 
@@ -299,14 +307,14 @@ msgstr "هل تريد حذف قوالب المستندات؟"
 msgid "Delete the documents that have been selected."
 msgstr "احذف المستندات التي تم تحديدها."
 
+msgid "Describe briefly what happened."
+msgstr ""
+
 msgid "Description"
 msgstr "وصف"
 
 msgid "Did you encounter an error or bug?"
 msgstr "هل واجهت خطأ أو خطأ؟"
-
-msgid "Disable 2FA"
-msgstr "تعطيل المصادقة الثنائية (2FA)."
 
 msgid "Disable Two-Factor Authentication"
 msgstr "تعطيل المصادقة الثنائية"
@@ -362,8 +370,14 @@ msgstr "فشل تحميل قوالب المستندات."
 msgid "Document Templates Overview"
 msgstr "نظرة عامة على قوالب المستندات"
 
+msgid "Document type"
+msgstr ""
+
 msgid "Documents"
 msgstr "وثائق"
+
+msgid "Done"
+msgstr "منتهي\""
 
 msgid "Download"
 msgstr "تحميل"
@@ -398,6 +412,9 @@ msgstr "تحرير المستندات"
 msgid "Edit profile picture"
 msgstr "تعديل الصورة الشخصية"
 
+msgid "Edit template"
+msgstr ""
+
 msgid "Editing with ProseMirror"
 msgstr "التحرير باستخدام ProseMirror"
 
@@ -415,9 +432,6 @@ msgstr "تم حذف البريد الإلكتروني بنجاح!"
 
 msgid "Email verified!"
 msgstr "تم التحقق من البريد الإلكتروني!"
-
-msgid "Enable 2FA"
-msgstr "تمكين 2FA"
 
 msgid "Enable inline math typing ($)"
 msgstr "تمكين الكتابة الرياضية المضمنة ($)"
@@ -437,12 +451,8 @@ msgstr "مشفرة"
 msgid "Encrypted Document"
 msgstr "وثيقة مشفرة"
 
-msgid ""
-"Encrypted documents protect your content so that only people with the "
-"password can read it."
-msgstr ""
-"تحمي المستندات المشفرة المحتوى الخاص بك بحيث لا يتمكن من قراءته سوى الأشخاص "
-"الذين لديهم كلمة المرور."
+msgid "Encrypted documents protect your content so that only people with the password can read it."
+msgstr "تحمي المستندات المشفرة المحتوى الخاص بك بحيث لا يتمكن من قراءته سوى الأشخاص الذين لديهم كلمة المرور."
 
 msgid "End-to-end encrypted document"
 msgstr "مستند مشفر من طرف إلى طرف"
@@ -504,18 +514,11 @@ msgstr "قم بتصدير المستندات التي تم تحديدها كمل
 msgid "Export the documents that have been selected as Epub files."
 msgstr "قم بتصدير المستندات التي تم تحديدها كملفات Epub."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files including their "
-"templates."
-msgstr ""
-"قم بتصدير المستندات التي تم تحديدها كملفات FIDUS بما في ذلك القوالب الخاصة "
-"بها."
+msgid "Export the documents that have been selected as FIDUS files including their templates."
+msgstr "قم بتصدير المستندات التي تم تحديدها كملفات FIDUS بما في ذلك القوالب الخاصة بها."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files without their "
-"templates."
-msgstr ""
-"قم بتصدير المستندات التي تم تحديدها كملفات FIDUS بدون القوالب الخاصة بها."
+msgid "Export the documents that have been selected as FIDUS files without their templates."
+msgstr "قم بتصدير المستندات التي تم تحديدها كملفات FIDUS بدون القوالب الخاصة بها."
 
 msgid "Export the documents that have been selected as HTML files."
 msgstr "تصدير المستندات التي تم تحديدها كملفات HTML."
@@ -541,6 +544,9 @@ msgstr "قم بتصدير المستندات التي تم تحديدها كمل
 msgid "Exporting..."
 msgstr "جارٍ التصدير..."
 
+msgid "Extensions"
+msgstr ""
+
 msgid "Failed to change passphrase: "
 msgstr "فشل في تغيير عبارة المرور:"
 
@@ -557,8 +563,7 @@ msgid "Forgot Password?"
 msgstr "هل نسيت كلمة السر؟"
 
 msgid "Full access rights options including tracked changes and review modes."
-msgstr ""
-"خيارات حقوق الوصول الكاملة بما في ذلك التغييرات المتعقبة وأوضاع المراجعة."
+msgstr "خيارات حقوق الوصول الكاملة بما في ذلك التغييرات المتعقبة وأوضاع المراجعة."
 
 msgid "Give a brief description of what has happened."
 msgstr "إعطاء وصف موجز لما حدث."
@@ -566,18 +571,14 @@ msgstr "إعطاء وصف موجز لما حدث."
 msgid "Go to contacts"
 msgstr "اذهب إلى جهات الاتصال"
 
-msgid ""
-"I am aware that I am signing up for a test account and that service may be "
-"ended abruptly and without notice, leaving me without my files."
+msgid "Hey!"
 msgstr ""
-"أدرك أنني أقوم بالتسجيل للحصول على حساب اختباري وأن هذه الخدمة قد تنتهي فجأة"
-" ودون سابق إنذار، مما يتركني بدون ملفاتي."
 
-msgid ""
-"If you lose the password or passphrase, there is no way to recover the "
-"document."
-msgstr ""
-"إذا فقدت كلمة المرور أو عبارة المرور، فلا توجد طريقة لاستعادة المستند."
+msgid "I am aware that I am signing up for a test account and that service may be ended abruptly and without notice, leaving me without my files."
+msgstr "أدرك أنني أقوم بالتسجيل للحصول على حساب اختباري وأن هذه الخدمة قد تنتهي فجأة ودون سابق إنذار، مما يتركني بدون ملفاتي."
+
+msgid "If you lose the password or passphrase, there is no way to recover the document."
+msgstr "إذا فقدت كلمة المرور أو عبارة المرور، فلا توجد طريقة لاستعادة المستند."
 
 msgid "Images"
 msgstr "الصور"
@@ -624,12 +625,13 @@ msgstr "لغة"
 msgid "Last changed"
 msgstr "آخر تغيير"
 
+msgid "Last changed:"
+msgstr ""
+
 msgid "Last name"
 msgstr "اسم العائلة"
 
-msgid ""
-"Leaving an empty folder will delete it. Do you really want to delete this "
-"folder?"
+msgid "Leaving an empty folder will delete it. Do you really want to delete this folder?"
 msgstr "سيؤدي ترك مجلد فارغ إلى حذفه. هل تريد حقًا حذف هذا المجلد؟"
 
 msgid "Limited access rights options (no tracked changes or review modes)."
@@ -656,11 +658,17 @@ msgstr "إدارة مكتبة الببليوغرافيا"
 msgid "manage image files"
 msgstr "إدارة ملفات الصور"
 
+msgid "Menu"
+msgstr ""
+
 msgid "Message delivered"
 msgstr "تم تسليم الرسالة"
 
 msgid "Message delivered successfully!"
 msgstr "تم تسليم الرسالة بنجاح!"
+
+msgid "More actions"
+msgstr ""
 
 msgid "Move document"
 msgstr "نقل المستند"
@@ -680,8 +688,8 @@ msgstr "اسم"
 msgid "New email address is required!"
 msgstr "مطلوب عنوان بريد إلكتروني جديد!"
 
-msgid "New here?"
-msgstr "جديد هنا؟"
+msgid "New here? Sign up"
+msgstr ""
 
 msgid "New password"
 msgstr "كلمة المرور الجديدة"
@@ -743,15 +751,14 @@ msgstr "يمكن فقط للأشخاص الذين لديهم كلمة المرو
 msgid "Or enter this code manually:"
 msgstr "أو أدخل هذا الرمز يدويًا:"
 
-msgid ""
-"Other users have requested to connect with you. Go to the contacts page to "
-"accept their invites."
-msgstr ""
-"لقد طلب مستخدمون آخرون التواصل معك. انتقل إلى صفحة جهات الاتصال لقبول "
-"دعواتهم."
+msgid "Other users have requested to connect with you. Go to the contacts page to accept their invites."
+msgstr "لقد طلب مستخدمون آخرون التواصل معك. انتقل إلى صفحة جهات الاتصال لقبول دعواتهم."
 
 msgid "Owner"
 msgstr "مالك"
+
+msgid "Owner:"
+msgstr ""
 
 msgid "Page not found"
 msgstr "لم يتم العثور على الصفحة"
@@ -780,9 +787,6 @@ msgstr "الرجاء تأكيد كلمة المرور الجديدة!"
 msgid "Please contact us if you do not receive it within a few minutes."
 msgstr "يرجى الاتصال بنا إذا لم تستلمها في غضون دقائق قليلة."
 
-msgid "Please enter a 6-digit code."
-msgstr "الرجاء إدخال رمز مكون من 6 أرقام."
-
 msgid "Please enter your password."
 msgstr "الرجاء إدخال كلمة المرور الخاصة بك."
 
@@ -792,14 +796,20 @@ msgstr "العنوان الأساسي"
 msgid "Privacy policy"
 msgstr "سياسة الخصوصية"
 
-msgid ""
-"Really delete your account? Type in your username and password below to "
-"confirm deletion."
+msgid "Profile image"
 msgstr ""
-"هل تريد حقا حذف حسابك؟ اكتب اسم المستخدم وكلمة المرور أدناه لتأكيد الحذف."
+
+msgid "Profile saved."
+msgstr ""
+
+msgid "Really delete your account? Type in your username and password below to confirm deletion."
+msgstr "هل تريد حقا حذف حسابك؟ اكتب اسم المستخدم وكلمة المرور أدناه لتأكيد الحذف."
 
 msgid "Recover with recovery key"
 msgstr "الاسترداد باستخدام مفتاح الاسترداد"
+
+msgid "Recovery codes"
+msgstr ""
 
 msgid "Recovery failed: "
 msgstr "فشل الاسترداد:"
@@ -811,8 +821,7 @@ msgid "Recreate"
 msgstr "إعادة إنشاء"
 
 msgid "Regular documents are the default and work well for most users."
-msgstr ""
-"المستندات العادية هي المستندات الافتراضية وتعمل بشكل جيد لمعظم المستخدمين."
+msgstr "المستندات العادية هي المستندات الافتراضية وتعمل بشكل جيد لمعظم المستخدمين."
 
 msgid "Reload page"
 msgstr "إعادة تحميل الصفحة"
@@ -850,12 +859,8 @@ msgstr "اللقطات المحفوظة ل"
 msgid "Saved template"
 msgstr "القالب المحفوظ"
 
-msgid ""
-"Scan this QR code with your authenticator app (Google Authenticator, Authy, "
-"etc.)"
-msgstr ""
-"امسح رمز الاستجابة السريعة ضوئيًا باستخدام تطبيق المصادقة الخاص بك (Google "
-"Authenticator، Authy، وما إلى ذلك)"
+msgid "Scan this QR code with your authenticator app (Google Authenticator, Authy, etc.)"
+msgstr "امسح رمز الاستجابة السريعة ضوئيًا باستخدام تطبيق المصادقة الخاص بك (Google Authenticator، Authy، وما إلى ذلك)"
 
 msgid "Search contacts"
 msgstr "البحث في جهات الاتصال"
@@ -865,6 +870,9 @@ msgstr "البحث في المستندات"
 
 msgid "Select a file"
 msgstr "حدد ملفًا"
+
+msgid "Select all"
+msgstr ""
 
 msgid "Select document template for copies"
 msgstr "حدد قالب المستند للنسخ"
@@ -905,6 +913,9 @@ msgstr "مشاركة المستندات التي تم تحديدها."
 msgid "Share your document with others"
 msgstr "شارك مستندك مع الآخرين"
 
+msgid "Show password"
+msgstr "إظهار كلمة المرور\""
+
 msgid "Sign up"
 msgstr "اشتراك"
 
@@ -935,18 +946,17 @@ msgstr "اللقطات"
 msgid "Social Account Provider"
 msgstr "مزود الحساب الاجتماعي"
 
-msgid ""
-"Some copies of your files may temporarily be kept in our backup system, but "
-"also these will disappear automatically in due time."
+msgid "Social Account Providers"
 msgstr ""
-"قد يتم الاحتفاظ ببعض نسخ ملفاتك مؤقتًا في نظام النسخ الاحتياطي لدينا، ولكنها"
-" ستختفي أيضًا تلقائيًا في الوقت المناسب."
+
+msgid "Some copies of your files may temporarily be kept in our backup system, but also these will disappear automatically in due time."
+msgstr "قد يتم الاحتفاظ ببعض نسخ ملفاتك مؤقتًا في نظام النسخ الاحتياطي لدينا، ولكنها ستختفي أيضًا تلقائيًا في الوقت المناسب."
 
 msgid "Staff accounts have to be deleted through the admin interface."
 msgstr "يجب حذف حسابات الموظفين من خلال واجهة الإدارة."
 
-msgid "submit"
-msgstr "يُقدِّم"
+msgid "Store these recovery codes somewhere safe. Each can be used once to sign in if you lose your authenticator device."
+msgstr ""
 
 msgid "Submit"
 msgstr "إرسال"
@@ -959,6 +969,9 @@ msgstr "الدعم الفني"
 
 msgid "Technical support"
 msgstr "الدعم الفني"
+
+msgid "Template actions"
+msgstr ""
 
 msgid "Template Editor"
 msgstr "محرر القالب"
@@ -1023,12 +1036,8 @@ msgstr "لا يمكن للخادم الوصول إلى محتويات المست
 msgid "This document will be saved as encrypted."
 msgstr "سيتم حفظ هذا المستند كمشفر."
 
-msgid ""
-"This e-mail confirmation link expired or is invalid. Please try to open "
-"another account."
-msgstr ""
-"انتهت صلاحية رابط تأكيد البريد الإلكتروني هذا أو أنه غير صالح. من فضلك حاول "
-"فتح حساب آخر."
+msgid "This e-mail confirmation link expired or is invalid. Please try to open another account."
+msgstr "انتهت صلاحية رابط تأكيد البريد الإلكتروني هذا أو أنه غير صالح. من فضلك حاول فتح حساب آخر."
 
 msgid "This field is required."
 msgstr "هذه الخانة مطلوبه."
@@ -1060,12 +1069,8 @@ msgstr "يكتب"
 msgid "Type @ in the editor to insert a citation or cross-reference:"
 msgstr "اكتب @ في المحرر لإدراج اقتباس أو إسناد ترافقي:"
 
-msgid ""
-"Type $ in the editor followed by LaTeX math to insert an equation inline, "
-"e.g. $x^2. Press Enter or Tab to confirm."
-msgstr ""
-"اكتب $ في المحرر متبوعًا برياضيات LaTeX لإدراج معادلة في السطر، على سبيل "
-"المثال. $س^2. اضغط على Enter أو Tab للتأكيد."
+msgid "Type $ in the editor followed by LaTeX math to insert an equation inline, e.g. $x^2. Press Enter or Tab to confirm."
+msgstr "اكتب $ في المحرر متبوعًا برياضيات LaTeX لإدراج معادلة في السطر، على سبيل المثال. $س^2. اضغط على Enter أو Tab للتأكيد."
 
 msgid "Undefined"
 msgstr "غير محدد"
@@ -1106,14 +1111,8 @@ msgstr "مستخدم"
 msgid "Username"
 msgstr "اسم المستخدم"
 
-msgid "Username or e-mail"
-msgstr "اسم المستخدم أو البريد الإلكتروني"
-
 msgid "Verified"
 msgstr "تم التحقق منه"
-
-msgid "Verify"
-msgstr "يؤكد"
 
 msgid "Verify Your E-mail Address"
 msgstr "التحقق من عنوان البريد الإلكتروني الخاص بك"
@@ -1124,19 +1123,11 @@ msgstr "نحن آسفون، ولكن الاشتراك مغلق حاليا."
 msgid "We cannot reverse an account deletion."
 msgstr "لا يمكننا عكس حذف الحساب."
 
-msgid ""
-"We have sent an e-mail to your email address for verification. Follow the "
-"link provided to finalize the signup process."
-msgstr ""
-"لقد أرسلنا بريدًا إلكترونيًا إلى عنوان بريدك الإلكتروني للتحقق. اتبع الرابط "
-"المقدم لإنهاء عملية التسجيل."
+msgid "We have sent an e-mail to your email address for verification. Follow the link provided to finalize the signup process."
+msgstr "لقد أرسلنا بريدًا إلكترونيًا إلى عنوان بريدك الإلكتروني للتحقق. اتبع الرابط المقدم لإنهاء عملية التسجيل."
 
-msgid ""
-"Would you like to set up a personal passphrase now? This will allow you to "
-"unlock all your encrypted documents with a single passphrase."
-msgstr ""
-"هل ترغب في إعداد عبارة مرور شخصية الآن؟ سيسمح لك هذا بفتح جميع مستنداتك "
-"المشفرة باستخدام عبارة مرور واحدة."
+msgid "Would you like to set up a personal passphrase now? This will allow you to unlock all your encrypted documents with a single passphrase."
+msgstr "هل ترغب في إعداد عبارة مرور شخصية الآن؟ سيسمح لك هذا بفتح جميع مستنداتك المشفرة باستخدام عبارة مرور واحدة."
 
 msgid "You are currently disconnected from the %(appName)s server."
 msgstr "أنت غير متصل حاليًا بخادم %(appName)s."
@@ -1144,12 +1135,8 @@ msgstr "أنت غير متصل حاليًا بخادم %(appName)s."
 msgid "You are viewing a cached version of this page."
 msgstr "أنت تقوم بعرض نسخة مخبأة من هذه الصفحة."
 
-msgid ""
-"You can also upload a ZIP file that contains one file in any of these "
-"formats as well as images and/or bibtex file."
-msgstr ""
-"يمكنك أيضًا تحميل ملف ZIP يحتوي على ملف واحد بأي من هذه التنسيقات بالإضافة "
-"إلى الصور و/أو ملف bibtex."
+msgid "You can also upload a ZIP file that contains one file in any of these formats as well as images and/or bibtex file."
+msgstr "يمكنك أيضًا تحميل ملف ZIP يحتوي على ملف واحد بأي من هذه التنسيقات بالإضافة إلى الصور و/أو ملف bibtex."
 
 msgid "You can now log in."
 msgstr "يمكنك الآن تسجيل الدخول."
@@ -1172,33 +1159,21 @@ msgstr "لا يمكنك فتح مستند أثناء عدم الاتصال با�
 msgid "You cannot share documents of other users"
 msgstr "لا يمكنك مشاركة مستندات مستخدمين آخرين"
 
-msgid ""
-"You cannot view the revision history of a document while you are offline."
+msgid "You cannot view the revision history of a document while you are offline."
 msgstr "لا يمكنك عرض محفوظات المراجعة للمستند أثناء عدم الاتصال بالإنترنت."
 
-msgid ""
-"You have indicated that you have forgotten your password. Please enter your "
-"new password in the form twice."
-msgstr ""
-"لقد أشرت إلى أنك نسيت كلمة المرور الخاصة بك. الرجاء إدخال كلمة المرور "
-"الجديدة في النموذج مرتين."
+msgid "You have indicated that you have forgotten your password. Please enter your new password in the form twice."
+msgstr "لقد أشرت إلى أنك نسيت كلمة المرور الخاصة بك. الرجاء إدخال كلمة المرور الجديدة في النموذج مرتين."
 
-msgid ""
-"You must share the password with collaborators manually (unless they use a "
-"personal passphrase)."
-msgstr ""
-"يجب عليك مشاركة كلمة المرور مع المتعاونين يدويًا (ما لم يستخدموا عبارة مرور "
-"شخصية)."
+msgid "You must share the password with collaborators manually (unless they use a personal passphrase)."
+msgstr "يجب عليك مشاركة كلمة المرور مع المتعاونين يدويًا (ما لم يستخدموا عبارة مرور شخصية)."
 
 msgid "You must type the same password each time."
 msgstr "يجب عليك كتابة نفس كلمة المرور في كل مرة."
 
-msgid ""
-"You need to set up a personal passphrase before you can import documents."
+msgid "You need to set up a personal passphrase before you can import documents."
 msgstr "تحتاج إلى إعداد عبارة مرور شخصية قبل أن تتمكن من استيراد المستندات."
 
-msgid ""
-"Your password has been reset and you can now log in with the new password."
-msgstr ""
-"تمت إعادة تعيين كلمة المرور الخاصة بك ويمكنك الآن تسجيل الدخول باستخدام كلمة"
-" المرور الجديدة."
+msgid "Your password has been reset and you can now log in with the new password."
+msgstr "تمت إعادة تعيين كلمة المرور الخاصة بك ويمكنك الآن تسجيل الدخول باستخدام كلمة المرور الجديدة."
+

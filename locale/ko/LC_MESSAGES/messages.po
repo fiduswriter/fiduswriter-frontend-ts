@@ -4,9 +4,14 @@
 #
 msgid ""
 msgstr ""
-"Language: ko\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+msgid "%s documents selected"
+msgstr ""
+
+msgid "1 document selected"
+msgstr ""
 
 msgid "Accept all invites"
 msgstr "모든 초대 수락"
@@ -38,6 +43,9 @@ msgstr "장점"
 msgid "All document templates updated!"
 msgstr "모든 문서 템플릿이 업데이트되었습니다!"
 
+msgid "All document types"
+msgstr ""
+
 msgid "All documents updated!"
 msgstr "모든 문서가 업데이트되었습니다!"
 
@@ -47,13 +55,17 @@ msgstr "모든 문서, 문서 템플릿 및 문서 스냅샷이 업데이트되�
 msgid "All fields are required!"
 msgstr "모든 필드를 필수로 입력하세요!"
 
-msgid ""
-"Are you sure you want to disable two-factor authentication? This will reduce"
-" the security of your account."
+msgid "Already have an account? Log in"
+msgstr ""
+
+msgid "Are you sure you want to disable two-factor authentication? This will reduce the security of your account."
 msgstr "이중 인증을 비활성화하시겠습니까? 이렇게 하면 계정의 보안이 약화됩니다."
 
 msgid "Authenticator code"
 msgstr "인증기 코드"
+
+msgid "Basics"
+msgstr ""
 
 msgid "Bibliography"
 msgstr "참고문헌"
@@ -76,12 +88,8 @@ msgstr "비밀번호 변경"
 msgid "Change picture"
 msgstr "사진 변경"
 
-msgid ""
-"Check spelling and grammar while typing with the built-in LingoTweaker "
-"checker. It runs entirely in your browser; no external server is needed."
-msgstr ""
-"내장된 LingoTweaker 검사기로 입력하는 동안 철자와 문법을 검사하세요. 이는 전적으로 귀하의 브라우저에서 실행됩니다. 외부 "
-"서버가 필요하지 않습니다."
+msgid "Check spelling and grammar while typing with the built-in LingoTweaker checker. It runs entirely in your browser; no external server is needed."
+msgstr "내장된 LingoTweaker 검사기로 입력하는 동안 철자와 문법을 검사하세요. 이는 전적으로 귀하의 브라우저에서 실행됩니다. 외부 서버가 필요하지 않습니다."
 
 msgid "Choose document template"
 msgstr "문서 템플릿 선택"
@@ -92,12 +100,8 @@ msgstr "새 문서의 암호화 유형을 선택합니다."
 msgid "Choose your username"
 msgstr "사용자 이름을 선택하세요"
 
-msgid ""
-"Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual"
-" citation: @@entry_key. Multiple sources: @key1;key2"
-msgstr ""
-"인용: @entry_key – 선택적 접미사: @entry_key[접두사][locator]. 텍스트 인용: @@entry_key. 여러 "
-"소스: @key1;key2"
+msgid "Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual citation: @@entry_key. Multiple sources: @key1;key2"
+msgstr "인용: @entry_key – 선택적 접미사: @entry_key[접두사][locator]. 텍스트 인용: @@entry_key. 여러 소스: @key1;key2"
 
 msgid "Citations with Citation Style Language"
 msgstr "인용 스타일 언어를 사용한 인용"
@@ -138,8 +142,7 @@ msgstr "기본 설정 확인"
 msgid "Confirm the new password"
 msgstr "새 비밀번호를 확인하세요"
 
-msgid ""
-"Confirm with your account password and a code from your authenticator app:"
+msgid "Confirm with your account password and a code from your authenticator app:"
 msgstr "계정 비밀번호와 인증 앱의 코드를 확인하세요."
 
 msgid "Confirm your password"
@@ -153,6 +156,9 @@ msgstr "연결"
 
 msgid "Contacts"
 msgstr "연락처"
+
+msgid "Continue"
+msgstr ""
 
 msgid "Continuous spell and grammar checking"
 msgstr "지속적인 맞춤법 및 문법 검사"
@@ -211,6 +217,9 @@ msgstr "QR 코드를 생성할 수 없습니다. 아래 비밀키를 이용해 �
 msgid "Could not load access rights."
 msgstr "액세스 권한을 로드할 수 없습니다."
 
+msgid "Could not log in."
+msgstr ""
+
 msgid "Could not move document"
 msgstr "문서를 이동할 수 없습니다."
 
@@ -252,6 +261,9 @@ msgstr "새 폴더 만들기"
 
 msgid "Created"
 msgstr "생성됨"
+
+msgid "Created:"
+msgstr ""
 
 msgid "Cross-reference: @#target-id"
 msgstr "상호 참조: @#target-id"
@@ -295,14 +307,14 @@ msgstr "문서 템플릿을 삭제하시겠습니까?"
 msgid "Delete the documents that have been selected."
 msgstr "선택한 문서를 삭제합니다."
 
+msgid "Describe briefly what happened."
+msgstr ""
+
 msgid "Description"
 msgstr "설명"
 
 msgid "Did you encounter an error or bug?"
 msgstr "오류나 버그가 발생했나요?"
-
-msgid "Disable 2FA"
-msgstr "2FA 비활성화"
 
 msgid "Disable Two-Factor Authentication"
 msgstr "2단계 인증 비활성화"
@@ -358,8 +370,14 @@ msgstr "문서 템플릿을 로드하지 못했습니다."
 msgid "Document Templates Overview"
 msgstr "문서 템플릿 개요"
 
+msgid "Document type"
+msgstr ""
+
 msgid "Documents"
 msgstr "서류"
+
+msgid "Done"
+msgstr ""
 
 msgid "Download"
 msgstr "다운로드"
@@ -394,6 +412,9 @@ msgstr "문서 편집"
 msgid "Edit profile picture"
 msgstr "프로필 사진 수정"
 
+msgid "Edit template"
+msgstr ""
+
 msgid "Editing with ProseMirror"
 msgstr "ProseMirror로 편집하기"
 
@@ -411,9 +432,6 @@ msgstr "이메일이 삭제되었습니다!"
 
 msgid "Email verified!"
 msgstr "이메일이 확인되었습니다!"
-
-msgid "Enable 2FA"
-msgstr "2FA 활성화"
 
 msgid "Enable inline math typing ($)"
 msgstr "인라인 수학 입력 활성화($)"
@@ -433,9 +451,7 @@ msgstr "암호화됨"
 msgid "Encrypted Document"
 msgstr "암호화된 문서"
 
-msgid ""
-"Encrypted documents protect your content so that only people with the "
-"password can read it."
+msgid "Encrypted documents protect your content so that only people with the password can read it."
 msgstr "암호화된 문서는 비밀번호를 아는 사람만 읽을 수 있도록 콘텐츠를 보호합니다."
 
 msgid "End-to-end encrypted document"
@@ -498,14 +514,10 @@ msgstr "선택한 문서를 BITS 파일로 내보내세요."
 msgid "Export the documents that have been selected as Epub files."
 msgstr "선택한 문서를 Epub 파일로 내보내세요."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files including their "
-"templates."
+msgid "Export the documents that have been selected as FIDUS files including their templates."
 msgstr "템플릿을 포함하여 FIDUS 파일로 선택한 문서를 내보냅니다."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files without their "
-"templates."
+msgid "Export the documents that have been selected as FIDUS files without their templates."
 msgstr "템플릿 없이 FIDUS 파일로 선택한 문서를 내보냅니다."
 
 msgid "Export the documents that have been selected as HTML files."
@@ -532,6 +544,9 @@ msgstr "Typst 파일로 선택된 문서를 내보냅니다."
 msgid "Exporting..."
 msgstr "내보내는 중..."
 
+msgid "Extensions"
+msgstr ""
+
 msgid "Failed to change passphrase: "
 msgstr "암호를 변경하지 못했습니다:"
 
@@ -556,14 +571,13 @@ msgstr "무슨 일이 일어났는지 간략하게 설명해주세요."
 msgid "Go to contacts"
 msgstr "연락처로 이동"
 
-msgid ""
-"I am aware that I am signing up for a test account and that service may be "
-"ended abruptly and without notice, leaving me without my files."
+msgid "Hey!"
+msgstr ""
+
+msgid "I am aware that I am signing up for a test account and that service may be ended abruptly and without notice, leaving me without my files."
 msgstr "나는 테스트 계정에 가입하고 있으며 서비스가 예고 없이 갑자기 종료되어 내 파일이 남지 않을 수 있다는 것을 알고 있습니다."
 
-msgid ""
-"If you lose the password or passphrase, there is no way to recover the "
-"document."
+msgid "If you lose the password or passphrase, there is no way to recover the document."
 msgstr "비밀번호나 비밀번호 문구를 잊어버린 경우 문서를 복구할 수 있는 방법이 없습니다."
 
 msgid "Images"
@@ -611,12 +625,13 @@ msgstr "언어"
 msgid "Last changed"
 msgstr "마지막으로 변경됨"
 
+msgid "Last changed:"
+msgstr ""
+
 msgid "Last name"
 msgstr "성"
 
-msgid ""
-"Leaving an empty folder will delete it. Do you really want to delete this "
-"folder?"
+msgid "Leaving an empty folder will delete it. Do you really want to delete this folder?"
 msgstr "빈 폴더를 남겨두면 삭제됩니다. 정말로 이 폴더를 삭제하시겠습니까?"
 
 msgid "Limited access rights options (no tracked changes or review modes)."
@@ -643,11 +658,17 @@ msgstr "참고문헌 라이브러리 관리"
 msgid "manage image files"
 msgstr "이미지 파일 관리"
 
+msgid "Menu"
+msgstr ""
+
 msgid "Message delivered"
 msgstr "메시지가 전달되었습니다."
 
 msgid "Message delivered successfully!"
 msgstr "메시지가 성공적으로 전달되었습니다!"
+
+msgid "More actions"
+msgstr ""
 
 msgid "Move document"
 msgstr "문서 이동"
@@ -667,8 +688,8 @@ msgstr "이름"
 msgid "New email address is required!"
 msgstr "새로운 이메일 주소가 필요합니다!"
 
-msgid "New here?"
-msgstr "여기에 새로 왔나요?"
+msgid "New here? Sign up"
+msgstr ""
 
 msgid "New password"
 msgstr "새 비밀번호"
@@ -730,13 +751,14 @@ msgstr "비밀번호를 아는 사람만 문서를 읽을 수 있습니다."
 msgid "Or enter this code manually:"
 msgstr "또는 다음 코드를 수동으로 입력하세요."
 
-msgid ""
-"Other users have requested to connect with you. Go to the contacts page to "
-"accept their invites."
+msgid "Other users have requested to connect with you. Go to the contacts page to accept their invites."
 msgstr "다른 사용자가 귀하와 연결을 요청했습니다. 초대를 수락하려면 연락처 페이지로 이동하세요."
 
 msgid "Owner"
 msgstr "소유자"
+
+msgid "Owner:"
+msgstr ""
 
 msgid "Page not found"
 msgstr "페이지를 찾을 수 없습니다"
@@ -765,9 +787,6 @@ msgstr "새로운 비밀번호를 확인해 주세요!"
 msgid "Please contact us if you do not receive it within a few minutes."
 msgstr "몇 분 내에 받지 못하시면 연락주시기 바랍니다."
 
-msgid "Please enter a 6-digit code."
-msgstr "6자리 코드를 입력해주세요."
-
 msgid "Please enter your password."
 msgstr "비밀번호를 입력해주세요."
 
@@ -777,13 +796,20 @@ msgstr "기본 주소"
 msgid "Privacy policy"
 msgstr "개인 정보 보호 정책"
 
-msgid ""
-"Really delete your account? Type in your username and password below to "
-"confirm deletion."
+msgid "Profile image"
+msgstr ""
+
+msgid "Profile saved."
+msgstr ""
+
+msgid "Really delete your account? Type in your username and password below to confirm deletion."
 msgstr "계정을 삭제하시겠습니까? 삭제를 확인하려면 아래에 사용자 이름과 비밀번호를 입력하세요."
 
 msgid "Recover with recovery key"
 msgstr "복구 키로 복구"
+
+msgid "Recovery codes"
+msgstr ""
 
 msgid "Recovery failed: "
 msgstr "복구 실패:"
@@ -833,9 +859,7 @@ msgstr "저장된 스냅샷"
 msgid "Saved template"
 msgstr "저장된 템플릿"
 
-msgid ""
-"Scan this QR code with your authenticator app (Google Authenticator, Authy, "
-"etc.)"
+msgid "Scan this QR code with your authenticator app (Google Authenticator, Authy, etc.)"
 msgstr "인증 앱(Google Authenticator, Authy 등)으로 이 QR 코드를 스캔하세요."
 
 msgid "Search contacts"
@@ -846,6 +870,9 @@ msgstr "문서 검색"
 
 msgid "Select a file"
 msgstr "파일 선택"
+
+msgid "Select all"
+msgstr ""
 
 msgid "Select document template for copies"
 msgstr "복사본용 문서 템플릿 선택"
@@ -886,6 +913,9 @@ msgstr "선택한 문서를 공유하세요."
 msgid "Share your document with others"
 msgstr "다른 사람과 문서 공유"
 
+msgid "Show password"
+msgstr "비밀번호 표시\""
+
 msgid "Sign up"
 msgstr "가입"
 
@@ -916,17 +946,17 @@ msgstr "스냅샷"
 msgid "Social Account Provider"
 msgstr "소셜 계정 제공자"
 
-msgid ""
-"Some copies of your files may temporarily be kept in our backup system, but "
-"also these will disappear automatically in due time."
+msgid "Social Account Providers"
 msgstr ""
-"귀하의 파일 사본 중 일부는 당사의 백업 시스템에 일시적으로 보관될 수 있지만, 이 역시 적절한 시간이 지나면 자동으로 사라집니다."
+
+msgid "Some copies of your files may temporarily be kept in our backup system, but also these will disappear automatically in due time."
+msgstr "귀하의 파일 사본 중 일부는 당사의 백업 시스템에 일시적으로 보관될 수 있지만, 이 역시 적절한 시간이 지나면 자동으로 사라집니다."
 
 msgid "Staff accounts have to be deleted through the admin interface."
 msgstr "직원 계정은 관리 인터페이스를 통해 삭제해야 합니다."
 
-msgid "submit"
-msgstr "제출"
+msgid "Store these recovery codes somewhere safe. Each can be used once to sign in if you lose your authenticator device."
+msgstr ""
 
 msgid "Submit"
 msgstr "제출"
@@ -939,6 +969,9 @@ msgstr "기술 지원"
 
 msgid "Technical support"
 msgstr "기술지원"
+
+msgid "Template actions"
+msgstr ""
 
 msgid "Template Editor"
 msgstr "템플릿 편집기"
@@ -1003,9 +1036,7 @@ msgstr "서버가 문서 내용에 액세스할 수 없습니다."
 msgid "This document will be saved as encrypted."
 msgstr "이 문서는 암호화되어 저장됩니다."
 
-msgid ""
-"This e-mail confirmation link expired or is invalid. Please try to open "
-"another account."
+msgid "This e-mail confirmation link expired or is invalid. Please try to open another account."
 msgstr "이 이메일 확인 링크는 만료되었거나 유효하지 않습니다. 다른 계좌를 개설해 보세요."
 
 msgid "This field is required."
@@ -1038,12 +1069,8 @@ msgstr "유형"
 msgid "Type @ in the editor to insert a citation or cross-reference:"
 msgstr "인용이나 상호 참조를 삽입하려면 편집기에 @를 입력하세요."
 
-msgid ""
-"Type $ in the editor followed by LaTeX math to insert an equation inline, "
-"e.g. $x^2. Press Enter or Tab to confirm."
-msgstr ""
-"편집기에 $를 입력한 다음 LaTeX 수학을 입력하여 방정식을 인라인으로 삽입합니다. $x^2. Enter 또는 Tab을 눌러 "
-"확인하세요."
+msgid "Type $ in the editor followed by LaTeX math to insert an equation inline, e.g. $x^2. Press Enter or Tab to confirm."
+msgstr "편집기에 $를 입력한 다음 LaTeX 수학을 입력하여 방정식을 인라인으로 삽입합니다. $x^2. Enter 또는 Tab을 눌러 확인하세요."
 
 msgid "Undefined"
 msgstr "한정되지 않은"
@@ -1084,14 +1111,8 @@ msgstr "사용자"
 msgid "Username"
 msgstr "사용자 이름"
 
-msgid "Username or e-mail"
-msgstr "사용자 이름 또는 이메일"
-
 msgid "Verified"
 msgstr "확인됨"
-
-msgid "Verify"
-msgstr "확인"
 
 msgid "Verify Your E-mail Address"
 msgstr "이메일 주소 확인"
@@ -1102,14 +1123,10 @@ msgstr "죄송합니다. 현재 가입이 마감되었습니다."
 msgid "We cannot reverse an account deletion."
 msgstr "계정 삭제는 취소할 수 없습니다."
 
-msgid ""
-"We have sent an e-mail to your email address for verification. Follow the "
-"link provided to finalize the signup process."
+msgid "We have sent an e-mail to your email address for verification. Follow the link provided to finalize the signup process."
 msgstr "확인을 위해 귀하의 이메일 주소로 이메일을 보냈습니다. 제공된 링크를 따라 가입 절차를 완료하세요."
 
-msgid ""
-"Would you like to set up a personal passphrase now? This will allow you to "
-"unlock all your encrypted documents with a single passphrase."
+msgid "Would you like to set up a personal passphrase now? This will allow you to unlock all your encrypted documents with a single passphrase."
 msgstr "지금 개인 암호를 설정하시겠습니까? 이렇게 하면 단일 암호 문구로 암호화된 모든 문서의 잠금을 해제할 수 있습니다."
 
 msgid "You are currently disconnected from the %(appName)s server."
@@ -1118,9 +1135,7 @@ msgstr "현재 %(appName)s 서버와의 연결이 끊어졌습니다."
 msgid "You are viewing a cached version of this page."
 msgstr "귀하는 이 페이지의 캐시된 버전을 보고 계십니다."
 
-msgid ""
-"You can also upload a ZIP file that contains one file in any of these "
-"formats as well as images and/or bibtex file."
+msgid "You can also upload a ZIP file that contains one file in any of these formats as well as images and/or bibtex file."
 msgstr "이미지 및/또는 bibtex 파일뿐만 아니라 이러한 형식의 파일 하나가 포함된 ZIP 파일을 업로드할 수도 있습니다."
 
 msgid "You can now log in."
@@ -1144,27 +1159,21 @@ msgstr "오프라인 상태에서는 문서를 열 수 없습니다."
 msgid "You cannot share documents of other users"
 msgstr "다른 사용자의 문서는 공유할 수 없습니다"
 
-msgid ""
-"You cannot view the revision history of a document while you are offline."
+msgid "You cannot view the revision history of a document while you are offline."
 msgstr "오프라인 상태에서는 문서의 개정 내역을 볼 수 없습니다."
 
-msgid ""
-"You have indicated that you have forgotten your password. Please enter your "
-"new password in the form twice."
+msgid "You have indicated that you have forgotten your password. Please enter your new password in the form twice."
 msgstr "귀하는 비밀번호를 잊어버렸다고 표시했습니다. 양식에 새 비밀번호를 두 번 입력하세요."
 
-msgid ""
-"You must share the password with collaborators manually (unless they use a "
-"personal passphrase)."
+msgid "You must share the password with collaborators manually (unless they use a personal passphrase)."
 msgstr "공동작업자와 수동으로 비밀번호를 공유해야 합니다(개인 비밀번호 문구를 사용하지 않는 한)."
 
 msgid "You must type the same password each time."
 msgstr "매번 동일한 비밀번호를 입력해야 합니다."
 
-msgid ""
-"You need to set up a personal passphrase before you can import documents."
+msgid "You need to set up a personal passphrase before you can import documents."
 msgstr "문서를 가져오기 전에 개인 암호를 설정해야 합니다."
 
-msgid ""
-"Your password has been reset and you can now log in with the new password."
+msgid "Your password has been reset and you can now log in with the new password."
 msgstr "귀하의 비밀번호가 재설정되었으며 이제 새로운 비밀번호로 로그인하실 수 있습니다."
+

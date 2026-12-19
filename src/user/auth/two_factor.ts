@@ -117,9 +117,16 @@ export const twoFactorSetupDialog = (app: FrontendApp): Promise<any> => {
                                 device_id: deviceId
                             })
                         if (response.status === "success") {
-                            addAlert("success", response.message)
                             dialog.close()
-                            window.location.reload()
+                            if (response.recovery_codes?.length) {
+                                twoFactorRecoveryCodesDialog(
+                                    app,
+                                    response.recovery_codes
+                                )
+                            } else {
+                                addAlert("success", response.message)
+                                window.location.reload()
+                            }
                         } else {
                             reportCodeError(
                                 codeField,
@@ -141,6 +148,41 @@ export const twoFactorSetupDialog = (app: FrontendApp): Promise<any> => {
                 .appendChild(codeField.element)
             codeField.input.focus()
         })
+}
+
+/**
+ * Show the one-time backup codes after 2FA has been enabled. The codes are
+ * only shown here; the server stores just their hashes.
+ */
+export const twoFactorRecoveryCodesDialog = (
+    app: FrontendApp,
+    codes: string[]
+): void => {
+    const dialog = new Dialog({
+        id: "two-factor-recovery-codes-dialog",
+        title: gettext("Recovery codes"),
+        body: `
+            <p>${gettext("Store these recovery codes somewhere safe. Each can be used once to sign in if you lose your authenticator device.")}</p>
+            <ul class="two-factor-recovery-codes">
+                ${codes
+                    .map(code => `<li><code>${escapeText(code)}</code></li>`)
+                    .join("")}
+            </ul>
+        `,
+        buttons: [
+            {
+                text: gettext("Done"),
+                classes: "fw-green fw-dialog-button-primary",
+                click: () => {
+                    dialog.close()
+                    window.location.reload()
+                }
+            }
+        ],
+        icon: "key",
+        width: 420
+    })
+    dialog.open()
 }
 
 export const twoFactorDisableDialog = (app: FrontendApp): any => {

@@ -8,6 +8,7 @@ import {
     ensureCSS,
     escapeText,
     findTarget,
+    localizeDate,
     setDocTitle,
     whenReady
 } from "fwtoolkit"
@@ -212,8 +213,22 @@ export class DocTemplatesOverview {
                           : gettext("Untitled")
                 }
             </span>`,
-            docTemplate.added,
-            docTemplate.updated,
+            // Design 5 (board 60): date and time; the sortable data keeps
+            // the column sortable by timestamp.
+            {
+                data: localizeDate(
+                    (docTemplate.added as number) * 1000,
+                    "sortable-date"
+                ),
+                text: localizeDate((docTemplate.added as number) * 1000, "minutes")
+            },
+            {
+                data: localizeDate(
+                    (docTemplate.updated as number) * 1000,
+                    "sortable-date"
+                ),
+                text: localizeDate((docTemplate.updated as number) * 1000, "minutes")
+            },
             `<span class="delete-doc-template fw-inline fw-link-text" data-id="${docTemplate.id}" data-title="${escapeText((docTemplate.title as string) || "")}">
                 ${docTemplate.is_owner ? '<i class="fa fa-trash-can"></i>' : ""}
            </span>`

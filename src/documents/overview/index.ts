@@ -15,6 +15,7 @@ import {
     ensureCSS,
     escapeText,
     findTarget,
+    interpolate,
     localizeDate,
     setDocTitle,
     shortFileTitle,
@@ -34,7 +35,7 @@ import {
 } from "./filters.js"
 import {bulkMenuModel, menuModel} from "./menu.js"
 import type {MenuModel} from "./menu.js"
-import {dateCell, deleteFolderCell} from "./templates.js"
+import {dateCell, deleteFolderCell, rowActionsCell} from "./templates.js"
 
 /**
  * The columns the mobile sorting select offers (board 08).
@@ -43,9 +44,9 @@ import {dateCell, deleteFolderCell} from "./templates.js"
  */
 const DOCUMENT_SORT_OPTIONS = [
     {column: 3, label: gettext("Title")},
-    {column: 6, label: gettext("Created")},
-    {column: 7, label: gettext("Last changed")},
-    {column: 8, label: gettext("Owner")}
+    {column: 5, label: gettext("Created")},
+    {column: 6, label: gettext("Last changed")},
+    {column: 7, label: gettext("Owner")}
 ]
 
 /** The session storage key the chosen sort is remembered under. */
@@ -54,9 +55,9 @@ const DOCUMENT_SORT_STORAGE_KEY = "fw-document-overview-sort"
 /** The document property each sortable column corresponds to. */
 const DOCUMENT_SORT_KEYS = {
     3: "title",
-    6: "added",
-    7: "updated",
-    8: "owner"
+    5: "added",
+    6: "updated",
+    7: "owner"
 } as const
 
 /*
@@ -106,6 +107,10 @@ export class DocumentOverview {
     viewportQuery: MediaQueryList | null
     /** The card list rendered in card mode. */
     cardGrid: MediaCardGrid | null
+    /** The bulk action bar of the card list. */
+    cardBulkBar: HTMLElement | null
+    /** The ids of the cards currently rendered. */
+    cardVisibleIds: string[]
     /** The sorting select of the card layout. */
     cardSortControl: SortControl | null
     /** The current search term. */
@@ -135,6 +140,8 @@ export class DocumentOverview {
         this.cardMode = false
         this.viewportQuery = null
         this.cardGrid = null
+        this.cardBulkBar = null
+        this.cardVisibleIds = []
         this.cardSortControl = null
         this.searchTerm = ""
         this.active = false
@@ -191,22 +198,55 @@ export class DocumentOverview {
         feedbackTab.init()
     }
 
+    /** Close every open per-row kebab menu. */
+    closeRowMenus(): void {
+        this.dom.querySelectorAll(".doc-row-kebab[aria-expanded='true']").forEach(
+            kebab => {
+                kebab.setAttribute("aria-expanded", "false")
+                kebab.parentElement
+                    ?.querySelector(".doc-row-menu")
+                    ?.classList.remove("fw-open")
+            }
+        )
+    }
+
     bind(): void {
         this.dom.addEventListener("click", event => {
             const el: Record<string, any> = {}
             let docId: number
+            // Any click outside a kebab button closes open row menus.
+            if (!(event.target as Element).closest(".doc-row-kebab")) {
+                this.closeRowMenus()
+            }
             switch (true) {
+                case findTarget(event, ".doc-row-kebab", el): {
+                    event.preventDefault()
+                    const kebab = el.target as HTMLElement
+                    const wasOpen =
+                        kebab.getAttribute("aria-expanded") === "true"
+                    this.closeRowMenus()
+                    if (!wasOpen) {
+                        kebab.setAttribute("aria-expanded", "true")
+                        kebab.parentElement
+                            ?.querySelector(".doc-row-menu")
+                            ?.classList.add("fw-open")
+                    }
+                    break
+                }
                 case findTarget(event, ".revisions", el): {
                     docId = Number.parseInt(el.target.dataset.id)
+                    this.closeRowMenus()
                     this.mod.actions!.revisionsDialog(docId, this.app)
                     break
                 }
                 case findTarget(event, ".document-settings", el):
                     docId = Number.parseInt(el.target.dataset.id)
+                    this.closeRowMenus()
                     this.mod.actions!.settingsDocumentDialog(docId)
                     break
                 case findTarget(event, ".delete-document", el):
                     docId = Number.parseInt(el.target.dataset.id)
+                    this.closeRowMenus()
                     this.mod.actions!.deleteDocumentDialog([docId], this.app)
                     break
                 case findTarget(event, ".delete-folder", el): {
@@ -563,9 +603,9 @@ export class DocumentOverview {
         const hiddenCols = [0, 1]
 
         if (window.innerWidth < 500) {
-            hiddenCols.push(2, 6)
+            hiddenCols.push(2, 5)
             if (window.innerWidth < 400) {
-                hiddenCols.push(7)
+                hiddenCols.push(6)
             }
         }
         const fileList = this.documentList
@@ -648,9 +688,9 @@ export class DocumentOverview {
                 {select: 0, type: "number"},
                 {select: 1, type: "string"},
                 {select: 2, type: "boolean"},
-                {select: [6, 7], type: "date"},
+                {select: [5, 6], type: "date"},
                 {select: hiddenCols, hidden: true},
-                {select: [2, 5, 9, 10], sortable: false},
+                {select: [2, 8], sortable: false},
                 {select: [this.lastSort.column], sort: this.lastSort.dir}
             ],
             data: fileList,
@@ -659,12 +699,7 @@ export class DocumentOverview {
             bulkMenu: this.dtBulkModel,
             bulkMenuPage: this,
             // The mobile sorting select offers the columns of board 08.
-            sortOptions: [
-                {column: 3, label: gettext("Title")},
-                {column: 6, label: gettext("Created")},
-                {column: 7, label: gettext("Last changed")},
-                {column: 8, label: gettext("Owner")}
-            ],
+            sortOptions: DOCUMENT_SORT_OPTIONS,
             sortStorageKey: "fw-document-overview-sort",
             searchable: searching,
             scrollY: `${Math.max(window.innerHeight - 360, 200)}px`,
@@ -673,15 +708,15 @@ export class DocumentOverview {
                 noRows: gettext("No documents available"),
                 noResults: gettext("No documents found")
             },
+            // Design 5 (boards 09/13): Titel | Dokumententyp | Besitzer |
+            // Erstellt | Letzte Änderungen | actions.
             headings: [
                 "", "", "",
                 gettext("Title"),
                 gettext("Document type"),
-                gettext("Snapshots"),
                 gettext("Created"),
                 gettext("Last changed"),
                 gettext("Owner"),
-                gettext("Settings"),
                 ""
             ],
             template: (options: any, _dom: any) =>
@@ -765,15 +800,15 @@ export class DocumentOverview {
             if (subdirs[subdir]) {
                 if (doc.added < subdirs[subdir].added) {
                     subdirs[subdir].added = doc.added
-                    subdirs[subdir].row[6] = dateCell({date: doc.added})
+                    subdirs[subdir].row[5] = dateCell({date: doc.added})
                 }
                 if (doc.updated > subdirs[subdir].updated) {
                     subdirs[subdir].updated = doc.updated
-                    subdirs[subdir].row[7] = dateCell({date: doc.updated})
+                    subdirs[subdir].row[6] = dateCell({date: doc.updated})
                 }
                 if ((this.user as any).id === doc.owner.id) {
                     subdirs[subdir].ownedIds.push(doc.id)
-                    subdirs[subdir].row[10] = deleteFolderCell({
+                    subdirs[subdir].row[8] = deleteFolderCell({
                         subdir,
                         ids: subdirs[subdir].ownedIds
                     })
@@ -791,10 +826,8 @@ export class DocumentOverview {
                     <span>${escapeText(subdir)}</span>
                 </a>`,
                 "",
-                "",
                 dateCell({date: doc.added}),
                 dateCell({date: doc.updated}),
-                "",
                 "",
                 ownedIds.length ? deleteFolderCell({subdir, ids: ownedIds}) : ""
             ]
@@ -830,28 +863,18 @@ export class DocumentOverview {
                 </span>
             </a>`,
             `<span class="doc-template-name">${escapeText(doc.template || "")}</span>`,
-            doc.revisions.length
-                ? `<span class="revisions" data-id="${doc.id}">
-                <i class="fa-solid fa-history"></i>
-            </span>`
-                : "",
             dateCell({date: doc.added}),
             dateCell({date: doc.updated}),
             `<span>
                 ${avatarTemplate({user: doc.owner})}
             </span>
             <span class="fw-searchable">${escapeText(doc.owner.name)}</span>`,
-            `<span class="${doc.is_owner ? "document-settings fw-link-text" : "rights"}" data-id="${doc.id}" title="${escapeText(doc.rights || "")}">
-                ${doc.is_owner ? '<i class="fa-solid fa-cog"></i>' : `<i data-id="${doc.id}" class="fw-icon-access-right icon-access-${doc.rights}"></i>`}
-            </span>`,
-            `<span class="delete-document fw-link-text" data-id="${doc.id}"
-                    data-title="${escapeText(currentPath)}">
-                ${
-                    (this.user as any).id === doc.owner.id
-                        ? '<i class="fa-solid fa-trash-alt"></i>'
-                        : ""
-                }
-            </span>`
+            rowActionsCell({
+                id: doc.id,
+                isOwner: (this.user as any).id === doc.owner.id,
+                hasRevisions: !!doc.revisions.length,
+                rights: doc.rights || ""
+            })
         ]
     }
 
@@ -895,13 +918,68 @@ export class DocumentOverview {
     /**
      * Render the overview as a card list (Design 5, boards 06/08).
      *
-     * Each card shows the title, the owner and the dates. The delete
-     * affordance mirrors the table: only the owner may delete a document.
+     * Each card shows the title, the owner and the dates. Subfolders are
+     * rendered as folder cards that navigate into them, and documents are
+     * limited to the current folder (folder-aware, like the table). Cards
+     * can be selected in bulk; the bulk bar offers "select all" and
+     * deleting the selection.
      */
     initCardList(): void {
         const contentsEl = document.querySelector(".fw-contents") as HTMLElement
         const documents = this.filteredDocuments()
-        const items: MediaCardItem[] = documents.map(doc => {
+        // Folder-aware: only documents directly in the current folder are
+        // shown as cards; nested documents belong to a folder card.
+        const subdirs = new Map<string, {added: number; updated: number; owned: boolean}>()
+        const directDocuments = documents.filter(doc => {
+            let path = doc.path
+            if (!path.startsWith("/")) {
+                path = "/" + path
+            }
+            if (!path.startsWith(this.path)) {
+                return false
+            }
+            const currentPath = path.slice(this.path.length)
+            if (currentPath.includes("/")) {
+                const subdir = currentPath.split("/").shift()!
+                const existing = subdirs.get(subdir)
+                if (!existing) {
+                    subdirs.set(subdir, {
+                        added: doc.added,
+                        updated: doc.updated,
+                        owned: (this.user as any).id === doc.owner.id
+                    })
+                } else {
+                    existing.added = Math.min(existing.added, doc.added)
+                    existing.updated = Math.max(existing.updated, doc.updated)
+                    existing.owned =
+                        existing.owned || (this.user as any).id === doc.owner.id
+                }
+                return false
+            }
+            return true
+        })
+        const items: MediaCardItem[] = []
+        // Up-navigation card when inside a subfolder.
+        if (this.path !== "/") {
+            items.push({
+                id: "folder-up",
+                title: "..",
+                metadata: []
+            })
+        }
+        subdirs.forEach((info, subdir) => {
+            items.push({
+                id: `folder-${subdir}`,
+                title: subdir,
+                metadata: [
+                    {
+                        label: gettext("Last changed:"),
+                        value: this.formatDate(info.updated)
+                    }
+                ]
+            })
+        })
+        directDocuments.forEach(doc => {
             const title = shortFileTitle(doc.title, doc.path)
             const meta: MediaCardMetadataEntry[] = [
                 {label: gettext("Owner:"), value: doc.owner.name},
@@ -914,38 +992,134 @@ export class DocumentOverview {
                     value: this.formatDate(doc.updated)
                 }
             ]
-            const item: MediaCardItem = {
+            items.push({
                 id: String(doc.id),
                 title,
                 metadata: meta
-            }
-            if ((this.user as any).id === doc.owner.id) {
-                item.action = {
-                    label: gettext("Delete"),
-                    onAction: () =>
-                        this.mod.actions!.deleteDocumentDialog(
-                            [doc.id],
-                            this.app
-                        )
-                }
-            }
-            return item
+            })
         })
+        this.cardVisibleIds = items.map(item => item.id)
         const grid = new MediaCardGrid({
             id: "fw-document-cards",
             label: gettext("Documents"),
             items,
-            emptyMessage: gettext("No documents available")
+            emptyMessage: gettext("No documents available"),
+            multiple: true,
+            onSelect: () => this.updateCardBulkBar()
         })
         if (this.cardGrid) {
             this.cardGrid.destroy()
         }
         this.cardGrid = grid
         contentsEl.appendChild(grid.element)
-        // The card grid has no checkbox column, so bulk selection is a
-        // desktop-only affordance.
+        // Design 5 (boards 06/08): tapping a card's title opens the
+        // document (or navigates into a folder), parity with the title
+        // link of the desktop table. The grid's own click handler runs
+        // first and merely toggles the selection.
+        grid.element.addEventListener("click", event => {
+            const target = event.target as Element
+            if (!target.closest(".fw-media-card-title")) {
+                return
+            }
+            const card = target.closest<HTMLElement>("[data-card-id]")
+            if (!card) {
+                return
+            }
+            const cardId = card.dataset.cardId!
+            if (cardId === "folder-up") {
+                const pathParts = this.path.split("/")
+                pathParts.pop()
+                pathParts.pop()
+                this.goToPath(pathParts.join("/") + "/")
+                return
+            }
+            if (cardId.startsWith("folder-")) {
+                this.goToPath(
+                    this.path + cardId.slice("folder-".length) + "/"
+                )
+                return
+            }
+            if (this.app.isOffline()) {
+                addAlert(
+                    "info",
+                    gettext(
+                        "You cannot open a document while you are offline."
+                    )
+                )
+                return
+            }
+            this.app.goTo(`/document/${cardId}`)
+        })
+        this.initCardBulkBar()
         this.dtBulk = null
         this.initCardSortControl(contentsEl)
+    }
+
+    /** Navigate to a folder path and re-render. */
+    goToPath(path: string): void {
+        this.path = path
+        window.history.pushState({}, "", `/documents${encodeURI(path)}`)
+        this.initTable()
+    }
+
+    /** The bulk action bar of the card list, hidden until selection. */
+    initCardBulkBar(): void {
+        const bar = document.createElement("div")
+        bar.className = "fw-document-cards-bulk"
+        bar.hidden = true
+        bar.innerHTML = `<span class="fw-document-cards-bulk-count"></span>
+            <button type="button" class="fw-button fw-light fw-small fw-document-cards-select-all">
+                ${gettext("Select all")}
+            </button>
+            <button type="button" class="fw-button fw-light fw-small fw-document-cards-delete-selected">
+                ${gettext("Delete selected")}
+            </button>`
+        bar.addEventListener("click", event => {
+            const target = event.target as HTMLElement
+            if (target.closest(".fw-document-cards-select-all")) {
+                this.cardGrid?.setSelected(
+                    this.visibleCardIds().filter(id => !id.startsWith("folder-"))
+                )
+                this.updateCardBulkBar()
+            } else if (target.closest(".fw-document-cards-delete-selected")) {
+                const ids = (this.cardGrid?.getSelected() ?? [])
+                    .filter(id => !id.startsWith("folder-"))
+                    .map(id => Number.parseInt(id))
+                if (ids.length) {
+                    this.mod.actions!.deleteDocumentDialog(ids, this.app)
+                }
+            }
+        })
+        const contentsEl = document.querySelector(".fw-contents") as HTMLElement
+        contentsEl.appendChild(bar)
+        this.cardBulkBar = bar
+    }
+
+    /** Show or hide the card bulk bar and update its selection count. */
+    updateCardBulkBar(): void {
+        if (!this.cardBulkBar) {
+            return
+        }
+        const count = (this.cardGrid?.getSelected() ?? []).filter(
+            id => !id.startsWith("folder-")
+        ).length
+        this.cardBulkBar.hidden = count === 0
+        const countEl = this.cardBulkBar.querySelector(
+            ".fw-document-cards-bulk-count"
+        )
+        if (countEl) {
+            countEl.textContent =
+                count === 1
+                    ? gettext("1 document selected")
+                    : interpolate(gettext("%s documents selected"), [
+                          String(count)
+                      ])
+        }
+    }
+
+    /** The ids of the cards currently rendered. */
+    visibleCardIds(): string[] {
+        return this.cardVisibleIds
     }
 
     /** The documents matching the type filter and the search term. */

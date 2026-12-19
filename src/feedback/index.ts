@@ -25,13 +25,17 @@ export class FeedbackTab {
             "beforeend",
             `<div class="feedback-panel" role="dialog" aria-modal="true" aria-labelledby="feedback-title">
               <div id="feedback-wrapper">
-                <div id="feedback-title">${gettext("Tech support")}</div>
+                <div id="feedback-title"><i class="feedback-title-icon" aria-hidden="true"></i>${gettext("Tech support")}</div>
                 <p>${gettext("Did you encounter an error or bug?")}<br>
                     ${gettext("Give a brief description of what has happened.")}</p>
                 <div id="feedback-form">
                   <form>
-                    <textarea id="fw-message" name="message" rows="10" cols="30"></textarea>
-                    <input type="button" value='${gettext("submit")}' id="feedbackbutton" class="fw-button fw-orange" />
+                    <textarea id="fw-message" name="message" rows="10" cols="30"
+                        placeholder="${gettext("Describe briefly what happened.")}"></textarea>
+                    <div class="feedback-buttons">
+                      <input type="button" value='${gettext("Cancel")}' id="feedback-cancel" class="fw-button fw-light" />
+                      <input type="button" value='${gettext("Submit")}' id="feedbackbutton" class="fw-button" />
+                    </div>
                   </form>
                 </div>
                 <div id="response-message">
@@ -98,6 +102,13 @@ export class FeedbackTab {
 
         ;(
             document.querySelector("#close-feedback") as HTMLElement
+        ).addEventListener("click", event => {
+            event.preventDefault()
+            this.closeFeedbackPanel()
+        })
+
+        ;(
+            document.querySelector("#feedback-cancel") as HTMLElement
         ).addEventListener("click", event => {
             event.preventDefault()
             this.closeFeedbackPanel()

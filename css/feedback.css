@@ -120,9 +120,24 @@ body.header-closed a.feedback-tab {
     resize: none;
 }
 
+/* Design 5 (board 04): the action buttons sit in a row at the bottom right;
+   the confirming button is the blue accent, not the legacy orange. */
+.feedback-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--fw-space-2);
+    margin-top: 17px;
+}
+
 #feedbackbutton {
-    display: block;
-    margin: 17px 0 0 auto;
+    background-color: var(--fw-accent);
+    border-color: transparent;
+    color: var(--fw-text-on-accent);
+}
+
+#feedbackbutton:not(.fw-disabled):hover {
+    background-color: var(--fw-accent-hover);
+    color: var(--fw-text-on-accent);
 }
 
 #feedback-title {
@@ -133,6 +148,14 @@ body.header-closed a.feedback-tab {
     font-weight: var(--fw-font-weight-semibold);
     color: var(--fw-text-primary);
     padding-right: 60px;
+}
+
+#feedback-title .feedback-title-icon::before {
+    display: inline-block;
+    font-family: "Font Awesome 7 Free", monospace;
+    content: "\f075";
+    margin-right: 10px;
+    color: var(--fw-accent);
 }
 
 #feedback-wrapper p {
@@ -163,6 +186,17 @@ body.header-closed a.feedback-tab {
 #close-feedback:hover,
 #close-feedback:focus-visible {
     color: var(--fw-text-primary);
+}
+
+/* Design 5 (boards 06/08): on mobile the support button is a floating
+   action button in the bottom left corner. */
+@media (max-width: 500px) {
+    .feedback-btn {
+        position: fixed;
+        left: 16px;
+        bottom: 16px;
+        z-index: 900;
+    }
 }
 
 @media print {

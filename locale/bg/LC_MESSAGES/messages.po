@@ -4,9 +4,14 @@
 #
 msgid ""
 msgstr ""
-"Language: bg\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: bg\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+msgid "%s documents selected"
+msgstr ""
+
+msgid "1 document selected"
+msgstr ""
 
 msgid "Accept all invites"
 msgstr "Приемете всички покани"
@@ -38,26 +43,29 @@ msgstr "Предимства"
 msgid "All document templates updated!"
 msgstr "Всички шаблони за документи са актуализирани!"
 
+msgid "All document types"
+msgstr ""
+
 msgid "All documents updated!"
 msgstr "Всички документи са актуализирани!"
 
 msgid "All documents, document templates and document snapshots updated!"
-msgstr ""
-"Всички документи, шаблони на документи и ревизии на документи са "
-"актуализирани!"
+msgstr "Всички документи, шаблони на документи и ревизии на документи са актуализирани!"
 
 msgid "All fields are required!"
 msgstr "Всички полета са задължителни"
 
-msgid ""
-"Are you sure you want to disable two-factor authentication? This will reduce"
-" the security of your account."
+msgid "Already have an account? Log in"
 msgstr ""
-"Сигурни ли сте, че искате да деактивирате двуфакторното удостоверяване? Това"
-" ще намали сигурността на вашия акаунт."
+
+msgid "Are you sure you want to disable two-factor authentication? This will reduce the security of your account."
+msgstr "Сигурни ли сте, че искате да деактивирате двуфакторното удостоверяване? Това ще намали сигурността на вашия акаунт."
 
 msgid "Authenticator code"
 msgstr "Код за удостоверяване"
+
+msgid "Basics"
+msgstr ""
 
 msgid "Bibliography"
 msgstr "Библиография"
@@ -80,13 +88,8 @@ msgstr "Промяна на паролата"
 msgid "Change picture"
 msgstr "Смени картинката"
 
-msgid ""
-"Check spelling and grammar while typing with the built-in LingoTweaker "
-"checker. It runs entirely in your browser; no external server is needed."
-msgstr ""
-"Проверявайте правописа и граматиката, докато пишете с вградената програма за"
-" проверка LingoTweaker. Работи изцяло във вашия браузър; не е необходим "
-"външен сървър."
+msgid "Check spelling and grammar while typing with the built-in LingoTweaker checker. It runs entirely in your browser; no external server is needed."
+msgstr "Проверявайте правописа и граматиката, докато пишете с вградената програма за проверка LingoTweaker. Работи изцяло във вашия браузър; не е необходим външен сървър."
 
 msgid "Choose document template"
 msgstr "Изберете шаблон за документ"
@@ -97,12 +100,8 @@ msgstr "Изберете типа криптиране на новия доку�
 msgid "Choose your username"
 msgstr "Изберете потребителско име"
 
-msgid ""
-"Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual"
-" citation: @@entry_key. Multiple sources: @key1;key2"
-msgstr ""
-"Цитиране: @entry_key – незадължителен суфикс: @entry_key[префикс][локатор]. "
-"Текстов цитат: @@entry_key. Множество източници: @key1;key2"
+msgid "Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual citation: @@entry_key. Multiple sources: @key1;key2"
+msgstr "Цитиране: @entry_key – незадължителен суфикс: @entry_key[префикс][локатор]. Текстов цитат: @@entry_key. Множество източници: @key1;key2"
 
 msgid "Citations with Citation Style Language"
 msgstr "Цитати с Citation Style Language"
@@ -143,11 +142,8 @@ msgstr "Потвърди настройването като основен"
 msgid "Confirm the new password"
 msgstr "Потвърди новата парола"
 
-msgid ""
-"Confirm with your account password and a code from your authenticator app:"
-msgstr ""
-"Потвърдете с паролата за вашия акаунт и код от вашето приложение за "
-"удостоверяване:"
+msgid "Confirm with your account password and a code from your authenticator app:"
+msgstr "Потвърдете с паролата за вашия акаунт и код от вашето приложение за удостоверяване:"
 
 msgid "Confirm your password"
 msgstr "Потвърди паролата"
@@ -160,6 +156,9 @@ msgstr "Connect"
 
 msgid "Contacts"
 msgstr "Контакти"
+
+msgid "Continue"
+msgstr ""
 
 msgid "Continuous spell and grammar checking"
 msgstr "Непрекъсната проверка на правописа и граматиката"
@@ -213,11 +212,13 @@ msgid "Could not download batch"
 msgstr "Партидата не можа да се изтегли"
 
 msgid "Could not generate QR code. Please use the secret key below."
-msgstr ""
-"Не може да се генерира QR код. Моля, използвайте секретния ключ по-долу."
+msgstr "Не може да се генерира QR код. Моля, използвайте секретния ключ по-долу."
 
 msgid "Could not load access rights."
 msgstr "Правата за достъп не можаха да се заредят."
+
+msgid "Could not log in."
+msgstr ""
 
 msgid "Could not move document"
 msgstr "Документът не можа да се премести"
@@ -261,6 +262,9 @@ msgstr "Създайте нова папка"
 msgid "Created"
 msgstr "Създаден"
 
+msgid "Created:"
+msgstr ""
+
 msgid "Cross-reference: @#target-id"
 msgstr "Препратка: @#target-id"
 
@@ -303,14 +307,14 @@ msgstr "Да се изтрият ли шаблоните за документи
 msgid "Delete the documents that have been selected."
 msgstr "Изтрийте избраните документи."
 
+msgid "Describe briefly what happened."
+msgstr ""
+
 msgid "Description"
 msgstr "описание"
 
 msgid "Did you encounter an error or bug?"
 msgstr "Срещнахте ли грешка или грешка?"
-
-msgid "Disable 2FA"
-msgstr "Деактивирайте 2FA"
 
 msgid "Disable Two-Factor Authentication"
 msgstr "Деактивирайте двуфакторното удостоверяване"
@@ -366,8 +370,14 @@ msgstr "Зареждането на шаблони за документи не 
 msgid "Document Templates Overview"
 msgstr "Преглед на шаблони за документи"
 
+msgid "Document type"
+msgstr ""
+
 msgid "Documents"
 msgstr "Документи"
+
+msgid "Done"
+msgstr ""
 
 msgid "Download"
 msgstr "Изтегли"
@@ -394,14 +404,16 @@ msgid "E-mail address or username"
 msgstr "Е-мейл адрес или потребителско име"
 
 msgid "Easier collaboration — no need to share passwords with collaborators."
-msgstr ""
-"По-лесно сътрудничество — няма нужда да споделяте пароли със сътрудници."
+msgstr "По-лесно сътрудничество — няма нужда да споделяте пароли със сътрудници."
 
 msgid "edit documents"
 msgstr "редактиране на документи"
 
 msgid "Edit profile picture"
 msgstr "Редактиране на профилна картинка"
+
+msgid "Edit template"
+msgstr ""
 
 msgid "Editing with ProseMirror"
 msgstr "Редактиране с ProseMirror"
@@ -421,9 +433,6 @@ msgstr "Имейлът е изтрит успешно!"
 msgid "Email verified!"
 msgstr "Проверен имейл!"
 
-msgid "Enable 2FA"
-msgstr "Активирайте 2FA"
-
 msgid "Enable inline math typing ($)"
 msgstr "Активиране на вградено математическо въвеждане ($)"
 
@@ -442,12 +451,8 @@ msgstr "Криптиран"
 msgid "Encrypted Document"
 msgstr "Криптиран документ"
 
-msgid ""
-"Encrypted documents protect your content so that only people with the "
-"password can read it."
-msgstr ""
-"Шифрованите документи защитават вашето съдържание, така че само хората с "
-"паролата да могат да го прочетат."
+msgid "Encrypted documents protect your content so that only people with the password can read it."
+msgstr "Шифрованите документи защитават вашето съдържание, така че само хората с паролата да могат да го прочетат."
 
 msgid "End-to-end encrypted document"
 msgstr "Криптиран от край до край документ"
@@ -456,9 +461,7 @@ msgid "End-to-End Encryption"
 msgstr "Криптиране от край до край"
 
 msgid "Enter the 6-digit code from your authenticator app to verify:"
-msgstr ""
-"Въведете 6-цифрения код от вашето приложение за удостоверяване, за да "
-"потвърдите:"
+msgstr "Въведете 6-цифрения код от вашето приложение за удостоверяване, за да потвърдите:"
 
 msgid "Enter the 6-digit code from your authenticator app:"
 msgstr "Въведете 6-цифрения код от вашето приложение за удостоверяване:"
@@ -511,19 +514,11 @@ msgstr "Експортирайте документите, които са из�
 msgid "Export the documents that have been selected as Epub files."
 msgstr "Експортирайте документите, които са избрани като Epub файлове."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files including their "
-"templates."
-msgstr ""
-"Експортирайте документите, които са избрани като FIDUS файлове, включително "
-"техните шаблони."
+msgid "Export the documents that have been selected as FIDUS files including their templates."
+msgstr "Експортирайте документите, които са избрани като FIDUS файлове, включително техните шаблони."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files without their "
-"templates."
-msgstr ""
-"Експортирайте документите, които са избрани като FIDUS файлове, без техните "
-"шаблони."
+msgid "Export the documents that have been selected as FIDUS files without their templates."
+msgstr "Експортирайте документите, които са избрани като FIDUS файлове, без техните шаблони."
 
 msgid "Export the documents that have been selected as HTML files."
 msgstr "Експортирайте документите, които са избрани като HTML файлове."
@@ -549,6 +544,9 @@ msgstr "Експортирайте документите, които са из�
 msgid "Exporting..."
 msgstr "Експортиране..."
 
+msgid "Extensions"
+msgstr ""
+
 msgid "Failed to change passphrase: "
 msgstr "Неуспешна промяна на паролата:"
 
@@ -565,9 +563,7 @@ msgid "Forgot Password?"
 msgstr "Забравена Парола?"
 
 msgid "Full access rights options including tracked changes and review modes."
-msgstr ""
-"Опции за пълни права за достъп, включително проследявани промени и режими на"
-" преглед."
+msgstr "Опции за пълни права за достъп, включително проследявани промени и режими на преглед."
 
 msgid "Give a brief description of what has happened."
 msgstr "Дайте кратко описание на случилото се."
@@ -575,18 +571,14 @@ msgstr "Дайте кратко описание на случилото се."
 msgid "Go to contacts"
 msgstr "Отидете в контактите"
 
-msgid ""
-"I am aware that I am signing up for a test account and that service may be "
-"ended abruptly and without notice, leaving me without my files."
+msgid "Hey!"
 msgstr ""
-"Наясно съм, че се регистрирам за тестов акаунт и тази услуга може да бъде "
-"прекратена рязко и без предизвестие, оставяйки ме без моите файлове."
 
-msgid ""
-"If you lose the password or passphrase, there is no way to recover the "
-"document."
-msgstr ""
-"Ако загубите паролата или паролата, няма начин да възстановите документа."
+msgid "I am aware that I am signing up for a test account and that service may be ended abruptly and without notice, leaving me without my files."
+msgstr "Наясно съм, че се регистрирам за тестов акаунт и тази услуга може да бъде прекратена рязко и без предизвестие, оставяйки ме без моите файлове."
+
+msgid "If you lose the password or passphrase, there is no way to recover the document."
+msgstr "Ако загубите паролата или паролата, няма начин да възстановите документа."
 
 msgid "Images"
 msgstr "Изображени"
@@ -633,20 +625,17 @@ msgstr "език"
 msgid "Last changed"
 msgstr "Последна промяна"
 
+msgid "Last changed:"
+msgstr ""
+
 msgid "Last name"
 msgstr "Фамилия"
 
-msgid ""
-"Leaving an empty folder will delete it. Do you really want to delete this "
-"folder?"
-msgstr ""
-"Ако оставите празна папка, ще я изтриете. Наистина ли искате да изтриете "
-"тази папка?"
+msgid "Leaving an empty folder will delete it. Do you really want to delete this folder?"
+msgstr "Ако оставите празна папка, ще я изтриете. Наистина ли искате да изтриете тази папка?"
 
 msgid "Limited access rights options (no tracked changes or review modes)."
-msgstr ""
-"Опции за ограничени права за достъп (без проследяване на промени или режими "
-"на преглед)."
+msgstr "Опции за ограничени права за достъп (без проследяване на промени или режими на преглед)."
 
 msgid "Loading access rights…"
 msgstr "Правата за достъп се зареждат..."
@@ -669,11 +658,17 @@ msgstr "управление на библиографска библиотек�
 msgid "manage image files"
 msgstr "управление на изображения"
 
+msgid "Menu"
+msgstr ""
+
 msgid "Message delivered"
 msgstr "Съобщението е доставено"
 
 msgid "Message delivered successfully!"
 msgstr "Съобщението е доставено успешно!"
+
+msgid "More actions"
+msgstr ""
 
 msgid "Move document"
 msgstr "Преместване на документа"
@@ -693,8 +688,8 @@ msgstr "Име"
 msgid "New email address is required!"
 msgstr "Необходим е нов имейл адрес."
 
-msgid "New here?"
-msgstr "Нов?"
+msgid "New here? Sign up"
+msgstr ""
 
 msgid "New password"
 msgstr "Нова парола"
@@ -756,15 +751,14 @@ msgstr "Само хора с паролата могат да четат док�
 msgid "Or enter this code manually:"
 msgstr "Или въведете този код ръчно:"
 
-msgid ""
-"Other users have requested to connect with you. Go to the contacts page to "
-"accept their invites."
-msgstr ""
-"Други потребители са поискали да се свържат с вас. Отидете на страницата с "
-"контакти, за да приемете техните покани."
+msgid "Other users have requested to connect with you. Go to the contacts page to accept their invites."
+msgstr "Други потребители са поискали да се свържат с вас. Отидете на страницата с контакти, за да приемете техните покани."
 
 msgid "Owner"
 msgstr "Собственик"
+
+msgid "Owner:"
+msgstr ""
 
 msgid "Page not found"
 msgstr "Страницата не е намерена"
@@ -791,11 +785,7 @@ msgid "Please confirm the new password!"
 msgstr "Моля потвърдете новата парола!"
 
 msgid "Please contact us if you do not receive it within a few minutes."
-msgstr ""
-"Моля, свържете се с нас, ако не го получите в рамките на няколко минути."
-
-msgid "Please enter a 6-digit code."
-msgstr "Моля, въведете 6-цифрен код."
+msgstr "Моля, свържете се с нас, ако не го получите в рамките на няколко минути."
 
 msgid "Please enter your password."
 msgstr "Моля, въведете вашата парола."
@@ -806,31 +796,32 @@ msgstr "Основен адрес"
 msgid "Privacy policy"
 msgstr "Политика за поверителност"
 
-msgid ""
-"Really delete your account? Type in your username and password below to "
-"confirm deletion."
+msgid "Profile image"
 msgstr ""
-"Наистина ли да изтриете акаунта си? Въведете вашето потребителско име и "
-"парола по-долу, за да потвърдите изтриването."
+
+msgid "Profile saved."
+msgstr ""
+
+msgid "Really delete your account? Type in your username and password below to confirm deletion."
+msgstr "Наистина ли да изтриете акаунта си? Въведете вашето потребителско име и парола по-долу, за да потвърдите изтриването."
 
 msgid "Recover with recovery key"
 msgstr "Възстановете с ключ за възстановяване"
+
+msgid "Recovery codes"
+msgstr ""
 
 msgid "Recovery failed: "
 msgstr "Неуспешно възстановяване:"
 
 msgid "Recovery failed. Please check your recovery key and try again."
-msgstr ""
-"Неуспешно възстановяване. Моля, проверете ключа си за възстановяване и "
-"опитайте отново."
+msgstr "Неуспешно възстановяване. Моля, проверете ключа си за възстановяване и опитайте отново."
 
 msgid "Recreate"
 msgstr "Recreate"
 
 msgid "Regular documents are the default and work well for most users."
-msgstr ""
-"Редовните документи са по подразбиране и работят добре за повечето "
-"потребители."
+msgstr "Редовните документи са по подразбиране и работят добре за повечето потребители."
 
 msgid "Reload page"
 msgstr "Презареждане на страницата"
@@ -868,12 +859,8 @@ msgstr "Запазени снимки на"
 msgid "Saved template"
 msgstr "Запазен шаблон"
 
-msgid ""
-"Scan this QR code with your authenticator app (Google Authenticator, Authy, "
-"etc.)"
-msgstr ""
-"Сканирайте този QR код с вашето приложение за удостоверяване (Google "
-"Authenticator, Authy и др.)"
+msgid "Scan this QR code with your authenticator app (Google Authenticator, Authy, etc.)"
+msgstr "Сканирайте този QR код с вашето приложение за удостоверяване (Google Authenticator, Authy и др.)"
 
 msgid "Search contacts"
 msgstr "Търсене на контакти"
@@ -883,6 +870,9 @@ msgstr "Търсене на документи"
 
 msgid "Select a file"
 msgstr "Изберете файл"
+
+msgid "Select all"
+msgstr ""
 
 msgid "Select document template for copies"
 msgstr "Изберете шаблон за документ за копия"
@@ -923,6 +913,9 @@ msgstr "Споделете избраните документи."
 msgid "Share your document with others"
 msgstr "Сподели документа с други потребители"
 
+msgid "Show password"
+msgstr "Покажи парола\""
+
 msgid "Sign up"
 msgstr "Създай акаунт"
 
@@ -953,20 +946,17 @@ msgstr "Снимките"
 msgid "Social Account Provider"
 msgstr "Доставчик на социални акаунти"
 
-msgid ""
-"Some copies of your files may temporarily be kept in our backup system, but "
-"also these will disappear automatically in due time."
+msgid "Social Account Providers"
 msgstr ""
-"Някои копия на вашите файлове могат временно да се съхраняват в нашата "
-"резервна система, но също така те ще изчезнат автоматично навреме."
+
+msgid "Some copies of your files may temporarily be kept in our backup system, but also these will disappear automatically in due time."
+msgstr "Някои копия на вашите файлове могат временно да се съхраняват в нашата резервна система, но също така те ще изчезнат автоматично навреме."
 
 msgid "Staff accounts have to be deleted through the admin interface."
-msgstr ""
-"Сметките на персонала трябва да бъдат изтрити чрез администраторския "
-"интерфейс."
+msgstr "Сметките на персонала трябва да бъдат изтрити чрез администраторския интерфейс."
 
-msgid "submit"
-msgstr "изпрати"
+msgid "Store these recovery codes somewhere safe. Each can be used once to sign in if you lose your authenticator device."
+msgstr ""
 
 msgid "Submit"
 msgstr "Изпрати"
@@ -979,6 +969,9 @@ msgstr "Техническа поддръжка"
 
 msgid "Technical support"
 msgstr "Техническа поддръжка"
+
+msgid "Template actions"
+msgstr ""
 
 msgid "Template Editor"
 msgstr "Редактор на шаблони"
@@ -1043,12 +1036,8 @@ msgstr "Сървърът няма достъп до съдържанието н�
 msgid "This document will be saved as encrypted."
 msgstr "Този документ ще бъде запазен като шифрован."
 
-msgid ""
-"This e-mail confirmation link expired or is invalid. Please try to open "
-"another account."
-msgstr ""
-"Тази връзка за потвърждение на електронната поща изтече или е невалидна. "
-"Моля, опитайте да отворите друг акаунт."
+msgid "This e-mail confirmation link expired or is invalid. Please try to open another account."
+msgstr "Тази връзка за потвърждение на електронната поща изтече или е невалидна. Моля, опитайте да отворите друг акаунт."
 
 msgid "This field is required."
 msgstr "Това поле е задължително."
@@ -1057,9 +1046,7 @@ msgid "This is not a valid email."
 msgstr "Това не е валиден имейл."
 
 msgid "This is optional. You can also use a per-document password instead."
-msgstr ""
-"Това не е задължително. Вместо това можете също да използвате парола за "
-"всеки документ."
+msgstr "Това не е задължително. Вместо това можете също да използвате парола за всеки документ."
 
 msgid "This person is already in your contacts!"
 msgstr "Този човек вече е във вашите контакти!"
@@ -1082,12 +1069,8 @@ msgstr "Тип"
 msgid "Type @ in the editor to insert a citation or cross-reference:"
 msgstr "Въведете @ в редактора, за да вмъкнете цитат или препратка:"
 
-msgid ""
-"Type $ in the editor followed by LaTeX math to insert an equation inline, "
-"e.g. $x^2. Press Enter or Tab to confirm."
-msgstr ""
-"Въведете $ в редактора, последвано от LaTeX math, за да вмъкнете уравнение в"
-" ред, напр. $x^2. Натиснете Enter или Tab за потвърждение."
+msgid "Type $ in the editor followed by LaTeX math to insert an equation inline, e.g. $x^2. Press Enter or Tab to confirm."
+msgstr "Въведете $ в редактора, последвано от LaTeX math, за да вмъкнете уравнение в ред, напр. $x^2. Натиснете Enter или Tab за потвърждение."
 
 msgid "Undefined"
 msgstr "неопределен"
@@ -1128,14 +1111,8 @@ msgstr "Потребител"
 msgid "Username"
 msgstr "Потребител"
 
-msgid "Username or e-mail"
-msgstr "Потребителско име или имейл"
-
 msgid "Verified"
 msgstr "Потвърден"
-
-msgid "Verify"
-msgstr "Проверете"
 
 msgid "Verify Your E-mail Address"
 msgstr "Потвърди имейл"
@@ -1146,19 +1123,11 @@ msgstr "Съжалаваме, но в момента създаването на
 msgid "We cannot reverse an account deletion."
 msgstr "Не можем да обърнем изтриването на акаунт."
 
-msgid ""
-"We have sent an e-mail to your email address for verification. Follow the "
-"link provided to finalize the signup process."
-msgstr ""
-"Изпратихме имейл до вашия имейл адрес за проверка. Следвайте предоставената "
-"връзка, за да финализирате процеса на регистрация."
+msgid "We have sent an e-mail to your email address for verification. Follow the link provided to finalize the signup process."
+msgstr "Изпратихме имейл до вашия имейл адрес за проверка. Следвайте предоставената връзка, за да финализирате процеса на регистрация."
 
-msgid ""
-"Would you like to set up a personal passphrase now? This will allow you to "
-"unlock all your encrypted documents with a single passphrase."
-msgstr ""
-"Искате ли да зададете лична парола сега? Това ще ви позволи да отключите "
-"всичките си криптирани документи с една единствена парола."
+msgid "Would you like to set up a personal passphrase now? This will allow you to unlock all your encrypted documents with a single passphrase."
+msgstr "Искате ли да зададете лична парола сега? Това ще ви позволи да отключите всичките си криптирани документи с една единствена парола."
 
 msgid "You are currently disconnected from the %(appName)s server."
 msgstr "В момента сте прекъснали връзката със сървъра %(appName)s."
@@ -1166,12 +1135,8 @@ msgstr "В момента сте прекъснали връзката със с
 msgid "You are viewing a cached version of this page."
 msgstr "Преглеждате кеширана версия на тази страница."
 
-msgid ""
-"You can also upload a ZIP file that contains one file in any of these "
-"formats as well as images and/or bibtex file."
-msgstr ""
-"Можете също така да качите ZIP файл, който съдържа един файл във всеки от "
-"тези формати, както и изображения и/или bibtex файл."
+msgid "You can also upload a ZIP file that contains one file in any of these formats as well as images and/or bibtex file."
+msgstr "Можете също така да качите ZIP файл, който съдържа един файл във всеки от тези формати, както и изображения и/или bibtex файл."
 
 msgid "You can now log in."
 msgstr "Вече можете да влезете."
@@ -1194,34 +1159,21 @@ msgstr "Не можете да отворите документ, докато �
 msgid "You cannot share documents of other users"
 msgstr "Не можете да споделяте документи на други потребители"
 
-msgid ""
-"You cannot view the revision history of a document while you are offline."
-msgstr ""
-"Не можете да видите хронологията на редакциите на документ, докато сте "
-"офлайн."
+msgid "You cannot view the revision history of a document while you are offline."
+msgstr "Не можете да видите хронологията на редакциите на документ, докато сте офлайн."
 
-msgid ""
-"You have indicated that you have forgotten your password. Please enter your "
-"new password in the form twice."
-msgstr ""
-"Вие сте посочили, че сте забравили паролата си. Моля, въведете новата си "
-"парола във формата два пъти."
+msgid "You have indicated that you have forgotten your password. Please enter your new password in the form twice."
+msgstr "Вие сте посочили, че сте забравили паролата си. Моля, въведете новата си парола във формата два пъти."
 
-msgid ""
-"You must share the password with collaborators manually (unless they use a "
-"personal passphrase)."
-msgstr ""
-"Трябва да споделите паролата със сътрудниците ръчно (освен ако не използват "
-"лична парола)."
+msgid "You must share the password with collaborators manually (unless they use a personal passphrase)."
+msgstr "Трябва да споделите паролата със сътрудниците ръчно (освен ако не използват лична парола)."
 
 msgid "You must type the same password each time."
 msgstr "Трябва да въвеждате една и съща парола всеки път."
 
-msgid ""
-"You need to set up a personal passphrase before you can import documents."
-msgstr ""
-"Трябва да зададете лична парола, преди да можете да импортирате документи."
+msgid "You need to set up a personal passphrase before you can import documents."
+msgstr "Трябва да зададете лична парола, преди да можете да импортирате документи."
 
-msgid ""
-"Your password has been reset and you can now log in with the new password."
+msgid "Your password has been reset and you can now log in with the new password."
 msgstr "Вашата парола е нулирана и вече можете да влезете с новата парола."
+

@@ -29,6 +29,10 @@ export const changeAvatarDialog = (
         {
             text: gettext("Upload"),
             classes: "fw-dark",
+            // Design 5 (boards 39/40): the upload button stays disabled
+            // until a file has been chosen.
+            disabled: true,
+            id: "fw-avatar-upload-btn",
             click: () => {
                 if (!avatarUploader.files?.length) {
                     return
@@ -75,6 +79,31 @@ export const changeAvatarDialog = (
         const nameEl = document.getElementById("uploaded-avatar-name")
         if (nameEl) {
             nameEl.innerHTML = avatarUploader.value.replace(/C:\\fakepath\\/i, "")
+        }
+        // Design 5 (boards 39/40): preview the chosen image and enable the
+        // upload button.
+        const previewEl = document.getElementById("avatar-preview") as
+            | HTMLImageElement
+            | null
+        const uploadBtn = document.getElementById("fw-avatar-upload-btn")
+        const file = avatarUploader.files?.[0]
+        if (previewEl) {
+            if (file) {
+                previewEl.src = URL.createObjectURL(file)
+                previewEl.hidden = false
+            } else {
+                previewEl.hidden = true
+                previewEl.removeAttribute("src")
+            }
+        }
+        if (uploadBtn) {
+            if (file) {
+                uploadBtn.classList.remove("fw-disabled")
+                uploadBtn.removeAttribute("disabled")
+            } else {
+                uploadBtn.classList.add("fw-disabled")
+                uploadBtn.setAttribute("disabled", "")
+            }
         }
     })
     const uploadBtn = document.getElementById("upload-avatar-btn")

@@ -4,9 +4,14 @@
 #
 msgid ""
 msgstr ""
-"Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+msgid "%s documents selected"
+msgstr ""
+
+msgid "1 document selected"
+msgstr ""
 
 msgid "Accept all invites"
 msgstr "Принять все приглашения"
@@ -38,6 +43,9 @@ msgstr "Преимущества"
 msgid "All document templates updated!"
 msgstr "Все шаблоны документов обновлены!"
 
+msgid "All document types"
+msgstr ""
+
 msgid "All documents updated!"
 msgstr "Все документы обновлены!"
 
@@ -47,15 +55,17 @@ msgstr "Все документы, шаблоны документов и сни
 msgid "All fields are required!"
 msgstr "Все поля обязательны!"
 
-msgid ""
-"Are you sure you want to disable two-factor authentication? This will reduce"
-" the security of your account."
+msgid "Already have an account? Log in"
 msgstr ""
-"Вы уверены, что хотите отключить двухфакторную аутентификацию? Это снизит "
-"безопасность вашего аккаунта."
+
+msgid "Are you sure you want to disable two-factor authentication? This will reduce the security of your account."
+msgstr "Вы уверены, что хотите отключить двухфакторную аутентификацию? Это снизит безопасность вашего аккаунта."
 
 msgid "Authenticator code"
 msgstr "Код аутентификатора"
+
+msgid "Basics"
+msgstr ""
 
 msgid "Bibliography"
 msgstr "Библиография"
@@ -78,13 +88,8 @@ msgstr "Изменить пароль"
 msgid "Change picture"
 msgstr "Изменить картинку"
 
-msgid ""
-"Check spelling and grammar while typing with the built-in LingoTweaker "
-"checker. It runs entirely in your browser; no external server is needed."
-msgstr ""
-"Проверяйте орфографию и грамматику при наборе текста с помощью встроенной "
-"программы проверки LingoTweaker. Он полностью работает в вашем браузере; "
-"внешний сервер не требуется."
+msgid "Check spelling and grammar while typing with the built-in LingoTweaker checker. It runs entirely in your browser; no external server is needed."
+msgstr "Проверяйте орфографию и грамматику при наборе текста с помощью встроенной программы проверки LingoTweaker. Он полностью работает в вашем браузере; внешний сервер не требуется."
 
 msgid "Choose document template"
 msgstr "Выберите шаблон документа"
@@ -95,12 +100,8 @@ msgstr "Выберите тип шифрования нового докумен
 msgid "Choose your username"
 msgstr "Выберите ваше имя пользователя"
 
-msgid ""
-"Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual"
-" citation: @@entry_key. Multiple sources: @key1;key2"
-msgstr ""
-"Ссылка: @entry_key – необязательный суффикс: @entry_key[префикс][локатор]. "
-"Текстовая ссылка: @@entry_key. Несколько источников: @key1;key2."
+msgid "Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual citation: @@entry_key. Multiple sources: @key1;key2"
+msgstr "Ссылка: @entry_key – необязательный суффикс: @entry_key[префикс][локатор]. Текстовая ссылка: @@entry_key. Несколько источников: @key1;key2."
 
 msgid "Citations with Citation Style Language"
 msgstr "Цитаты с языком стиля цитирования"
@@ -127,8 +128,7 @@ msgid "Confirm E-mail Address"
 msgstr "Подтвердите адрес электронной почты"
 
 msgid "Confirm E-mail Address and Agree to Terms and Conditions"
-msgstr ""
-"Подтвердите адрес электронной почты и согласитесь с Условиями использования."
+msgstr "Подтвердите адрес электронной почты и согласитесь с Условиями использования."
 
 msgid "Confirm Email"
 msgstr "Подтвердите адрес электронной почты"
@@ -142,11 +142,8 @@ msgstr "Подтвердите выбор основного"
 msgid "Confirm the new password"
 msgstr "Подтвердите новый пароль"
 
-msgid ""
-"Confirm with your account password and a code from your authenticator app:"
-msgstr ""
-"Подтвердите пароль своей учетной записи и код из приложения для "
-"аутентификации:"
+msgid "Confirm with your account password and a code from your authenticator app:"
+msgstr "Подтвердите пароль своей учетной записи и код из приложения для аутентификации:"
 
 msgid "Confirm your password"
 msgstr "Подтвердите свой пароль"
@@ -159,6 +156,9 @@ msgstr "Соединять"
 
 msgid "Contacts"
 msgstr "Контакты"
+
+msgid "Continue"
+msgstr ""
 
 msgid "Continuous spell and grammar checking"
 msgstr "Постоянная проверка орфографии и грамматики"
@@ -212,12 +212,13 @@ msgid "Could not download batch"
 msgstr "Не удалось загрузить пакет"
 
 msgid "Could not generate QR code. Please use the secret key below."
-msgstr ""
-"Не удалось сгенерировать QR-код. Пожалуйста, используйте секретный ключ "
-"ниже."
+msgstr "Не удалось сгенерировать QR-код. Пожалуйста, используйте секретный ключ ниже."
 
 msgid "Could not load access rights."
 msgstr "Не удалось загрузить права доступа."
+
+msgid "Could not log in."
+msgstr ""
 
 msgid "Could not move document"
 msgstr "Не удалось переместить документ"
@@ -261,6 +262,9 @@ msgstr "Создать новую папку"
 msgid "Created"
 msgstr "Созданный"
 
+msgid "Created:"
+msgstr ""
+
 msgid "Cross-reference: @#target-id"
 msgstr "Перекрестная ссылка: @#target-id"
 
@@ -303,14 +307,14 @@ msgstr "Удалить шаблоны документов?"
 msgid "Delete the documents that have been selected."
 msgstr "Удалите выбранные документы."
 
+msgid "Describe briefly what happened."
+msgstr ""
+
 msgid "Description"
 msgstr "Описание"
 
 msgid "Did you encounter an error or bug?"
 msgstr "Вы столкнулись с ошибкой или сбоем?"
-
-msgid "Disable 2FA"
-msgstr "Отключить 2FA"
 
 msgid "Disable Two-Factor Authentication"
 msgstr "Отключить двухфакторную аутентификацию"
@@ -366,8 +370,14 @@ msgstr "Не удалось загрузить шаблоны документо
 msgid "Document Templates Overview"
 msgstr "Обзор шаблонов документов"
 
+msgid "Document type"
+msgstr ""
+
 msgid "Documents"
 msgstr "Документы"
+
+msgid "Done"
+msgstr ""
 
 msgid "Download"
 msgstr "Скачать"
@@ -394,15 +404,16 @@ msgid "E-mail address or username"
 msgstr "Адрес электронной почты или имя пользователя"
 
 msgid "Easier collaboration — no need to share passwords with collaborators."
-msgstr ""
-"Упрощенная совместная работа — нет необходимости делиться паролями с "
-"соавторами."
+msgstr "Упрощенная совместная работа — нет необходимости делиться паролями с соавторами."
 
 msgid "edit documents"
 msgstr "редактировать документы"
 
 msgid "Edit profile picture"
 msgstr "Редактировать изображение профиля"
+
+msgid "Edit template"
+msgstr ""
 
 msgid "Editing with ProseMirror"
 msgstr "Редактирование с помощью ProseMirror"
@@ -422,9 +433,6 @@ msgstr "Электронная почта успешно удалена!"
 msgid "Email verified!"
 msgstr "Электронная почта подтверждена!"
 
-msgid "Enable 2FA"
-msgstr "Включить 2FA"
-
 msgid "Enable inline math typing ($)"
 msgstr "Включить встроенный математический ввод ($)"
 
@@ -443,12 +451,8 @@ msgstr "Зашифрованный"
 msgid "Encrypted Document"
 msgstr "Зашифрованный документ"
 
-msgid ""
-"Encrypted documents protect your content so that only people with the "
-"password can read it."
-msgstr ""
-"Зашифрованные документы защищают ваш контент, поэтому его смогут прочитать "
-"только люди, у которых есть пароль."
+msgid "Encrypted documents protect your content so that only people with the password can read it."
+msgstr "Зашифрованные документы защищают ваш контент, поэтому его смогут прочитать только люди, у которых есть пароль."
 
 msgid "End-to-end encrypted document"
 msgstr "Документ со сквозным шифрованием"
@@ -457,8 +461,7 @@ msgid "End-to-End Encryption"
 msgstr "Сквозное шифрование"
 
 msgid "Enter the 6-digit code from your authenticator app to verify:"
-msgstr ""
-"Введите 6-значный код из приложения для аутентификации, чтобы подтвердить:"
+msgstr "Введите 6-значный код из приложения для аутентификации, чтобы подтвердить:"
 
 msgid "Enter the 6-digit code from your authenticator app:"
 msgstr "Введите 6-значный код из приложения для аутентификации:"
@@ -511,15 +514,10 @@ msgstr "Экспортируйте выбранные документы как 
 msgid "Export the documents that have been selected as Epub files."
 msgstr "Экспортируйте выбранные документы как файлы Epub."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files including their "
-"templates."
-msgstr ""
-"Экспортируйте документы, выбранные как файлы FIDUS, включая их шаблоны."
+msgid "Export the documents that have been selected as FIDUS files including their templates."
+msgstr "Экспортируйте документы, выбранные как файлы FIDUS, включая их шаблоны."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files without their "
-"templates."
+msgid "Export the documents that have been selected as FIDUS files without their templates."
 msgstr "Экспортируйте документы, выбранные как файлы FIDUS, без их шаблонов."
 
 msgid "Export the documents that have been selected as HTML files."
@@ -546,6 +544,9 @@ msgstr "Экспортируйте документы, выбранные как
 msgid "Exporting..."
 msgstr "Экспорт..."
 
+msgid "Extensions"
+msgstr ""
+
 msgid "Failed to change passphrase: "
 msgstr "Не удалось изменить парольную фразу:"
 
@@ -562,9 +563,7 @@ msgid "Forgot Password?"
 msgstr "Забыли пароль?"
 
 msgid "Full access rights options including tracked changes and review modes."
-msgstr ""
-"Параметры полных прав доступа, включая отслеживание изменений и режимы "
-"просмотра."
+msgstr "Параметры полных прав доступа, включая отслеживание изменений и режимы просмотра."
 
 msgid "Give a brief description of what has happened."
 msgstr "Дайте краткое описание того, что произошло."
@@ -572,20 +571,14 @@ msgstr "Дайте краткое описание того, что произо
 msgid "Go to contacts"
 msgstr "Перейти к контактам"
 
-msgid ""
-"I am aware that I am signing up for a test account and that service may be "
-"ended abruptly and without notice, leaving me without my files."
+msgid "Hey!"
 msgstr ""
-"Я знаю, что регистрирую тестовую учетную запись и что услуга может быть "
-"внезапно прекращена без предварительного уведомления, в результате чего я "
-"останусь без файлов."
 
-msgid ""
-"If you lose the password or passphrase, there is no way to recover the "
-"document."
-msgstr ""
-"Если вы потеряете пароль или кодовую фразу, восстановить документ "
-"невозможно."
+msgid "I am aware that I am signing up for a test account and that service may be ended abruptly and without notice, leaving me without my files."
+msgstr "Я знаю, что регистрирую тестовую учетную запись и что услуга может быть внезапно прекращена без предварительного уведомления, в результате чего я останусь без файлов."
+
+msgid "If you lose the password or passphrase, there is no way to recover the document."
+msgstr "Если вы потеряете пароль или кодовую фразу, восстановить документ невозможно."
 
 msgid "Images"
 msgstr "Изображения"
@@ -632,19 +625,17 @@ msgstr "Язык"
 msgid "Last changed"
 msgstr "Последнее изменение"
 
+msgid "Last changed:"
+msgstr ""
+
 msgid "Last name"
 msgstr "Фамилия"
 
-msgid ""
-"Leaving an empty folder will delete it. Do you really want to delete this "
-"folder?"
-msgstr ""
-"Если оставить пустую папку, она будет удалена. Вы действительно хотите "
-"удалить эту папку?"
+msgid "Leaving an empty folder will delete it. Do you really want to delete this folder?"
+msgstr "Если оставить пустую папку, она будет удалена. Вы действительно хотите удалить эту папку?"
 
 msgid "Limited access rights options (no tracked changes or review modes)."
-msgstr ""
-"Ограниченные права доступа (без отслеживания изменений и режимов просмотра)."
+msgstr "Ограниченные права доступа (без отслеживания изменений и режимов просмотра)."
 
 msgid "Loading access rights…"
 msgstr "Загрузка прав доступа…"
@@ -667,11 +658,17 @@ msgstr "управлять библиографической библиотек
 msgid "manage image files"
 msgstr "управлять файлами изображений"
 
+msgid "Menu"
+msgstr ""
+
 msgid "Message delivered"
 msgstr "Сообщение доставлено"
 
 msgid "Message delivered successfully!"
 msgstr "Сообщение успешно доставлено!"
+
+msgid "More actions"
+msgstr ""
 
 msgid "Move document"
 msgstr "Переместить документ"
@@ -691,8 +688,8 @@ msgstr "Имя"
 msgid "New email address is required!"
 msgstr "Требуется новый адрес электронной почты!"
 
-msgid "New here?"
-msgstr "Впервые здесь?"
+msgid "New here? Sign up"
+msgstr ""
 
 msgid "New password"
 msgstr "Новый пароль"
@@ -754,15 +751,14 @@ msgstr "Только люди с паролем могут прочитать д
 msgid "Or enter this code manually:"
 msgstr "Или введите этот код вручную:"
 
-msgid ""
-"Other users have requested to connect with you. Go to the contacts page to "
-"accept their invites."
-msgstr ""
-"Другие пользователи просили связаться с вами. Перейдите на страницу "
-"контактов, чтобы принять приглашения."
+msgid "Other users have requested to connect with you. Go to the contacts page to accept their invites."
+msgstr "Другие пользователи просили связаться с вами. Перейдите на страницу контактов, чтобы принять приглашения."
 
 msgid "Owner"
 msgstr "Владелец"
+
+msgid "Owner:"
+msgstr ""
 
 msgid "Page not found"
 msgstr "Страница не найдена"
@@ -789,12 +785,7 @@ msgid "Please confirm the new password!"
 msgstr "Пожалуйста, подтвердите новый пароль!"
 
 msgid "Please contact us if you do not receive it within a few minutes."
-msgstr ""
-"Пожалуйста, свяжитесь с нами, если вы не получили его в течение нескольких "
-"минут."
-
-msgid "Please enter a 6-digit code."
-msgstr "Пожалуйста, введите 6-значный код."
+msgstr "Пожалуйста, свяжитесь с нами, если вы не получили его в течение нескольких минут."
 
 msgid "Please enter your password."
 msgstr "Пожалуйста, введите свой пароль."
@@ -805,31 +796,32 @@ msgstr "Основной адрес"
 msgid "Privacy policy"
 msgstr "Политика конфиденциальности"
 
-msgid ""
-"Really delete your account? Type in your username and password below to "
-"confirm deletion."
+msgid "Profile image"
 msgstr ""
-"Действительно удалить свой аккаунт? Введите свое имя пользователя и пароль "
-"ниже, чтобы подтвердить удаление."
+
+msgid "Profile saved."
+msgstr ""
+
+msgid "Really delete your account? Type in your username and password below to confirm deletion."
+msgstr "Действительно удалить свой аккаунт? Введите свое имя пользователя и пароль ниже, чтобы подтвердить удаление."
 
 msgid "Recover with recovery key"
 msgstr "Восстановить с помощью ключа восстановления"
+
+msgid "Recovery codes"
+msgstr ""
 
 msgid "Recovery failed: "
 msgstr "Восстановление не удалось:"
 
 msgid "Recovery failed. Please check your recovery key and try again."
-msgstr ""
-"Восстановление не удалось. Пожалуйста, проверьте свой ключ восстановления и "
-"повторите попытку."
+msgstr "Восстановление не удалось. Пожалуйста, проверьте свой ключ восстановления и повторите попытку."
 
 msgid "Recreate"
 msgstr "Воссоздать"
 
 msgid "Regular documents are the default and work well for most users."
-msgstr ""
-"Обычные документы используются по умолчанию и подходят большинству "
-"пользователей."
+msgstr "Обычные документы используются по умолчанию и подходят большинству пользователей."
 
 msgid "Reload page"
 msgstr "Обновить страницу"
@@ -867,12 +859,8 @@ msgstr "Сохраненные снимки"
 msgid "Saved template"
 msgstr "Сохраненный шаблон"
 
-msgid ""
-"Scan this QR code with your authenticator app (Google Authenticator, Authy, "
-"etc.)"
-msgstr ""
-"Отсканируйте этот QR-код с помощью приложения для аутентификации (Google "
-"Authenticator, Authy и т. д.)."
+msgid "Scan this QR code with your authenticator app (Google Authenticator, Authy, etc.)"
+msgstr "Отсканируйте этот QR-код с помощью приложения для аутентификации (Google Authenticator, Authy и т. д.)."
 
 msgid "Search contacts"
 msgstr "Поиск контактов"
@@ -882,6 +870,9 @@ msgstr "Поиск документов"
 
 msgid "Select a file"
 msgstr "Выберите файл"
+
+msgid "Select all"
+msgstr ""
 
 msgid "Select document template for copies"
 msgstr "Выберите шаблон документа для копий"
@@ -922,6 +913,9 @@ msgstr "Поделитесь выбранными документами."
 msgid "Share your document with others"
 msgstr "Поделитесь своим документом с другими"
 
+msgid "Show password"
+msgstr "Показать пароль\""
+
 msgid "Sign up"
 msgstr "Зарегистрироваться"
 
@@ -952,19 +946,17 @@ msgstr "Снимки"
 msgid "Social Account Provider"
 msgstr "Поставщик социальных учетных записей"
 
-msgid ""
-"Some copies of your files may temporarily be kept in our backup system, but "
-"also these will disappear automatically in due time."
+msgid "Social Account Providers"
 msgstr ""
-"Некоторые копии ваших файлов могут временно храниться в нашей системе "
-"резервного копирования, но со временем они автоматически исчезнут."
+
+msgid "Some copies of your files may temporarily be kept in our backup system, but also these will disappear automatically in due time."
+msgstr "Некоторые копии ваших файлов могут временно храниться в нашей системе резервного копирования, но со временем они автоматически исчезнут."
 
 msgid "Staff accounts have to be deleted through the admin interface."
-msgstr ""
-"Аккаунты сотрудников необходимо удалять через интерфейс администратора."
+msgstr "Аккаунты сотрудников необходимо удалять через интерфейс администратора."
 
-msgid "submit"
-msgstr "Отправить"
+msgid "Store these recovery codes somewhere safe. Each can be used once to sign in if you lose your authenticator device."
+msgstr ""
 
 msgid "Submit"
 msgstr "Отправить"
@@ -977,6 +969,9 @@ msgstr "Техническая поддержка"
 
 msgid "Technical support"
 msgstr "Техническая поддержка"
+
+msgid "Template actions"
+msgstr ""
 
 msgid "Template Editor"
 msgstr "Редактор шаблонов"
@@ -991,8 +986,7 @@ msgid "Thanks for verifying!"
 msgstr "Спасибо за проверку!"
 
 msgid "The %(appName)s server is currently being updated. Please wait."
-msgstr ""
-"Сервер %(appName)s в настоящее время обновляется. Пожалуйста, подождите."
+msgstr "Сервер %(appName)s в настоящее время обновляется. Пожалуйста, подождите."
 
 msgid "The account could not be deleted!"
 msgstr "Аккаунт не может быть удален!"
@@ -1016,9 +1010,7 @@ msgid "The email could not be deleted!"
 msgstr "Письмо не может быть удалено!"
 
 msgid "The email could not be set to be primary email."
-msgstr ""
-"Адрес электронной почты не может быть установлен в качестве основного адреса"
-" электронной почты."
+msgstr "Адрес электронной почты не может быть установлен в качестве основного адреса электронной почты."
 
 msgid "The page you are looking for cannot be found."
 msgstr "Страница, которую вы ищете, не может быть найдена."
@@ -1044,12 +1036,8 @@ msgstr "Сервер не может получить доступ к содер
 msgid "This document will be saved as encrypted."
 msgstr "Этот документ будет сохранен в зашифрованном виде."
 
-msgid ""
-"This e-mail confirmation link expired or is invalid. Please try to open "
-"another account."
-msgstr ""
-"Срок действия ссылки для подтверждения по электронной почте истек или она "
-"недействительна. Пожалуйста, попробуйте открыть другой счет."
+msgid "This e-mail confirmation link expired or is invalid. Please try to open another account."
+msgstr "Срок действия ссылки для подтверждения по электронной почте истек или она недействительна. Пожалуйста, попробуйте открыть другой счет."
 
 msgid "This field is required."
 msgstr "Это поле обязательно к заполнению."
@@ -1058,9 +1046,7 @@ msgid "This is not a valid email."
 msgstr "Это недействительный адрес электронной почты."
 
 msgid "This is optional. You can also use a per-document password instead."
-msgstr ""
-"Это необязательно. Вместо этого вы также можете использовать пароль для "
-"каждого документа."
+msgstr "Это необязательно. Вместо этого вы также можете использовать пароль для каждого документа."
 
 msgid "This person is already in your contacts!"
 msgstr "Этот человек уже в ваших контактах!"
@@ -1083,13 +1069,8 @@ msgstr "Тип"
 msgid "Type @ in the editor to insert a citation or cross-reference:"
 msgstr "Введите @ в редакторе, чтобы вставить цитату или перекрестную ссылку:"
 
-msgid ""
-"Type $ in the editor followed by LaTeX math to insert an equation inline, "
-"e.g. $x^2. Press Enter or Tab to confirm."
-msgstr ""
-"Введите $ в редакторе, а затем математические выражения LaTeX, чтобы "
-"вставить уравнение в строку, например $х^2. Нажмите Enter или Tab для "
-"подтверждения."
+msgid "Type $ in the editor followed by LaTeX math to insert an equation inline, e.g. $x^2. Press Enter or Tab to confirm."
+msgstr "Введите $ в редакторе, а затем математические выражения LaTeX, чтобы вставить уравнение в строку, например $х^2. Нажмите Enter или Tab для подтверждения."
 
 msgid "Undefined"
 msgstr "Неопределенный"
@@ -1130,14 +1111,8 @@ msgstr "Пользователь"
 msgid "Username"
 msgstr "Имя пользователя"
 
-msgid "Username or e-mail"
-msgstr "Имя пользователя или адрес электронной почты"
-
 msgid "Verified"
 msgstr "Проверено"
-
-msgid "Verify"
-msgstr "Проверять"
 
 msgid "Verify Your E-mail Address"
 msgstr "Подтвердите свой адрес электронной почты"
@@ -1148,20 +1123,11 @@ msgstr "Сожалеем, но регистрация на данный моме
 msgid "We cannot reverse an account deletion."
 msgstr "Мы не можем отменить удаление учетной записи."
 
-msgid ""
-"We have sent an e-mail to your email address for verification. Follow the "
-"link provided to finalize the signup process."
-msgstr ""
-"Мы отправили письмо на ваш адрес электронной почты для проверки. Перейдите "
-"по предоставленной ссылке, чтобы завершить процесс регистрации."
+msgid "We have sent an e-mail to your email address for verification. Follow the link provided to finalize the signup process."
+msgstr "Мы отправили письмо на ваш адрес электронной почты для проверки. Перейдите по предоставленной ссылке, чтобы завершить процесс регистрации."
 
-msgid ""
-"Would you like to set up a personal passphrase now? This will allow you to "
-"unlock all your encrypted documents with a single passphrase."
-msgstr ""
-"Хотите создать персональную парольную фразу сейчас? Это позволит вам "
-"разблокировать все ваши зашифрованные документы с помощью одной парольной "
-"фразы."
+msgid "Would you like to set up a personal passphrase now? This will allow you to unlock all your encrypted documents with a single passphrase."
+msgstr "Хотите создать персональную парольную фразу сейчас? Это позволит вам разблокировать все ваши зашифрованные документы с помощью одной парольной фразы."
 
 msgid "You are currently disconnected from the %(appName)s server."
 msgstr "В настоящее время вы отключены от сервера %(appName)s."
@@ -1169,12 +1135,8 @@ msgstr "В настоящее время вы отключены от серве
 msgid "You are viewing a cached version of this page."
 msgstr "Вы просматриваете кэшированную версию этой страницы."
 
-msgid ""
-"You can also upload a ZIP file that contains one file in any of these "
-"formats as well as images and/or bibtex file."
-msgstr ""
-"Вы также можете загрузить ZIP-файл, содержащий один файл в любом из этих "
-"форматов, а также изображения и/или файл bibtex."
+msgid "You can also upload a ZIP file that contains one file in any of these formats as well as images and/or bibtex file."
+msgstr "Вы также можете загрузить ZIP-файл, содержащий один файл в любом из этих форматов, а также изображения и/или файл bibtex."
 
 msgid "You can now log in."
 msgstr "Теперь вы можете войти в систему."
@@ -1197,36 +1159,21 @@ msgstr "Вы не можете открыть документ, находясь
 msgid "You cannot share documents of other users"
 msgstr "Вы не можете делиться документами других пользователей"
 
-msgid ""
-"You cannot view the revision history of a document while you are offline."
-msgstr ""
-"Вы не можете просмотреть историю изменений документа, находясь в автономном "
-"режиме."
+msgid "You cannot view the revision history of a document while you are offline."
+msgstr "Вы не можете просмотреть историю изменений документа, находясь в автономном режиме."
 
-msgid ""
-"You have indicated that you have forgotten your password. Please enter your "
-"new password in the form twice."
-msgstr ""
-"Вы указали, что забыли пароль. Пожалуйста, дважды введите новый пароль в "
-"форму."
+msgid "You have indicated that you have forgotten your password. Please enter your new password in the form twice."
+msgstr "Вы указали, что забыли пароль. Пожалуйста, дважды введите новый пароль в форму."
 
-msgid ""
-"You must share the password with collaborators manually (unless they use a "
-"personal passphrase)."
-msgstr ""
-"Вы должны передать пароль соавторам вручную (если они не используют личную "
-"парольную фразу)."
+msgid "You must share the password with collaborators manually (unless they use a personal passphrase)."
+msgstr "Вы должны передать пароль соавторам вручную (если они не используют личную парольную фразу)."
 
 msgid "You must type the same password each time."
 msgstr "Вы должны каждый раз вводить один и тот же пароль."
 
-msgid ""
-"You need to set up a personal passphrase before you can import documents."
-msgstr ""
-"Прежде чем вы сможете импортировать документы, вам необходимо установить "
-"личную парольную фразу."
+msgid "You need to set up a personal passphrase before you can import documents."
+msgstr "Прежде чем вы сможете импортировать документы, вам необходимо установить личную парольную фразу."
 
-msgid ""
-"Your password has been reset and you can now log in with the new password."
-msgstr ""
-"Ваш пароль был сброшен, и теперь вы можете войти в систему с новым паролем."
+msgid "Your password has been reset and you can now log in with the new password."
+msgstr "Ваш пароль был сброшен, и теперь вы можете войти в систему с новым паролем."
+

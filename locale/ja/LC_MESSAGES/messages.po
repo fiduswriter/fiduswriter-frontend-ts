@@ -4,9 +4,14 @@
 #
 msgid ""
 msgstr ""
-"Language: ja\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+msgid "%s documents selected"
+msgstr ""
+
+msgid "1 document selected"
+msgstr ""
 
 msgid "Accept all invites"
 msgstr "すべての招待を承諾"
@@ -38,6 +43,9 @@ msgstr "利点"
 msgid "All document templates updated!"
 msgstr "すべてのドキュメント テンプレートが更新されました。"
 
+msgid "All document types"
+msgstr ""
+
 msgid "All documents updated!"
 msgstr "すべてのドキュメントが更新されました!"
 
@@ -47,13 +55,17 @@ msgstr "すべてのドキュメント、ドキュメント テンプレート�
 msgid "All fields are required!"
 msgstr "すべてのフィールドは必須です。"
 
-msgid ""
-"Are you sure you want to disable two-factor authentication? This will reduce"
-" the security of your account."
+msgid "Already have an account? Log in"
+msgstr ""
+
+msgid "Are you sure you want to disable two-factor authentication? This will reduce the security of your account."
 msgstr "二要素認証を無効にしてもよろしいですか?これにより、アカウントのセキュリティが低下します。"
 
 msgid "Authenticator code"
 msgstr "認証コード"
+
+msgid "Basics"
+msgstr ""
 
 msgid "Bibliography"
 msgstr "参考文献"
@@ -76,12 +88,8 @@ msgstr "パスワードを変更"
 msgid "Change picture"
 msgstr "画像を変更"
 
-msgid ""
-"Check spelling and grammar while typing with the built-in LingoTweaker "
-"checker. It runs entirely in your browser; no external server is needed."
-msgstr ""
-"内蔵の LingoTweaker "
-"チェッカーを使用して、入力中にスペルと文法をチェックします。完全にブラウザ内で実行されます。外部サーバーは必要ありません。"
+msgid "Check spelling and grammar while typing with the built-in LingoTweaker checker. It runs entirely in your browser; no external server is needed."
+msgstr "内蔵の LingoTweaker チェッカーを使用して、入力中にスペルと文法をチェックします。完全にブラウザ内で実行されます。外部サーバーは必要ありません。"
 
 msgid "Choose document template"
 msgstr "ドキュメントテンプレートを選択してください"
@@ -92,12 +100,8 @@ msgstr "新しいドキュメントの暗号化タイプを選択します。"
 msgid "Choose your username"
 msgstr "ユーザー名を決める"
 
-msgid ""
-"Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual"
-" citation: @@entry_key. Multiple sources: @key1;key2"
-msgstr ""
-"引用: @entry_key – オプションのサフィックス: @entry_key[プレフィックス][ロケーター]。テキスト引用: "
-"@@entry_key。複数のソース: @key1;key2"
+msgid "Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual citation: @@entry_key. Multiple sources: @key1;key2"
+msgstr "引用: @entry_key – オプションのサフィックス: @entry_key[プレフィックス][ロケーター]。テキスト引用: @@entry_key。複数のソース: @key1;key2"
 
 msgid "Citations with Citation Style Language"
 msgstr "引用スタイル言語による引用"
@@ -138,8 +142,7 @@ msgstr "プライマリの設定を確認"
 msgid "Confirm the new password"
 msgstr "新しいパスワードを確認します"
 
-msgid ""
-"Confirm with your account password and a code from your authenticator app:"
+msgid "Confirm with your account password and a code from your authenticator app:"
 msgstr "アカウントのパスワードと認証アプリのコードを使用して確認します。"
 
 msgid "Confirm your password"
@@ -153,6 +156,9 @@ msgstr "接続"
 
 msgid "Contacts"
 msgstr "連絡先"
+
+msgid "Continue"
+msgstr ""
 
 msgid "Continuous spell and grammar checking"
 msgstr "継続的なスペルと文法チェック"
@@ -211,6 +217,9 @@ msgstr "QRコードを生成できませんでした。以下の秘密キーを�
 msgid "Could not load access rights."
 msgstr "アクセス権を読み込めませんでした。"
 
+msgid "Could not log in."
+msgstr ""
+
 msgid "Could not move document"
 msgstr "ドキュメントを移動できませんでした"
 
@@ -252,6 +261,9 @@ msgstr "新しいフォルダーを作成"
 
 msgid "Created"
 msgstr "作成されました"
+
+msgid "Created:"
+msgstr ""
 
 msgid "Cross-reference: @#target-id"
 msgstr "相互参照: @#target-id"
@@ -295,14 +307,14 @@ msgstr "ドキュメントテンプレートを削除しますか?"
 msgid "Delete the documents that have been selected."
 msgstr "選択した文書を削除します。"
 
+msgid "Describe briefly what happened."
+msgstr ""
+
 msgid "Description"
 msgstr "説明"
 
 msgid "Did you encounter an error or bug?"
 msgstr "エラーやバグが発生しましたか?"
-
-msgid "Disable 2FA"
-msgstr "2FA を無効"
 
 msgid "Disable Two-Factor Authentication"
 msgstr "二要素認証を無効"
@@ -358,8 +370,14 @@ msgstr "ドキュメント テンプレートの読み込みに失敗しまし�
 msgid "Document Templates Overview"
 msgstr "ドキュメントテンプレートの概要"
 
+msgid "Document type"
+msgstr ""
+
 msgid "Documents"
 msgstr "書類"
+
+msgid "Done"
+msgstr ""
 
 msgid "Download"
 msgstr "ダウンロード"
@@ -394,6 +412,9 @@ msgstr "ドキュメントを編集"
 msgid "Edit profile picture"
 msgstr "プロフィール写真を編集"
 
+msgid "Edit template"
+msgstr ""
+
 msgid "Editing with ProseMirror"
 msgstr "ProseMirror を使用した編集"
 
@@ -411,9 +432,6 @@ msgstr "メールは正常に削除されました。"
 
 msgid "Email verified!"
 msgstr "メールアドレスが確認されました！"
-
-msgid "Enable 2FA"
-msgstr "2FA を有効"
 
 msgid "Enable inline math typing ($)"
 msgstr "インライン数学入力を有効にする ($)"
@@ -433,9 +451,7 @@ msgstr "暗号化された"
 msgid "Encrypted Document"
 msgstr "暗号化された文書"
 
-msgid ""
-"Encrypted documents protect your content so that only people with the "
-"password can read it."
+msgid "Encrypted documents protect your content so that only people with the password can read it."
 msgstr "暗号化されたドキュメントはコンテンツを保護し、パスワードを知っている人だけがコンテンツを読むことができます。"
 
 msgid "End-to-end encrypted document"
@@ -498,14 +514,10 @@ msgstr "選択したドキュメントを BITS ファイルとしてエクスポ
 msgid "Export the documents that have been selected as Epub files."
 msgstr "選択したドキュメントを Epub ファイルとしてエクスポートします。"
 
-msgid ""
-"Export the documents that have been selected as FIDUS files including their "
-"templates."
+msgid "Export the documents that have been selected as FIDUS files including their templates."
 msgstr "選択したドキュメントをテンプレートも含めて FIDUS ファイルとしてエクスポートします。"
 
-msgid ""
-"Export the documents that have been selected as FIDUS files without their "
-"templates."
+msgid "Export the documents that have been selected as FIDUS files without their templates."
 msgstr "選択したドキュメントをテンプレートなしで FIDUS ファイルとしてエクスポートします。"
 
 msgid "Export the documents that have been selected as HTML files."
@@ -532,6 +544,9 @@ msgstr "選択したドキュメントを Typst ファイルとしてエクス�
 msgid "Exporting..."
 msgstr "エクスポート中..."
 
+msgid "Extensions"
+msgstr ""
+
 msgid "Failed to change passphrase: "
 msgstr "パスフレーズの変更に失敗しました:"
 
@@ -556,14 +571,13 @@ msgstr "何が起こったのか簡単に説明してください。"
 msgid "Go to contacts"
 msgstr "連絡先に移動"
 
-msgid ""
-"I am aware that I am signing up for a test account and that service may be "
-"ended abruptly and without notice, leaving me without my files."
+msgid "Hey!"
+msgstr ""
+
+msgid "I am aware that I am signing up for a test account and that service may be ended abruptly and without notice, leaving me without my files."
 msgstr "私はテスト アカウントにサインアップしているため、サービスが予告なしに突然終了し、ファイルが失われる可能性があることを承知しています。"
 
-msgid ""
-"If you lose the password or passphrase, there is no way to recover the "
-"document."
+msgid "If you lose the password or passphrase, there is no way to recover the document."
 msgstr "パスワードまたはパスフレーズを紛失した場合、文書を回復する方法はありません。"
 
 msgid "Images"
@@ -611,12 +625,13 @@ msgstr "言語"
 msgid "Last changed"
 msgstr "最後に変更されました"
 
+msgid "Last changed:"
+msgstr ""
+
 msgid "Last name"
 msgstr "苗字"
 
-msgid ""
-"Leaving an empty folder will delete it. Do you really want to delete this "
-"folder?"
+msgid "Leaving an empty folder will delete it. Do you really want to delete this folder?"
 msgstr "空のフォルダーを放置しておくと削除されます。本当にこのフォルダを削除してもよろしいですか?"
 
 msgid "Limited access rights options (no tracked changes or review modes)."
@@ -643,11 +658,17 @@ msgstr "参考文献ライブラリを管理"
 msgid "manage image files"
 msgstr "画像ファイルを管理"
 
+msgid "Menu"
+msgstr ""
+
 msgid "Message delivered"
 msgstr "メッセージが配信されました"
 
 msgid "Message delivered successfully!"
 msgstr "メッセージは正常に配信されました。"
+
+msgid "More actions"
+msgstr ""
 
 msgid "Move document"
 msgstr "ドキュメントの移動"
@@ -667,8 +688,8 @@ msgstr "名前"
 msgid "New email address is required!"
 msgstr "新しいメールアドレスが必要です!"
 
-msgid "New here?"
-msgstr "ここは新しいですか？"
+msgid "New here? Sign up"
+msgstr ""
 
 msgid "New password"
 msgstr "新しいパスワード"
@@ -730,13 +751,14 @@ msgstr "パスワードを知っている人だけが文書を読むことがで
 msgid "Or enter this code manually:"
 msgstr "または、次のコードを手動で入力します。"
 
-msgid ""
-"Other users have requested to connect with you. Go to the contacts page to "
-"accept their invites."
+msgid "Other users have requested to connect with you. Go to the contacts page to accept their invites."
 msgstr "他のユーザーがあなたとの接続を要求しました。連絡先ページに移動して招待を承諾してください。"
 
 msgid "Owner"
 msgstr "所有者"
+
+msgid "Owner:"
+msgstr ""
 
 msgid "Page not found"
 msgstr "ページが見つかりません"
@@ -765,9 +787,6 @@ msgstr "新しいパスワードを確認してください。"
 msgid "Please contact us if you do not receive it within a few minutes."
 msgstr "数分経っても届かない場合はご連絡ください。"
 
-msgid "Please enter a 6-digit code."
-msgstr "6桁のコードを入力してください。"
-
 msgid "Please enter your password."
 msgstr "パスワードを入力してください。"
 
@@ -777,13 +796,20 @@ msgstr "プライマリアドレス"
 msgid "Privacy policy"
 msgstr "プライバシーポリシー"
 
-msgid ""
-"Really delete your account? Type in your username and password below to "
-"confirm deletion."
+msgid "Profile image"
+msgstr ""
+
+msgid "Profile saved."
+msgstr ""
+
+msgid "Really delete your account? Type in your username and password below to confirm deletion."
 msgstr "本当にアカウントを削除しますか？削除を確認するには、以下にユーザー名とパスワードを入力してください。"
 
 msgid "Recover with recovery key"
 msgstr "回復キーで回復"
+
+msgid "Recovery codes"
+msgstr ""
 
 msgid "Recovery failed: "
 msgstr "回復に失敗しました:"
@@ -833,9 +859,7 @@ msgstr "保存されたスナップショット"
 msgid "Saved template"
 msgstr "保存されたテンプレート"
 
-msgid ""
-"Scan this QR code with your authenticator app (Google Authenticator, Authy, "
-"etc.)"
+msgid "Scan this QR code with your authenticator app (Google Authenticator, Authy, etc.)"
 msgstr "認証アプリ (Google Authenticator、Authy など) でこの QR コードをスキャンします。"
 
 msgid "Search contacts"
@@ -846,6 +870,9 @@ msgstr "文書の検索"
 
 msgid "Select a file"
 msgstr "ファイルを選択してください"
+
+msgid "Select all"
+msgstr ""
 
 msgid "Select document template for copies"
 msgstr "コピー用のドキュメント テンプレートを選択してください"
@@ -886,6 +913,9 @@ msgstr "選択したドキュメントを共有します。"
 msgid "Share your document with others"
 msgstr "ドキュメントを他の人と共有"
 
+msgid "Show password"
+msgstr "パスワードを表示\""
+
 msgid "Sign up"
 msgstr "サインアップ"
 
@@ -916,16 +946,17 @@ msgstr "スナップショット"
 msgid "Social Account Provider"
 msgstr "ソーシャルアカウントプロバイダー"
 
-msgid ""
-"Some copies of your files may temporarily be kept in our backup system, but "
-"also these will disappear automatically in due time."
+msgid "Social Account Providers"
+msgstr ""
+
+msgid "Some copies of your files may temporarily be kept in our backup system, but also these will disappear automatically in due time."
 msgstr "ファイルの一部のコピーは一時的に当社のバックアップ システムに保存される場合がありますが、これらもやがて自動的に消去されます。"
 
 msgid "Staff accounts have to be deleted through the admin interface."
 msgstr "スタッフ アカウントは管理インターフェイスから削除する必要があります。"
 
-msgid "submit"
-msgstr "提出"
+msgid "Store these recovery codes somewhere safe. Each can be used once to sign in if you lose your authenticator device."
+msgstr ""
 
 msgid "Submit"
 msgstr "提出"
@@ -938,6 +969,9 @@ msgstr "技術サポート"
 
 msgid "Technical support"
 msgstr "テクニカルサポート"
+
+msgid "Template actions"
+msgstr ""
 
 msgid "Template Editor"
 msgstr "テンプレートエディター"
@@ -1002,9 +1036,7 @@ msgstr "サーバーはドキュメントのコンテンツにアクセスでき
 msgid "This document will be saved as encrypted."
 msgstr "この文書は暗号化されて保存されます。"
 
-msgid ""
-"This e-mail confirmation link expired or is invalid. Please try to open "
-"another account."
+msgid "This e-mail confirmation link expired or is invalid. Please try to open another account."
 msgstr "この電子メール確認リンクは期限切れか無効です。別のアカウントを開いてみてください。"
 
 msgid "This field is required."
@@ -1037,12 +1069,8 @@ msgstr "タイプ"
 msgid "Type @ in the editor to insert a citation or cross-reference:"
 msgstr "エディターに @ を入力して、引用または相互参照を挿入します。"
 
-msgid ""
-"Type $ in the editor followed by LaTeX math to insert an equation inline, "
-"e.g. $x^2. Press Enter or Tab to confirm."
-msgstr ""
-"エディターで $ を入力し、続いて LaTeX math を入力して、数式をインラインに挿入します。 $x^2。 Enter または Tab "
-"を押して確認します。"
+msgid "Type $ in the editor followed by LaTeX math to insert an equation inline, e.g. $x^2. Press Enter or Tab to confirm."
+msgstr "エディターで $ を入力し、続いて LaTeX math を入力して、数式をインラインに挿入します。 $x^2。 Enter または Tab を押して確認します。"
 
 msgid "Undefined"
 msgstr "未定義"
@@ -1083,14 +1111,8 @@ msgstr "ユーザー"
 msgid "Username"
 msgstr "ユーザー名"
 
-msgid "Username or e-mail"
-msgstr "ユーザー名または電子メール"
-
 msgid "Verified"
 msgstr "確認済み"
-
-msgid "Verify"
-msgstr "確認"
 
 msgid "Verify Your E-mail Address"
 msgstr "電子メールアドレスを確認してください"
@@ -1101,16 +1123,11 @@ msgstr "申し訳ございませんが、現在お申込みは締め切らせて
 msgid "We cannot reverse an account deletion."
 msgstr "アカウントの削除を元に戻すことはできません。"
 
-msgid ""
-"We have sent an e-mail to your email address for verification. Follow the "
-"link provided to finalize the signup process."
+msgid "We have sent an e-mail to your email address for verification. Follow the link provided to finalize the signup process."
 msgstr "確認のため、あなたのメールアドレスにメールを送信しました。提供されたリンクに従ってサインアップ プロセスを完了します。"
 
-msgid ""
-"Would you like to set up a personal passphrase now? This will allow you to "
-"unlock all your encrypted documents with a single passphrase."
-msgstr ""
-"今すぐ個人のパスフレーズを設定しますか?これにより、暗号化されたすべてのドキュメントのロックを 1 つのパスフレーズで解除できるようになります。"
+msgid "Would you like to set up a personal passphrase now? This will allow you to unlock all your encrypted documents with a single passphrase."
+msgstr "今すぐ個人のパスフレーズを設定しますか?これにより、暗号化されたすべてのドキュメントのロックを 1 つのパスフレーズで解除できるようになります。"
 
 msgid "You are currently disconnected from the %(appName)s server."
 msgstr "現在、%(appName)s サーバーから切断されています。"
@@ -1118,9 +1135,7 @@ msgstr "現在、%(appName)s サーバーから切断されています。"
 msgid "You are viewing a cached version of this page."
 msgstr "このページのキャッシュされたバージョンを表示しています。"
 
-msgid ""
-"You can also upload a ZIP file that contains one file in any of these "
-"formats as well as images and/or bibtex file."
+msgid "You can also upload a ZIP file that contains one file in any of these formats as well as images and/or bibtex file."
 msgstr "これらの形式のいずれかのファイルと、画像や bibtex ファイルを含む ZIP ファイルをアップロードすることもできます。"
 
 msgid "You can now log in."
@@ -1144,27 +1159,21 @@ msgstr "オフラインではドキュメントを開くことはできません
 msgid "You cannot share documents of other users"
 msgstr "他のユーザーのドキュメントを共有することはできません"
 
-msgid ""
-"You cannot view the revision history of a document while you are offline."
+msgid "You cannot view the revision history of a document while you are offline."
 msgstr "オフラインでは、ドキュメントのリビジョン履歴を表示できません。"
 
-msgid ""
-"You have indicated that you have forgotten your password. Please enter your "
-"new password in the form twice."
+msgid "You have indicated that you have forgotten your password. Please enter your new password in the form twice."
 msgstr "パスワードを忘れたとのことです。新しいパスワードをフォームに 2 回入力してください。"
 
-msgid ""
-"You must share the password with collaborators manually (unless they use a "
-"personal passphrase)."
+msgid "You must share the password with collaborators manually (unless they use a personal passphrase)."
 msgstr "共同編集者とパスワードを手動で共有する必要があります (共同編集者が個人のパスフレーズを使用している場合を除く)。"
 
 msgid "You must type the same password each time."
 msgstr "毎回同じパスワードを入力する必要があります。"
 
-msgid ""
-"You need to set up a personal passphrase before you can import documents."
+msgid "You need to set up a personal passphrase before you can import documents."
 msgstr "ドキュメントをインポートする前に、個人用パスフレーズを設定する必要があります。"
 
-msgid ""
-"Your password has been reset and you can now log in with the new password."
+msgid "Your password has been reset and you can now log in with the new password."
 msgstr "パスワードがリセットされ、新しいパスワードでログインできるようになりました。"
+

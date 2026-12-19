@@ -35,10 +35,66 @@ export const deleteFolderCell = ({subdir, ids}: {subdir: string; ids: number[]})
         '<i class="fa-solid fa-trash-alt"></i>
 </span>`
 
-export const dateCell = ({date}: {date: number}): {data: string; text: string} => ({
-    data: localizeDate(date * 1000, "sortable-date"),
-    text: localizeDate(date * 1000, "minutes")
-})
+// Design 5 (boards 09/13): date and time on two lines. The sortable data
+// keeps the column sortable by timestamp.
+export const dateCell = ({date}: {date: number}): {data: string; text: string} => {
+    const theDate = new Date(date * 1000)
+    return {
+        data: localizeDate(date * 1000, "sortable-date"),
+        text: `${theDate.toLocaleString([], {
+            year: "numeric",
+            month: "2-digit",
+            day: "2-digit"
+        })}<br>${theDate.toLocaleString([], {
+            hour: "2-digit",
+            minute: "2-digit"
+        })}`
+    }
+}
+
+// Design 5 (board 09): the per-row action kebab. Settings and Delete live
+// in the menu; the history icon stays visible next to it. Non-owners get
+// the passive access-rights icon instead of the kebab.
+export const rowActionsCell = ({
+    id,
+    isOwner,
+    hasRevisions,
+    rights
+}: {
+    id: number | string
+    isOwner: boolean
+    hasRevisions: boolean
+    rights: string
+}): string =>
+    `<span class="doc-row-actions">
+        ${
+            hasRevisions
+                ? `<span class="revisions fw-link-text" data-id="${id}" title="${gettext("Snapshots")}">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                </span>`
+                : ""
+        }
+        ${
+            isOwner
+                ? `<span class="doc-row-kebab" data-id="${id}" tabindex="0" role="button"
+                    aria-haspopup="true" aria-expanded="false" aria-label="${gettext("More actions")}">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </span>
+                <span class="fw-pulldown doc-row-menu"><ul>
+                    <li><span class="document-settings fw-pulldown-item" data-id="${id}">
+                        <i class="fa-solid fa-cog"></i>
+                        ${gettext("Settings")}
+                    </span></li>
+                    <li><span class="delete-document fw-pulldown-item" data-id="${id}">
+                        <i class="fa-solid fa-trash-alt"></i>
+                        ${gettext("Delete")}
+                    </span></li>
+                </ul></span>`
+                : `<span class="rights" title="${escapeText(rights)}">
+                    <i data-id="${id}" class="fw-icon-access-right icon-access-${rights}"></i>
+                </span>`
+        }
+    </span>`
 
 interface DialogPart {
     title: string

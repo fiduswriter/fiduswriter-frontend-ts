@@ -4,9 +4,14 @@
 #
 msgid ""
 msgstr ""
-"Language: cs\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+msgid "%s documents selected"
+msgstr ""
+
+msgid "1 document selected"
+msgstr ""
 
 msgid "Accept all invites"
 msgstr "Přijměte všechna pozvání"
@@ -38,25 +43,29 @@ msgstr "Výhody"
 msgid "All document templates updated!"
 msgstr "Všechny šablony dokumentů byly aktualizovány!"
 
+msgid "All document types"
+msgstr ""
+
 msgid "All documents updated!"
 msgstr "Všechny dokumenty aktualizovány!"
 
 msgid "All documents, document templates and document snapshots updated!"
-msgstr ""
-"Všechny dokumenty, šablony dokumentů a revize dokumentů byly aktualizovány!"
+msgstr "Všechny dokumenty, šablony dokumentů a revize dokumentů byly aktualizovány!"
 
 msgid "All fields are required!"
 msgstr "Všechna pole jsou povinná!"
 
-msgid ""
-"Are you sure you want to disable two-factor authentication? This will reduce"
-" the security of your account."
+msgid "Already have an account? Log in"
 msgstr ""
-"Opravdu chcete zakázat dvoufaktorové ověřování? To sníží zabezpečení vašeho "
-"účtu."
+
+msgid "Are you sure you want to disable two-factor authentication? This will reduce the security of your account."
+msgstr "Opravdu chcete zakázat dvoufaktorové ověřování? To sníží zabezpečení vašeho účtu."
 
 msgid "Authenticator code"
 msgstr "Authenticator kód"
+
+msgid "Basics"
+msgstr ""
 
 msgid "Bibliography"
 msgstr "Bibliografie"
@@ -79,13 +88,8 @@ msgstr "Změnit heslo"
 msgid "Change picture"
 msgstr "Změnit obrázek"
 
-msgid ""
-"Check spelling and grammar while typing with the built-in LingoTweaker "
-"checker. It runs entirely in your browser; no external server is needed."
-msgstr ""
-"Kontrolujte pravopis a gramatiku při psaní pomocí vestavěné kontroly "
-"LingoTweaker. Celý běží ve vašem prohlížeči; není potřeba žádný externí "
-"server."
+msgid "Check spelling and grammar while typing with the built-in LingoTweaker checker. It runs entirely in your browser; no external server is needed."
+msgstr "Kontrolujte pravopis a gramatiku při psaní pomocí vestavěné kontroly LingoTweaker. Celý běží ve vašem prohlížeči; není potřeba žádný externí server."
 
 msgid "Choose document template"
 msgstr "Vyberte šablonu dokumentu"
@@ -96,12 +100,8 @@ msgstr "Vyberte typ šifrování nového dokumentu."
 msgid "Choose your username"
 msgstr "Vyberte své uživatelské jméno"
 
-msgid ""
-"Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual"
-" citation: @@entry_key. Multiple sources: @key1;key2"
-msgstr ""
-"Citace: @entry_key – volitelná přípona: @entry_key[prefix][lokátor]. Textová"
-" citace: @@entry_key. Více zdrojů: @key1;key2"
+msgid "Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual citation: @@entry_key. Multiple sources: @key1;key2"
+msgstr "Citace: @entry_key – volitelná přípona: @entry_key[prefix][lokátor]. Textová citace: @@entry_key. Více zdrojů: @key1;key2"
 
 msgid "Citations with Citation Style Language"
 msgstr "Citace s jazykem citačního stylu"
@@ -142,8 +142,7 @@ msgstr "Potvrďte primární nastavení"
 msgid "Confirm the new password"
 msgstr "Potvrďte nové heslo"
 
-msgid ""
-"Confirm with your account password and a code from your authenticator app:"
+msgid "Confirm with your account password and a code from your authenticator app:"
 msgstr "Potvrďte pomocí hesla k účtu a kódu z aplikace pro ověřování:"
 
 msgid "Confirm your password"
@@ -157,6 +156,9 @@ msgstr "Připojit"
 
 msgid "Contacts"
 msgstr "Kontakty"
+
+msgid "Continue"
+msgstr ""
 
 msgid "Continuous spell and grammar checking"
 msgstr "Průběžná kontrola pravopisu a gramatiky"
@@ -210,11 +212,13 @@ msgid "Could not download batch"
 msgstr "Dávku nelze stáhnout"
 
 msgid "Could not generate QR code. Please use the secret key below."
-msgstr ""
-"Nepodařilo se vygenerovat QR kód. Použijte prosím níže uvedený tajný klíč."
+msgstr "Nepodařilo se vygenerovat QR kód. Použijte prosím níže uvedený tajný klíč."
 
 msgid "Could not load access rights."
 msgstr "Nelze načíst přístupová práva."
+
+msgid "Could not log in."
+msgstr ""
 
 msgid "Could not move document"
 msgstr "Dokument nelze přesunout"
@@ -258,6 +262,9 @@ msgstr "Vytvořte novou složku"
 msgid "Created"
 msgstr "Vytvořeno"
 
+msgid "Created:"
+msgstr ""
+
 msgid "Cross-reference: @#target-id"
 msgstr "Křížový odkaz: @#target-id"
 
@@ -300,14 +307,14 @@ msgstr "Smazat šablony dokumentů?"
 msgid "Delete the documents that have been selected."
 msgstr "Odstraňte dokumenty, které byly vybrány."
 
+msgid "Describe briefly what happened."
+msgstr ""
+
 msgid "Description"
 msgstr "Popis"
 
 msgid "Did you encounter an error or bug?"
 msgstr "Narazili jste na chybu nebo bug?"
-
-msgid "Disable 2FA"
-msgstr "Zakázat 2FA"
 
 msgid "Disable Two-Factor Authentication"
 msgstr "Zakázat dvoufaktorové ověřování"
@@ -363,8 +370,14 @@ msgstr "Načítání šablon dokumentů se nezdařilo."
 msgid "Document Templates Overview"
 msgstr "Přehled šablon dokumentů"
 
+msgid "Document type"
+msgstr ""
+
 msgid "Documents"
 msgstr "Dokumenty"
+
+msgid "Done"
+msgstr ""
 
 msgid "Download"
 msgstr "Stáhnout"
@@ -399,6 +412,9 @@ msgstr "upravovat dokumenty"
 msgid "Edit profile picture"
 msgstr "Upravit profilový obrázek"
 
+msgid "Edit template"
+msgstr ""
+
 msgid "Editing with ProseMirror"
 msgstr "Editace pomocí ProseMirror"
 
@@ -416,9 +432,6 @@ msgstr "E-mail byl úspěšně smazán!"
 
 msgid "Email verified!"
 msgstr "E-mail ověřen!"
-
-msgid "Enable 2FA"
-msgstr "Povolit 2FA"
 
 msgid "Enable inline math typing ($)"
 msgstr "Povolit vložené matematické psaní ($)"
@@ -438,12 +451,8 @@ msgstr "Zašifrováno"
 msgid "Encrypted Document"
 msgstr "Šifrovaný dokument"
 
-msgid ""
-"Encrypted documents protect your content so that only people with the "
-"password can read it."
-msgstr ""
-"Šifrované dokumenty chrání váš obsah, takže jej mohou číst pouze lidé s "
-"heslem."
+msgid "Encrypted documents protect your content so that only people with the password can read it."
+msgstr "Šifrované dokumenty chrání váš obsah, takže jej mohou číst pouze lidé s heslem."
 
 msgid "End-to-end encrypted document"
 msgstr "End-to-end šifrovaný dokument"
@@ -505,19 +514,11 @@ msgstr "Exportujte dokumenty, které byly vybrány jako soubory BITS."
 msgid "Export the documents that have been selected as Epub files."
 msgstr "Exportujte dokumenty, které byly vybrány jako soubory Epub."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files including their "
-"templates."
-msgstr ""
-"Exportujte dokumenty, které byly vybrány jako soubory FIDUS, včetně jejich "
-"šablon."
+msgid "Export the documents that have been selected as FIDUS files including their templates."
+msgstr "Exportujte dokumenty, které byly vybrány jako soubory FIDUS, včetně jejich šablon."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files without their "
-"templates."
-msgstr ""
-"Exportujte dokumenty, které byly vybrány jako soubory FIDUS bez jejich "
-"šablon."
+msgid "Export the documents that have been selected as FIDUS files without their templates."
+msgstr "Exportujte dokumenty, které byly vybrány jako soubory FIDUS bez jejich šablon."
 
 msgid "Export the documents that have been selected as HTML files."
 msgstr "Exportujte dokumenty, které byly vybrány jako soubory HTML."
@@ -543,6 +544,9 @@ msgstr "Exportujte dokumenty, které byly vybrány jako soubory Typst."
 msgid "Exporting..."
 msgstr "Exportování..."
 
+msgid "Extensions"
+msgstr ""
+
 msgid "Failed to change passphrase: "
 msgstr "Nepodařilo se změnit přístupovou frázi:"
 
@@ -559,8 +563,7 @@ msgid "Forgot Password?"
 msgstr "Zapomněli jste heslo?"
 
 msgid "Full access rights options including tracked changes and review modes."
-msgstr ""
-"Úplné možnosti přístupových práv včetně sledovaných změn a režimů kontroly."
+msgstr "Úplné možnosti přístupových práv včetně sledovaných změn a režimů kontroly."
 
 msgid "Give a brief description of what has happened."
 msgstr "Stručně popište, co se stalo."
@@ -568,19 +571,14 @@ msgstr "Stručně popište, co se stalo."
 msgid "Go to contacts"
 msgstr "Přejděte na kontakty"
 
-msgid ""
-"I am aware that I am signing up for a test account and that service may be "
-"ended abruptly and without notice, leaving me without my files."
+msgid "Hey!"
 msgstr ""
-"Jsem si vědom toho, že se přihlašuji k testovacímu účtu a že tato služba "
-"může být náhle a bez upozornění ukončena, takže budu bez souborů."
 
-msgid ""
-"If you lose the password or passphrase, there is no way to recover the "
-"document."
-msgstr ""
-"Pokud ztratíte heslo nebo přístupovou frázi, neexistuje způsob, jak dokument"
-" obnovit."
+msgid "I am aware that I am signing up for a test account and that service may be ended abruptly and without notice, leaving me without my files."
+msgstr "Jsem si vědom toho, že se přihlašuji k testovacímu účtu a že tato služba může být náhle a bez upozornění ukončena, takže budu bez souborů."
+
+msgid "If you lose the password or passphrase, there is no way to recover the document."
+msgstr "Pokud ztratíte heslo nebo přístupovou frázi, neexistuje způsob, jak dokument obnovit."
 
 msgid "Images"
 msgstr "Obrázky"
@@ -627,20 +625,17 @@ msgstr "Jazyk"
 msgid "Last changed"
 msgstr "Naposledy změněno"
 
+msgid "Last changed:"
+msgstr ""
+
 msgid "Last name"
 msgstr "Příjmení"
 
-msgid ""
-"Leaving an empty folder will delete it. Do you really want to delete this "
-"folder?"
-msgstr ""
-"Pokud ponecháte prázdnou složku, smaže se. Opravdu chcete smazat tuto "
-"složku?"
+msgid "Leaving an empty folder will delete it. Do you really want to delete this folder?"
+msgstr "Pokud ponecháte prázdnou složku, smaže se. Opravdu chcete smazat tuto složku?"
 
 msgid "Limited access rights options (no tracked changes or review modes)."
-msgstr ""
-"Omezené možnosti přístupových práv (žádné sledované změny nebo režimy "
-"kontroly)."
+msgstr "Omezené možnosti přístupových práv (žádné sledované změny nebo režimy kontroly)."
 
 msgid "Loading access rights…"
 msgstr "Načítání přístupových práv…"
@@ -663,11 +658,17 @@ msgstr "spravovat bibliografickou knihovnu"
 msgid "manage image files"
 msgstr "spravovat soubory obrázků"
 
+msgid "Menu"
+msgstr ""
+
 msgid "Message delivered"
 msgstr "Zpráva doručena"
 
 msgid "Message delivered successfully!"
 msgstr "Zpráva úspěšně doručena!"
+
+msgid "More actions"
+msgstr ""
 
 msgid "Move document"
 msgstr "Přesunout dokument"
@@ -687,8 +688,8 @@ msgstr "Jméno"
 msgid "New email address is required!"
 msgstr "Je vyžadována nová e-mailová adresa!"
 
-msgid "New here?"
-msgstr "Jste tu nový?"
+msgid "New here? Sign up"
+msgstr ""
 
 msgid "New password"
 msgstr "Nové heslo"
@@ -750,15 +751,14 @@ msgstr "Dokument mohou číst pouze lidé s heslem."
 msgid "Or enter this code manually:"
 msgstr "Nebo zadejte tento kód ručně:"
 
-msgid ""
-"Other users have requested to connect with you. Go to the contacts page to "
-"accept their invites."
-msgstr ""
-"Ostatní uživatelé požádali o spojení s vámi. Přejděte na stránku kontaktů a "
-"přijměte jejich pozvání."
+msgid "Other users have requested to connect with you. Go to the contacts page to accept their invites."
+msgstr "Ostatní uživatelé požádali o spojení s vámi. Přejděte na stránku kontaktů a přijměte jejich pozvání."
 
 msgid "Owner"
 msgstr "Majitel"
+
+msgid "Owner:"
+msgstr ""
 
 msgid "Page not found"
 msgstr "Stránka nenalezena"
@@ -787,9 +787,6 @@ msgstr "Potvrďte prosím nové heslo!"
 msgid "Please contact us if you do not receive it within a few minutes."
 msgstr "Pokud jej neobdržíte do několika minut, kontaktujte nás."
 
-msgid "Please enter a 6-digit code."
-msgstr "Zadejte 6místný kód."
-
 msgid "Please enter your password."
 msgstr "Zadejte prosím své heslo."
 
@@ -799,22 +796,26 @@ msgstr "Primární adresa"
 msgid "Privacy policy"
 msgstr "Zásady ochrany osobních údajů"
 
-msgid ""
-"Really delete your account? Type in your username and password below to "
-"confirm deletion."
+msgid "Profile image"
 msgstr ""
-"Opravdu smazat svůj účet? Pro potvrzení smazání zadejte níže své uživatelské"
-" jméno a heslo."
+
+msgid "Profile saved."
+msgstr ""
+
+msgid "Really delete your account? Type in your username and password below to confirm deletion."
+msgstr "Opravdu smazat svůj účet? Pro potvrzení smazání zadejte níže své uživatelské jméno a heslo."
 
 msgid "Recover with recovery key"
 msgstr "Obnovit pomocí klíče pro obnovení"
+
+msgid "Recovery codes"
+msgstr ""
 
 msgid "Recovery failed: "
 msgstr "Obnovení se nezdařilo:"
 
 msgid "Recovery failed. Please check your recovery key and try again."
-msgstr ""
-"Obnovení se nezdařilo. Zkontrolujte svůj obnovovací klíč a zkuste to znovu."
+msgstr "Obnovení se nezdařilo. Zkontrolujte svůj obnovovací klíč a zkuste to znovu."
 
 msgid "Recreate"
 msgstr "Znovu vytvořit"
@@ -858,12 +859,8 @@ msgstr "Uložené snímky"
 msgid "Saved template"
 msgstr "Uložená šablona"
 
-msgid ""
-"Scan this QR code with your authenticator app (Google Authenticator, Authy, "
-"etc.)"
-msgstr ""
-"Naskenujte tento QR kód pomocí vaší ověřovací aplikace (Google "
-"Authenticator, Authy atd.)"
+msgid "Scan this QR code with your authenticator app (Google Authenticator, Authy, etc.)"
+msgstr "Naskenujte tento QR kód pomocí vaší ověřovací aplikace (Google Authenticator, Authy atd.)"
 
 msgid "Search contacts"
 msgstr "Hledat kontakty"
@@ -873,6 +870,9 @@ msgstr "Prohledávejte dokumenty"
 
 msgid "Select a file"
 msgstr "Vyberte soubor"
+
+msgid "Select all"
+msgstr ""
 
 msgid "Select document template for copies"
 msgstr "Vyberte šablonu dokumentu pro kopie"
@@ -913,6 +913,9 @@ msgstr "Sdílejte dokumenty, které byly vybrány."
 msgid "Share your document with others"
 msgstr "Sdílejte svůj dokument s ostatními"
 
+msgid "Show password"
+msgstr "Zobrazit heslo\""
+
 msgid "Sign up"
 msgstr "Zaregistrujte se"
 
@@ -943,20 +946,17 @@ msgstr "Snímky"
 msgid "Social Account Provider"
 msgstr "Poskytovatel sociálního účtu"
 
-msgid ""
-"Some copies of your files may temporarily be kept in our backup system, but "
-"also these will disappear automatically in due time."
+msgid "Social Account Providers"
 msgstr ""
-"Některé kopie vašich souborů mohou být dočasně uchovány v našem záložním "
-"systému, ale také tyto časem automaticky zmizí."
+
+msgid "Some copies of your files may temporarily be kept in our backup system, but also these will disappear automatically in due time."
+msgstr "Některé kopie vašich souborů mohou být dočasně uchovány v našem záložním systému, ale také tyto časem automaticky zmizí."
 
 msgid "Staff accounts have to be deleted through the admin interface."
-msgstr ""
-"Účty zaměstnanců je nutné smazat prostřednictvím administrátorského "
-"rozhraní."
+msgstr "Účty zaměstnanců je nutné smazat prostřednictvím administrátorského rozhraní."
 
-msgid "submit"
-msgstr "předložit"
+msgid "Store these recovery codes somewhere safe. Each can be used once to sign in if you lose your authenticator device."
+msgstr ""
 
 msgid "Submit"
 msgstr "Předložit"
@@ -969,6 +969,9 @@ msgstr "Technická podpora"
 
 msgid "Technical support"
 msgstr "Technická podpora"
+
+msgid "Template actions"
+msgstr ""
 
 msgid "Template Editor"
 msgstr "Editor šablon"
@@ -1033,12 +1036,8 @@ msgstr "Server nemá přístup k obsahu dokumentu."
 msgid "This document will be saved as encrypted."
 msgstr "Tento dokument bude uložen jako zašifrovaný."
 
-msgid ""
-"This e-mail confirmation link expired or is invalid. Please try to open "
-"another account."
-msgstr ""
-"Platnost tohoto e-mailového potvrzovacího odkazu vypršela nebo je neplatný. "
-"Zkuste si otevřít jiný účet."
+msgid "This e-mail confirmation link expired or is invalid. Please try to open another account."
+msgstr "Platnost tohoto e-mailového potvrzovacího odkazu vypršela nebo je neplatný. Zkuste si otevřít jiný účet."
 
 msgid "This field is required."
 msgstr "Toto pole je povinné."
@@ -1047,9 +1046,7 @@ msgid "This is not a valid email."
 msgstr "Toto není platný e-mail."
 
 msgid "This is optional. You can also use a per-document password instead."
-msgstr ""
-"Toto je nepovinné. Místo toho můžete také použít heslo pro jednotlivé "
-"dokumenty."
+msgstr "Toto je nepovinné. Místo toho můžete také použít heslo pro jednotlivé dokumenty."
 
 msgid "This person is already in your contacts!"
 msgstr "Tato osoba je již ve vašich kontaktech!"
@@ -1072,12 +1069,8 @@ msgstr "Typ"
 msgid "Type @ in the editor to insert a citation or cross-reference:"
 msgstr "Chcete-li vložit citaci nebo křížový odkaz, zadejte do editoru @:"
 
-msgid ""
-"Type $ in the editor followed by LaTeX math to insert an equation inline, "
-"e.g. $x^2. Press Enter or Tab to confirm."
-msgstr ""
-"Napište $ do editoru a poté LaTeX math pro vložení rovnice, např. $x^2. "
-"Potvrďte stisknutím klávesy Enter nebo Tab."
+msgid "Type $ in the editor followed by LaTeX math to insert an equation inline, e.g. $x^2. Press Enter or Tab to confirm."
+msgstr "Napište $ do editoru a poté LaTeX math pro vložení rovnice, např. $x^2. Potvrďte stisknutím klávesy Enter nebo Tab."
 
 msgid "Undefined"
 msgstr "Nedefinováno"
@@ -1118,14 +1111,8 @@ msgstr "Uživatel"
 msgid "Username"
 msgstr "Uživatelské jméno"
 
-msgid "Username or e-mail"
-msgstr "Uživatelské jméno nebo e-mail"
-
 msgid "Verified"
 msgstr "Ověřeno"
-
-msgid "Verify"
-msgstr "Ověřte"
 
 msgid "Verify Your E-mail Address"
 msgstr "Ověřte svou e-mailovou adresu"
@@ -1136,19 +1123,11 @@ msgstr "Omlouváme se, ale přihlašování je momentálně uzavřeno."
 msgid "We cannot reverse an account deletion."
 msgstr "Smazání účtu nemůžeme vrátit zpět."
 
-msgid ""
-"We have sent an e-mail to your email address for verification. Follow the "
-"link provided to finalize the signup process."
-msgstr ""
-"Na vaši e-mailovou adresu jsme zaslali e-mail pro ověření. Kliknutím na "
-"uvedený odkaz dokončete proces registrace."
+msgid "We have sent an e-mail to your email address for verification. Follow the link provided to finalize the signup process."
+msgstr "Na vaši e-mailovou adresu jsme zaslali e-mail pro ověření. Kliknutím na uvedený odkaz dokončete proces registrace."
 
-msgid ""
-"Would you like to set up a personal passphrase now? This will allow you to "
-"unlock all your encrypted documents with a single passphrase."
-msgstr ""
-"Chcete nyní nastavit osobní přístupovou frázi? To vám umožní odemknout "
-"všechny vaše šifrované dokumenty pomocí jediné přístupové fráze."
+msgid "Would you like to set up a personal passphrase now? This will allow you to unlock all your encrypted documents with a single passphrase."
+msgstr "Chcete nyní nastavit osobní přístupovou frázi? To vám umožní odemknout všechny vaše šifrované dokumenty pomocí jediné přístupové fráze."
 
 msgid "You are currently disconnected from the %(appName)s server."
 msgstr "Momentálně jste odpojeni od serveru %(appName)s."
@@ -1156,12 +1135,8 @@ msgstr "Momentálně jste odpojeni od serveru %(appName)s."
 msgid "You are viewing a cached version of this page."
 msgstr "Prohlížíte si uloženou verzi této stránky."
 
-msgid ""
-"You can also upload a ZIP file that contains one file in any of these "
-"formats as well as images and/or bibtex file."
-msgstr ""
-"Můžete také nahrát soubor ZIP, který obsahuje jeden soubor v kterémkoli z "
-"těchto formátů a také obrázky a/nebo soubor bibtex."
+msgid "You can also upload a ZIP file that contains one file in any of these formats as well as images and/or bibtex file."
+msgstr "Můžete také nahrát soubor ZIP, který obsahuje jeden soubor v kterémkoli z těchto formátů a také obrázky a/nebo soubor bibtex."
 
 msgid "You can now log in."
 msgstr "Nyní se můžete přihlásit."
@@ -1184,34 +1159,21 @@ msgstr "Když jste offline, nemůžete otevřít dokument."
 msgid "You cannot share documents of other users"
 msgstr "Nemůžete sdílet dokumenty jiných uživatelů"
 
-msgid ""
-"You cannot view the revision history of a document while you are offline."
+msgid "You cannot view the revision history of a document while you are offline."
 msgstr "Když jste offline, nemůžete zobrazit historii revizí dokumentu."
 
-msgid ""
-"You have indicated that you have forgotten your password. Please enter your "
-"new password in the form twice."
-msgstr ""
-"Uvedli jste, že jste zapomněli heslo. Zadejte prosím své nové heslo do "
-"formuláře dvakrát."
+msgid "You have indicated that you have forgotten your password. Please enter your new password in the form twice."
+msgstr "Uvedli jste, že jste zapomněli heslo. Zadejte prosím své nové heslo do formuláře dvakrát."
 
-msgid ""
-"You must share the password with collaborators manually (unless they use a "
-"personal passphrase)."
-msgstr ""
-"Heslo musíte sdílet se spolupracovníky ručně (pokud nepoužívají osobní "
-"přístupové heslo)."
+msgid "You must share the password with collaborators manually (unless they use a personal passphrase)."
+msgstr "Heslo musíte sdílet se spolupracovníky ručně (pokud nepoužívají osobní přístupové heslo)."
 
 msgid "You must type the same password each time."
 msgstr "Pokaždé musíte zadat stejné heslo."
 
-msgid ""
-"You need to set up a personal passphrase before you can import documents."
-msgstr ""
-"Než budete moci importovat dokumenty, musíte si nastavit osobní přístupové "
-"heslo."
+msgid "You need to set up a personal passphrase before you can import documents."
+msgstr "Než budete moci importovat dokumenty, musíte si nastavit osobní přístupové heslo."
 
-msgid ""
-"Your password has been reset and you can now log in with the new password."
-msgstr ""
-"Vaše heslo bylo resetováno a nyní se můžete přihlásit pomocí nového hesla."
+msgid "Your password has been reset and you can now log in with the new password."
+msgstr "Vaše heslo bylo resetováno a nyní se můžete přihlásit pomocí nového hesla."
+

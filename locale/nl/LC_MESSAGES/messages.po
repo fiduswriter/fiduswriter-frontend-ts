@@ -4,9 +4,14 @@
 #
 msgid ""
 msgstr ""
-"Language: nl\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+msgid "%s documents selected"
+msgstr ""
+
+msgid "1 document selected"
+msgstr ""
 
 msgid "Accept all invites"
 msgstr "Accepteer alle uitnodigingen"
@@ -38,25 +43,29 @@ msgstr "Voordelen"
 msgid "All document templates updated!"
 msgstr "Alle documentsjablonen bijgewerkt!"
 
+msgid "All document types"
+msgstr ""
+
 msgid "All documents updated!"
 msgstr "Alle documenten bijgewerkt!"
 
 msgid "All documents, document templates and document snapshots updated!"
-msgstr ""
-"Alle documenten, documentsjablonen en documentmomentopnamen bijgewerkt!"
+msgstr "Alle documenten, documentsjablonen en documentmomentopnamen bijgewerkt!"
 
 msgid "All fields are required!"
 msgstr "Alle velden zijn verplicht!"
 
-msgid ""
-"Are you sure you want to disable two-factor authentication? This will reduce"
-" the security of your account."
+msgid "Already have an account? Log in"
 msgstr ""
-"Weet u zeker dat u tweefactorauthenticatie wilt uitschakelen? Dit vermindert"
-" de veiligheid van uw account."
+
+msgid "Are you sure you want to disable two-factor authentication? This will reduce the security of your account."
+msgstr "Weet u zeker dat u tweefactorauthenticatie wilt uitschakelen? Dit vermindert de veiligheid van uw account."
 
 msgid "Authenticator code"
 msgstr "Authenticatiecode"
+
+msgid "Basics"
+msgstr ""
 
 msgid "Bibliography"
 msgstr "Bibliografie"
@@ -79,13 +88,8 @@ msgstr "Wachtwoord wijzigen"
 msgid "Change picture"
 msgstr "Afbeelding wijzigen"
 
-msgid ""
-"Check spelling and grammar while typing with the built-in LingoTweaker "
-"checker. It runs entirely in your browser; no external server is needed."
-msgstr ""
-"Controleer spelling en grammatica tijdens het typen met de ingebouwde "
-"LingoTweaker-controle. Het draait volledig in uw browser; er is geen externe"
-" server nodig."
+msgid "Check spelling and grammar while typing with the built-in LingoTweaker checker. It runs entirely in your browser; no external server is needed."
+msgstr "Controleer spelling en grammatica tijdens het typen met de ingebouwde LingoTweaker-controle. Het draait volledig in uw browser; er is geen externe server nodig."
 
 msgid "Choose document template"
 msgstr "Kies documentsjabloon"
@@ -96,12 +100,8 @@ msgstr "Kies het coderingstype van het nieuwe document."
 msgid "Choose your username"
 msgstr "Kies uw gebruikersnaam"
 
-msgid ""
-"Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual"
-" citation: @@entry_key. Multiple sources: @key1;key2"
-msgstr ""
-"Citaat: @entry_key – optioneel achtervoegsel: @entry_key[prefix][locator]. "
-"Tekstcitaat: @@entry_key. Meerdere bronnen: @key1;key2"
+msgid "Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual citation: @@entry_key. Multiple sources: @key1;key2"
+msgstr "Citaat: @entry_key – optioneel achtervoegsel: @entry_key[prefix][locator]. Tekstcitaat: @@entry_key. Meerdere bronnen: @key1;key2"
 
 msgid "Citations with Citation Style Language"
 msgstr "Citaties met citatiestijltaal"
@@ -113,8 +113,7 @@ msgid "Close technical support"
 msgstr "Technische ondersteuning afsluiten"
 
 msgid "Close the template without saving and return to the overview"
-msgstr ""
-"Sluit het sjabloon zonder op te slaan en keer terug naar het overzicht"
+msgstr "Sluit het sjabloon zonder op te slaan en keer terug naar het overzicht"
 
 msgid "Configure profile"
 msgstr "Profiel configureren"
@@ -143,10 +142,8 @@ msgstr "Bevestig de primaire instelling"
 msgid "Confirm the new password"
 msgstr "Bevestig het nieuwe wachtwoord"
 
-msgid ""
-"Confirm with your account password and a code from your authenticator app:"
-msgstr ""
-"Bevestig met uw accountwachtwoord en een code van uw authenticator-app:"
+msgid "Confirm with your account password and a code from your authenticator app:"
+msgstr "Bevestig met uw accountwachtwoord en een code van uw authenticator-app:"
 
 msgid "Confirm your password"
 msgstr "Bevestig uw wachtwoord"
@@ -159,6 +156,9 @@ msgstr "Verbinden"
 
 msgid "Contacts"
 msgstr "Contacten"
+
+msgid "Continue"
+msgstr ""
 
 msgid "Continuous spell and grammar checking"
 msgstr "Continue spelling- en grammaticacontrole"
@@ -217,6 +217,9 @@ msgstr "Kon geen QR-code genereren. Gebruik dan onderstaande geheime sleutel."
 msgid "Could not load access rights."
 msgstr "Kan toegangsrechten niet laden."
 
+msgid "Could not log in."
+msgstr ""
+
 msgid "Could not move document"
 msgstr "Kan document niet verplaatsen"
 
@@ -258,6 +261,9 @@ msgstr "Maak een nieuwe map"
 
 msgid "Created"
 msgstr "Gemaakt"
+
+msgid "Created:"
+msgstr ""
 
 msgid "Cross-reference: @#target-id"
 msgstr "Kruisverwijzing: @#target-id"
@@ -301,14 +307,14 @@ msgstr "De documentsjablonen verwijderen?"
 msgid "Delete the documents that have been selected."
 msgstr "Verwijder de geselecteerde documenten."
 
+msgid "Describe briefly what happened."
+msgstr ""
+
 msgid "Description"
 msgstr "Beschrijving"
 
 msgid "Did you encounter an error or bug?"
 msgstr "Bent u een fout of bug tegengekomen?"
-
-msgid "Disable 2FA"
-msgstr "Schakel 2FA uit"
 
 msgid "Disable Two-Factor Authentication"
 msgstr "Schakel tweefactorauthenticatie uit"
@@ -364,8 +370,14 @@ msgstr "Het laden van documentsjablonen is mislukt."
 msgid "Document Templates Overview"
 msgstr "Overzicht documentsjablonen"
 
+msgid "Document type"
+msgstr ""
+
 msgid "Documents"
 msgstr "Documenten"
+
+msgid "Done"
+msgstr ""
 
 msgid "Download"
 msgstr "Downloaden"
@@ -392,15 +404,16 @@ msgid "E-mail address or username"
 msgstr "E-mailadres of gebruikersnaam"
 
 msgid "Easier collaboration — no need to share passwords with collaborators."
-msgstr ""
-"Gemakkelijker samenwerken: u hoeft geen wachtwoorden te delen met "
-"bijdragers."
+msgstr "Gemakkelijker samenwerken: u hoeft geen wachtwoorden te delen met bijdragers."
 
 msgid "edit documents"
 msgstr "documenten bewerken"
 
 msgid "Edit profile picture"
 msgstr "Profielfoto bewerken"
+
+msgid "Edit template"
+msgstr ""
 
 msgid "Editing with ProseMirror"
 msgstr "Bewerken met ProseMirror"
@@ -420,9 +433,6 @@ msgstr "E-mail succesvol verwijderd!"
 msgid "Email verified!"
 msgstr "E-mail geverifieerd!"
 
-msgid "Enable 2FA"
-msgstr "Schakel 2FA in"
-
 msgid "Enable inline math typing ($)"
 msgstr "Inline wiskundig typen inschakelen ($)"
 
@@ -441,12 +451,8 @@ msgstr "Gecodeerd"
 msgid "Encrypted Document"
 msgstr "Gecodeerd document"
 
-msgid ""
-"Encrypted documents protect your content so that only people with the "
-"password can read it."
-msgstr ""
-"Gecodeerde documenten beschermen uw inhoud, zodat alleen mensen met het "
-"wachtwoord deze kunnen lezen."
+msgid "Encrypted documents protect your content so that only people with the password can read it."
+msgstr "Gecodeerde documenten beschermen uw inhoud, zodat alleen mensen met het wachtwoord deze kunnen lezen."
 
 msgid "End-to-end encrypted document"
 msgstr "End-to-end gecodeerd document"
@@ -455,9 +461,7 @@ msgid "End-to-End Encryption"
 msgstr "End-to-end-codering"
 
 msgid "Enter the 6-digit code from your authenticator app to verify:"
-msgstr ""
-"Voer de 6-cijferige code van uw authenticator-app in om het volgende te "
-"verifiëren:"
+msgstr "Voer de 6-cijferige code van uw authenticator-app in om het volgende te verifiëren:"
 
 msgid "Enter the 6-digit code from your authenticator app:"
 msgstr "Voer de 6-cijferige code uit uw authenticator-app in:"
@@ -510,19 +514,11 @@ msgstr "Exporteer de documenten die zijn geselecteerd als BITS-bestanden."
 msgid "Export the documents that have been selected as Epub files."
 msgstr "Exporteer de documenten die zijn geselecteerd als Epub-bestanden."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files including their "
-"templates."
-msgstr ""
-"Exporteer de documenten die zijn geselecteerd als FIDUS-bestanden, inclusief"
-" hun sjablonen."
+msgid "Export the documents that have been selected as FIDUS files including their templates."
+msgstr "Exporteer de documenten die zijn geselecteerd als FIDUS-bestanden, inclusief hun sjablonen."
 
-msgid ""
-"Export the documents that have been selected as FIDUS files without their "
-"templates."
-msgstr ""
-"Exporteer de documenten die zijn geselecteerd als FIDUS-bestanden zonder hun"
-" sjablonen."
+msgid "Export the documents that have been selected as FIDUS files without their templates."
+msgstr "Exporteer de documenten die zijn geselecteerd als FIDUS-bestanden zonder hun sjablonen."
 
 msgid "Export the documents that have been selected as HTML files."
 msgstr "Exporteer de documenten die zijn geselecteerd als HTML-bestanden."
@@ -548,6 +544,9 @@ msgstr "Exporteer de documenten die zijn geselecteerd als Typst-bestanden."
 msgid "Exporting..."
 msgstr "Exporteren..."
 
+msgid "Extensions"
+msgstr ""
+
 msgid "Failed to change passphrase: "
 msgstr "Kan de wachtwoordzin niet wijzigen:"
 
@@ -564,9 +563,7 @@ msgid "Forgot Password?"
 msgstr "Wachtwoord vergeten?"
 
 msgid "Full access rights options including tracked changes and review modes."
-msgstr ""
-"Opties voor volledige toegangsrechten, inclusief bijgehouden wijzigingen en "
-"beoordelingsmodi."
+msgstr "Opties voor volledige toegangsrechten, inclusief bijgehouden wijzigingen en beoordelingsmodi."
 
 msgid "Give a brief description of what has happened."
 msgstr "Geef een korte beschrijving van wat er is gebeurd."
@@ -574,20 +571,14 @@ msgstr "Geef een korte beschrijving van wat er is gebeurd."
 msgid "Go to contacts"
 msgstr "Ga naar contacten"
 
-msgid ""
-"I am aware that I am signing up for a test account and that service may be "
-"ended abruptly and without notice, leaving me without my files."
+msgid "Hey!"
 msgstr ""
-"Ik ben me ervan bewust dat ik me aanmeld voor een testaccount en dat de "
-"service abrupt en zonder voorafgaande kennisgeving kan worden beëindigd, "
-"waardoor ik zonder mijn bestanden achterblijf."
 
-msgid ""
-"If you lose the password or passphrase, there is no way to recover the "
-"document."
-msgstr ""
-"Als u het wachtwoord of de wachtwoordzin kwijtraakt, kunt u het document op "
-"geen enkele manier herstellen."
+msgid "I am aware that I am signing up for a test account and that service may be ended abruptly and without notice, leaving me without my files."
+msgstr "Ik ben me ervan bewust dat ik me aanmeld voor een testaccount en dat de service abrupt en zonder voorafgaande kennisgeving kan worden beëindigd, waardoor ik zonder mijn bestanden achterblijf."
+
+msgid "If you lose the password or passphrase, there is no way to recover the document."
+msgstr "Als u het wachtwoord of de wachtwoordzin kwijtraakt, kunt u het document op geen enkele manier herstellen."
 
 msgid "Images"
 msgstr "Afbeeldingen"
@@ -634,19 +625,17 @@ msgstr "Taal"
 msgid "Last changed"
 msgstr "Laatst gewijzigd"
 
+msgid "Last changed:"
+msgstr ""
+
 msgid "Last name"
 msgstr "Achternaam"
 
-msgid ""
-"Leaving an empty folder will delete it. Do you really want to delete this "
-"folder?"
-msgstr ""
-"Als u een lege map achterlaat, wordt deze verwijderd. Wilt u deze map echt "
-"verwijderen?"
+msgid "Leaving an empty folder will delete it. Do you really want to delete this folder?"
+msgstr "Als u een lege map achterlaat, wordt deze verwijderd. Wilt u deze map echt verwijderen?"
 
 msgid "Limited access rights options (no tracked changes or review modes)."
-msgstr ""
-"Beperkte toegangsrechten (geen bijgehouden wijzigingen of beoordelingsmodi)."
+msgstr "Beperkte toegangsrechten (geen bijgehouden wijzigingen of beoordelingsmodi)."
 
 msgid "Loading access rights…"
 msgstr "Toegangsrechten laden…"
@@ -669,11 +658,17 @@ msgstr "beheer de bibliografiebibliotheek"
 msgid "manage image files"
 msgstr "beeldbestanden beheren"
 
+msgid "Menu"
+msgstr ""
+
 msgid "Message delivered"
 msgstr "Bericht afgeleverd"
 
 msgid "Message delivered successfully!"
 msgstr "Bericht succesvol afgeleverd!"
+
+msgid "More actions"
+msgstr ""
 
 msgid "Move document"
 msgstr "Document verplaatsen"
@@ -693,8 +688,8 @@ msgstr "Naam"
 msgid "New email address is required!"
 msgstr "Nieuw e-mailadres is vereist!"
 
-msgid "New here?"
-msgstr "Nieuw hier?"
+msgid "New here? Sign up"
+msgstr ""
 
 msgid "New password"
 msgstr "Nieuw wachtwoord"
@@ -756,15 +751,14 @@ msgstr "Alleen mensen met het wachtwoord kunnen het document lezen."
 msgid "Or enter this code manually:"
 msgstr "Of voer deze code handmatig in:"
 
-msgid ""
-"Other users have requested to connect with you. Go to the contacts page to "
-"accept their invites."
-msgstr ""
-"Andere gebruikers hebben gevraagd om met u in contact te komen. Ga naar de "
-"contactpagina om hun uitnodigingen te accepteren."
+msgid "Other users have requested to connect with you. Go to the contacts page to accept their invites."
+msgstr "Andere gebruikers hebben gevraagd om met u in contact te komen. Ga naar de contactpagina om hun uitnodigingen te accepteren."
 
 msgid "Owner"
 msgstr "Eigenaar"
+
+msgid "Owner:"
+msgstr ""
 
 msgid "Page not found"
 msgstr "Pagina niet gevonden"
@@ -791,11 +785,7 @@ msgid "Please confirm the new password!"
 msgstr "Bevestig het nieuwe wachtwoord!"
 
 msgid "Please contact us if you do not receive it within a few minutes."
-msgstr ""
-"Neem contact met ons op als u deze niet binnen enkele minuten ontvangt."
-
-msgid "Please enter a 6-digit code."
-msgstr "Voer een 6-cijferige code in."
+msgstr "Neem contact met ons op als u deze niet binnen enkele minuten ontvangt."
 
 msgid "Please enter your password."
 msgstr "Voer uw wachtwoord in."
@@ -806,30 +796,32 @@ msgstr "Primair adres"
 msgid "Privacy policy"
 msgstr "Privacybeleid"
 
-msgid ""
-"Really delete your account? Type in your username and password below to "
-"confirm deletion."
+msgid "Profile image"
 msgstr ""
-"Je account echt verwijderen? Voer hieronder uw gebruikersnaam en wachtwoord "
-"in om de verwijdering te bevestigen."
+
+msgid "Profile saved."
+msgstr ""
+
+msgid "Really delete your account? Type in your username and password below to confirm deletion."
+msgstr "Je account echt verwijderen? Voer hieronder uw gebruikersnaam en wachtwoord in om de verwijdering te bevestigen."
 
 msgid "Recover with recovery key"
 msgstr "Herstel met herstelsleutel"
+
+msgid "Recovery codes"
+msgstr ""
 
 msgid "Recovery failed: "
 msgstr "Herstel mislukt:"
 
 msgid "Recovery failed. Please check your recovery key and try again."
-msgstr ""
-"Herstel is mislukt. Controleer uw herstelsleutel en probeer het opnieuw."
+msgstr "Herstel is mislukt. Controleer uw herstelsleutel en probeer het opnieuw."
 
 msgid "Recreate"
 msgstr "Herscheppen"
 
 msgid "Regular documents are the default and work well for most users."
-msgstr ""
-"Normale documenten zijn de standaard en werken goed voor de meeste "
-"gebruikers."
+msgstr "Normale documenten zijn de standaard en werken goed voor de meeste gebruikers."
 
 msgid "Reload page"
 msgstr "Pagina opnieuw laden"
@@ -867,12 +859,8 @@ msgstr "Opgeslagen momentopnamen van"
 msgid "Saved template"
 msgstr "Opgeslagen sjabloon"
 
-msgid ""
-"Scan this QR code with your authenticator app (Google Authenticator, Authy, "
-"etc.)"
-msgstr ""
-"Scan deze QR-code met uw authenticator-app (Google Authenticator, Authy, "
-"etc.)"
+msgid "Scan this QR code with your authenticator app (Google Authenticator, Authy, etc.)"
+msgstr "Scan deze QR-code met uw authenticator-app (Google Authenticator, Authy, etc.)"
 
 msgid "Search contacts"
 msgstr "Zoek contacten"
@@ -882,6 +870,9 @@ msgstr "Documenten zoeken"
 
 msgid "Select a file"
 msgstr "Selecteer een bestand"
+
+msgid "Select all"
+msgstr ""
 
 msgid "Select document template for copies"
 msgstr "Selecteer documentsjabloon voor kopieën"
@@ -922,6 +913,9 @@ msgstr "Deel de documenten die zijn geselecteerd."
 msgid "Share your document with others"
 msgstr "Deel uw document met anderen"
 
+msgid "Show password"
+msgstr "Wachtwoord tonen\""
+
 msgid "Sign up"
 msgstr "Schrijf je in"
 
@@ -952,20 +946,17 @@ msgstr "Momentopnamen"
 msgid "Social Account Provider"
 msgstr "Aanbieder van sociale accounts"
 
-msgid ""
-"Some copies of your files may temporarily be kept in our backup system, but "
-"also these will disappear automatically in due time."
+msgid "Social Account Providers"
 msgstr ""
-"Sommige kopieën van uw bestanden kunnen tijdelijk in ons back-upsysteem "
-"worden bewaard, maar ook deze zullen na verloop van tijd automatisch "
-"verdwijnen."
+
+msgid "Some copies of your files may temporarily be kept in our backup system, but also these will disappear automatically in due time."
+msgstr "Sommige kopieën van uw bestanden kunnen tijdelijk in ons back-upsysteem worden bewaard, maar ook deze zullen na verloop van tijd automatisch verdwijnen."
 
 msgid "Staff accounts have to be deleted through the admin interface."
-msgstr ""
-"Personeelsaccounts moeten via de beheerdersinterface worden verwijderd."
+msgstr "Personeelsaccounts moeten via de beheerdersinterface worden verwijderd."
 
-msgid "submit"
-msgstr "indienen"
+msgid "Store these recovery codes somewhere safe. Each can be used once to sign in if you lose your authenticator device."
+msgstr ""
 
 msgid "Submit"
 msgstr "Indienen"
@@ -978,6 +969,9 @@ msgstr "Technische ondersteuning"
 
 msgid "Technical support"
 msgstr "Technische ondersteuning"
+
+msgid "Template actions"
+msgstr ""
 
 msgid "Template Editor"
 msgstr "Sjablooneditor"
@@ -1034,8 +1028,7 @@ msgid "The primary email has been updated."
 msgstr "Het primaire e-mailadres is bijgewerkt."
 
 msgid "The server can technically access the document contents."
-msgstr ""
-"De server heeft technisch gezien toegang tot de inhoud van het document."
+msgstr "De server heeft technisch gezien toegang tot de inhoud van het document."
 
 msgid "The server cannot access the document contents."
 msgstr "De server heeft geen toegang tot de inhoud van het document."
@@ -1043,12 +1036,8 @@ msgstr "De server heeft geen toegang tot de inhoud van het document."
 msgid "This document will be saved as encrypted."
 msgstr "Dit document wordt gecodeerd opgeslagen."
 
-msgid ""
-"This e-mail confirmation link expired or is invalid. Please try to open "
-"another account."
-msgstr ""
-"Deze e-mailbevestigingslink is verlopen of is ongeldig. Probeer een ander "
-"account te openen."
+msgid "This e-mail confirmation link expired or is invalid. Please try to open another account."
+msgstr "Deze e-mailbevestigingslink is verlopen of is ongeldig. Probeer een ander account te openen."
 
 msgid "This field is required."
 msgstr "Dit veld is verplicht."
@@ -1057,9 +1046,7 @@ msgid "This is not a valid email."
 msgstr "Dit is geen geldige e-mail."
 
 msgid "This is optional. You can also use a per-document password instead."
-msgstr ""
-"Dit is optioneel. U kunt in plaats daarvan ook een wachtwoord per document "
-"gebruiken."
+msgstr "Dit is optioneel. U kunt in plaats daarvan ook een wachtwoord per document gebruiken."
 
 msgid "This person is already in your contacts!"
 msgstr "Deze persoon staat al in uw contacten!"
@@ -1082,12 +1069,8 @@ msgstr "Type"
 msgid "Type @ in the editor to insert a citation or cross-reference:"
 msgstr "Typ @ in de editor om een ​​citaat of kruisverwijzing in te voegen:"
 
-msgid ""
-"Type $ in the editor followed by LaTeX math to insert an equation inline, "
-"e.g. $x^2. Press Enter or Tab to confirm."
-msgstr ""
-"Typ $ in de editor gevolgd door LaTeX wiskunde om een ​​vergelijking inline "
-"in te voegen, b.v. $x^2. Druk op Enter of Tab om te bevestigen."
+msgid "Type $ in the editor followed by LaTeX math to insert an equation inline, e.g. $x^2. Press Enter or Tab to confirm."
+msgstr "Typ $ in de editor gevolgd door LaTeX wiskunde om een ​​vergelijking inline in te voegen, b.v. $x^2. Druk op Enter of Tab om te bevestigen."
 
 msgid "Undefined"
 msgstr "Ongedefinieerd"
@@ -1128,14 +1111,8 @@ msgstr "Gebruiker"
 msgid "Username"
 msgstr "Gebruikersnaam"
 
-msgid "Username or e-mail"
-msgstr "Gebruikersnaam of e-mailadres"
-
 msgid "Verified"
 msgstr "Geverifieerd"
-
-msgid "Verify"
-msgstr "Verifiëren"
 
 msgid "Verify Your E-mail Address"
 msgstr "Controleer uw e-mailadres"
@@ -1146,19 +1123,11 @@ msgstr "Het spijt ons, maar de inschrijving is momenteel gesloten."
 msgid "We cannot reverse an account deletion."
 msgstr "We kunnen een accountverwijdering niet ongedaan maken."
 
-msgid ""
-"We have sent an e-mail to your email address for verification. Follow the "
-"link provided to finalize the signup process."
-msgstr ""
-"Ter verificatie hebben wij een e-mail naar uw e-mailadres gestuurd. Volg de "
-"gegeven link om het aanmeldingsproces te voltooien."
+msgid "We have sent an e-mail to your email address for verification. Follow the link provided to finalize the signup process."
+msgstr "Ter verificatie hebben wij een e-mail naar uw e-mailadres gestuurd. Volg de gegeven link om het aanmeldingsproces te voltooien."
 
-msgid ""
-"Would you like to set up a personal passphrase now? This will allow you to "
-"unlock all your encrypted documents with a single passphrase."
-msgstr ""
-"Wilt u nu een persoonlijke wachtwoordzin instellen? Hiermee kunt u al uw "
-"gecodeerde documenten ontgrendelen met één enkele wachtwoordzin."
+msgid "Would you like to set up a personal passphrase now? This will allow you to unlock all your encrypted documents with a single passphrase."
+msgstr "Wilt u nu een persoonlijke wachtwoordzin instellen? Hiermee kunt u al uw gecodeerde documenten ontgrendelen met één enkele wachtwoordzin."
 
 msgid "You are currently disconnected from the %(appName)s server."
 msgstr "De verbinding met de %(appName)s-server is momenteel verbroken."
@@ -1166,12 +1135,8 @@ msgstr "De verbinding met de %(appName)s-server is momenteel verbroken."
 msgid "You are viewing a cached version of this page."
 msgstr "U bekijkt een gecachte versie van deze pagina."
 
-msgid ""
-"You can also upload a ZIP file that contains one file in any of these "
-"formats as well as images and/or bibtex file."
-msgstr ""
-"U kunt ook een ZIP-bestand uploaden dat één bestand in een van deze formaten"
-" bevat, evenals afbeeldingen en/of een Bibtex-bestand."
+msgid "You can also upload a ZIP file that contains one file in any of these formats as well as images and/or bibtex file."
+msgstr "U kunt ook een ZIP-bestand uploaden dat één bestand in een van deze formaten bevat, evenals afbeeldingen en/of een Bibtex-bestand."
 
 msgid "You can now log in."
 msgstr "U kunt nu inloggen."
@@ -1194,37 +1159,21 @@ msgstr "U kunt een document niet openen terwijl u offline bent."
 msgid "You cannot share documents of other users"
 msgstr "U kunt geen documenten van andere gebruikers delen"
 
-msgid ""
-"You cannot view the revision history of a document while you are offline."
-msgstr ""
-"U kunt de revisiegeschiedenis van een document niet bekijken terwijl u "
-"offline bent."
+msgid "You cannot view the revision history of a document while you are offline."
+msgstr "U kunt de revisiegeschiedenis van een document niet bekijken terwijl u offline bent."
 
-msgid ""
-"You have indicated that you have forgotten your password. Please enter your "
-"new password in the form twice."
-msgstr ""
-"U heeft aangegeven dat u uw wachtwoord bent vergeten. Voer uw nieuwe "
-"wachtwoord tweemaal in het formulier in."
+msgid "You have indicated that you have forgotten your password. Please enter your new password in the form twice."
+msgstr "U heeft aangegeven dat u uw wachtwoord bent vergeten. Voer uw nieuwe wachtwoord tweemaal in het formulier in."
 
-msgid ""
-"You must share the password with collaborators manually (unless they use a "
-"personal passphrase)."
-msgstr ""
-"U moet het wachtwoord handmatig met bijdragers delen (tenzij ze een "
-"persoonlijke wachtwoordzin gebruiken)."
+msgid "You must share the password with collaborators manually (unless they use a personal passphrase)."
+msgstr "U moet het wachtwoord handmatig met bijdragers delen (tenzij ze een persoonlijke wachtwoordzin gebruiken)."
 
 msgid "You must type the same password each time."
 msgstr "U moet elke keer hetzelfde wachtwoord typen."
 
-msgid ""
-"You need to set up a personal passphrase before you can import documents."
-msgstr ""
-"Voordat u documenten kunt importeren, moet u een persoonlijke wachtwoordzin "
-"instellen."
+msgid "You need to set up a personal passphrase before you can import documents."
+msgstr "Voordat u documenten kunt importeren, moet u een persoonlijke wachtwoordzin instellen."
 
-msgid ""
-"Your password has been reset and you can now log in with the new password."
-msgstr ""
-"Uw wachtwoord is opnieuw ingesteld en u kunt nu inloggen met het nieuwe "
-"wachtwoord."
+msgid "Your password has been reset and you can now log in with the new password."
+msgstr "Uw wachtwoord is opnieuw ingesteld en u kunt nu inloggen met het nieuwe wachtwoord."
+

@@ -4,9 +4,14 @@
 #
 msgid ""
 msgstr ""
-"Language: zh_Hans\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_Hans\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+msgid "%s documents selected"
+msgstr ""
+
+msgid "1 document selected"
+msgstr ""
 
 msgid "Accept all invites"
 msgstr "接受所有邀请"
@@ -38,6 +43,9 @@ msgstr "优点"
 msgid "All document templates updated!"
 msgstr "所有文档模板已更新！"
 
+msgid "All document types"
+msgstr ""
+
 msgid "All documents updated!"
 msgstr "所有文档均已更新！"
 
@@ -47,13 +55,17 @@ msgstr "所有文档、文档模板和文档快照均已更新！"
 msgid "All fields are required!"
 msgstr "所有字段均为必填！"
 
-msgid ""
-"Are you sure you want to disable two-factor authentication? This will reduce"
-" the security of your account."
+msgid "Already have an account? Log in"
+msgstr ""
+
+msgid "Are you sure you want to disable two-factor authentication? This will reduce the security of your account."
 msgstr "您确定要禁用双因素身份验证吗？这会降低您帐户的安全性。"
 
 msgid "Authenticator code"
 msgstr "验证码"
+
+msgid "Basics"
+msgstr ""
 
 msgid "Bibliography"
 msgstr "参考书目"
@@ -76,9 +88,7 @@ msgstr "更改密码"
 msgid "Change picture"
 msgstr "更改图片"
 
-msgid ""
-"Check spelling and grammar while typing with the built-in LingoTweaker "
-"checker. It runs entirely in your browser; no external server is needed."
+msgid "Check spelling and grammar while typing with the built-in LingoTweaker checker. It runs entirely in your browser; no external server is needed."
 msgstr "使用内置的 LingoTweaker 检查器在打字时检查拼写和语法。它完全在您的浏览器中运行；不需要外部服务器。"
 
 msgid "Choose document template"
@@ -90,11 +100,8 @@ msgstr "选择新文档的加密类型。"
 msgid "Choose your username"
 msgstr "选择你的用户名"
 
-msgid ""
-"Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual"
-" citation: @@entry_key. Multiple sources: @key1;key2"
-msgstr ""
-"引用：@entry_key – 可选后缀：@entry_key[前缀][定位符]。文本引用：@@entry_key。多个来源：@key1;key2"
+msgid "Citation: @entry_key – optional suffix: @entry_key[prefix][locator]. Textual citation: @@entry_key. Multiple sources: @key1;key2"
+msgstr "引用：@entry_key – 可选后缀：@entry_key[前缀][定位符]。文本引用：@@entry_key。多个来源：@key1;key2"
 
 msgid "Citations with Citation Style Language"
 msgstr "具有引文风格语言的引文"
@@ -135,8 +142,7 @@ msgstr "确认设置主要"
 msgid "Confirm the new password"
 msgstr "确认新密码"
 
-msgid ""
-"Confirm with your account password and a code from your authenticator app:"
+msgid "Confirm with your account password and a code from your authenticator app:"
 msgstr "使用您的帐户密码和身份验证器应用程序中的代码进行确认："
 
 msgid "Confirm your password"
@@ -150,6 +156,9 @@ msgstr "连接"
 
 msgid "Contacts"
 msgstr "联系人"
+
+msgid "Continue"
+msgstr ""
 
 msgid "Continuous spell and grammar checking"
 msgstr "持续的拼写和语法检查"
@@ -208,6 +217,9 @@ msgstr "无法生成二维码。请使用下面的密钥。"
 msgid "Could not load access rights."
 msgstr "无法加载访问权限。"
 
+msgid "Could not log in."
+msgstr ""
+
 msgid "Could not move document"
 msgstr "无法移动文档"
 
@@ -249,6 +261,9 @@ msgstr "创建新文件夹"
 
 msgid "Created"
 msgstr "已创建"
+
+msgid "Created:"
+msgstr ""
 
 msgid "Cross-reference: @#target-id"
 msgstr "交叉引用：@#target-id"
@@ -292,14 +307,14 @@ msgstr "删除文档模板？"
 msgid "Delete the documents that have been selected."
 msgstr "删除已选择的文档。"
 
+msgid "Describe briefly what happened."
+msgstr ""
+
 msgid "Description"
 msgstr "描述"
 
 msgid "Did you encounter an error or bug?"
 msgstr "您遇到错误或错误吗？"
-
-msgid "Disable 2FA"
-msgstr "禁用 2FA"
 
 msgid "Disable Two-Factor Authentication"
 msgstr "禁用双因素身份验证"
@@ -355,8 +370,14 @@ msgstr "文档模板加载失败。"
 msgid "Document Templates Overview"
 msgstr "文档模板概述"
 
+msgid "Document type"
+msgstr ""
+
 msgid "Documents"
 msgstr "文件"
+
+msgid "Done"
+msgstr ""
 
 msgid "Download"
 msgstr "下载"
@@ -391,6 +412,9 @@ msgstr "编辑文档"
 msgid "Edit profile picture"
 msgstr "编辑个人资料图片"
 
+msgid "Edit template"
+msgstr ""
+
 msgid "Editing with ProseMirror"
 msgstr "使用 ProseMirror 进行编辑"
 
@@ -408,9 +432,6 @@ msgstr "电子邮件成功删除！"
 
 msgid "Email verified!"
 msgstr "邮箱已验证！"
-
-msgid "Enable 2FA"
-msgstr "启用 2FA"
 
 msgid "Enable inline math typing ($)"
 msgstr "启用内联数学输入 ($)"
@@ -430,9 +451,7 @@ msgstr "加密"
 msgid "Encrypted Document"
 msgstr "加密文档"
 
-msgid ""
-"Encrypted documents protect your content so that only people with the "
-"password can read it."
+msgid "Encrypted documents protect your content so that only people with the password can read it."
 msgstr "加密文档可以保护您的内容，以便只有知道密码的人才能阅读。"
 
 msgid "End-to-end encrypted document"
@@ -495,14 +514,10 @@ msgstr "导出已选择为 BITS 文件的文档。"
 msgid "Export the documents that have been selected as Epub files."
 msgstr "将已选择的文档导出为 Epub 文件。"
 
-msgid ""
-"Export the documents that have been selected as FIDUS files including their "
-"templates."
+msgid "Export the documents that have been selected as FIDUS files including their templates."
 msgstr "导出已选择为 FIDUS 文件的文档（包括其模板）。"
 
-msgid ""
-"Export the documents that have been selected as FIDUS files without their "
-"templates."
+msgid "Export the documents that have been selected as FIDUS files without their templates."
 msgstr "导出已选择为 FIDUS 文件的文档，不带模板。"
 
 msgid "Export the documents that have been selected as HTML files."
@@ -529,6 +544,9 @@ msgstr "导出已选择为 Typst 文件的文档。"
 msgid "Exporting..."
 msgstr "出口..."
 
+msgid "Extensions"
+msgstr ""
+
 msgid "Failed to change passphrase: "
 msgstr "更改密码失败："
 
@@ -553,14 +571,13 @@ msgstr "简要描述所发生的事情。"
 msgid "Go to contacts"
 msgstr "转到联系人"
 
-msgid ""
-"I am aware that I am signing up for a test account and that service may be "
-"ended abruptly and without notice, leaving me without my files."
+msgid "Hey!"
+msgstr ""
+
+msgid "I am aware that I am signing up for a test account and that service may be ended abruptly and without notice, leaving me without my files."
 msgstr "我知道我正在注册一个测试帐户，该服务可能会在没有通知的情况下突然终止，从而导致我丢失文件。"
 
-msgid ""
-"If you lose the password or passphrase, there is no way to recover the "
-"document."
+msgid "If you lose the password or passphrase, there is no way to recover the document."
 msgstr "如果您丢失密码或密码短语，则无法恢复文档。"
 
 msgid "Images"
@@ -608,12 +625,13 @@ msgstr "语言"
 msgid "Last changed"
 msgstr "最后更改"
 
+msgid "Last changed:"
+msgstr ""
+
 msgid "Last name"
 msgstr "姓"
 
-msgid ""
-"Leaving an empty folder will delete it. Do you really want to delete this "
-"folder?"
+msgid "Leaving an empty folder will delete it. Do you really want to delete this folder?"
 msgstr "留下空文件夹将删除它。您真的要删除该文件夹吗？"
 
 msgid "Limited access rights options (no tracked changes or review modes)."
@@ -640,11 +658,17 @@ msgstr "管理书目图书馆"
 msgid "manage image files"
 msgstr "管理图像文件"
 
+msgid "Menu"
+msgstr ""
+
 msgid "Message delivered"
 msgstr "消息已送达"
 
 msgid "Message delivered successfully!"
 msgstr "消息发送成功！"
+
+msgid "More actions"
+msgstr ""
 
 msgid "Move document"
 msgstr "移动文档"
@@ -664,8 +688,8 @@ msgstr "姓名"
 msgid "New email address is required!"
 msgstr "需要新的电子邮件地址！"
 
-msgid "New here?"
-msgstr "新来的？"
+msgid "New here? Sign up"
+msgstr ""
 
 msgid "New password"
 msgstr "新密码"
@@ -727,13 +751,14 @@ msgstr "只有知道密码的人才能阅读该文档。"
 msgid "Or enter this code manually:"
 msgstr "或者手动输入此代码："
 
-msgid ""
-"Other users have requested to connect with you. Go to the contacts page to "
-"accept their invites."
+msgid "Other users have requested to connect with you. Go to the contacts page to accept their invites."
 msgstr "其他用户已请求与您联系。转到联系人页面接受他们的邀请。"
 
 msgid "Owner"
 msgstr "所有者"
+
+msgid "Owner:"
+msgstr ""
 
 msgid "Page not found"
 msgstr "找不到页面"
@@ -762,9 +787,6 @@ msgstr "请确认新密码！"
 msgid "Please contact us if you do not receive it within a few minutes."
 msgstr "如果您在几分钟内没有收到，请联系我们。"
 
-msgid "Please enter a 6-digit code."
-msgstr "请输入 6 位数代码。"
-
 msgid "Please enter your password."
 msgstr "请输入您的密码。"
 
@@ -774,13 +796,20 @@ msgstr "主要地址"
 msgid "Privacy policy"
 msgstr "隐私政策"
 
-msgid ""
-"Really delete your account? Type in your username and password below to "
-"confirm deletion."
+msgid "Profile image"
+msgstr ""
+
+msgid "Profile saved."
+msgstr ""
+
+msgid "Really delete your account? Type in your username and password below to confirm deletion."
 msgstr "真的删除你的帐户吗？在下面输入您的用户名和密码以确认删除。"
 
 msgid "Recover with recovery key"
 msgstr "使用恢复密钥恢复"
+
+msgid "Recovery codes"
+msgstr ""
 
 msgid "Recovery failed: "
 msgstr "恢复失败："
@@ -830,9 +859,7 @@ msgstr "已保存的快照"
 msgid "Saved template"
 msgstr "保存的模板"
 
-msgid ""
-"Scan this QR code with your authenticator app (Google Authenticator, Authy, "
-"etc.)"
+msgid "Scan this QR code with your authenticator app (Google Authenticator, Authy, etc.)"
 msgstr "使用您的身份验证器应用程序（Google Authenticator、Authy 等）扫描此二维码"
 
 msgid "Search contacts"
@@ -843,6 +870,9 @@ msgstr "搜索文件"
 
 msgid "Select a file"
 msgstr "选择一个文件"
+
+msgid "Select all"
+msgstr ""
 
 msgid "Select document template for copies"
 msgstr "选择副本的文档模板"
@@ -883,6 +913,9 @@ msgstr "共享已选择的文档。"
 msgid "Share your document with others"
 msgstr "与他人共享您的文档"
 
+msgid "Show password"
+msgstr "显示密码\""
+
 msgid "Sign up"
 msgstr "报名"
 
@@ -913,16 +946,17 @@ msgstr "快照"
 msgid "Social Account Provider"
 msgstr "社交账户提供商"
 
-msgid ""
-"Some copies of your files may temporarily be kept in our backup system, but "
-"also these will disappear automatically in due time."
+msgid "Social Account Providers"
+msgstr ""
+
+msgid "Some copies of your files may temporarily be kept in our backup system, but also these will disappear automatically in due time."
 msgstr "您的文件的某些副本可能会暂时保留在我们的备份系统中，但这些副本也会在适当的时候自动消失。"
 
 msgid "Staff accounts have to be deleted through the admin interface."
 msgstr "必须通过管理界面删除员工帐户。"
 
-msgid "submit"
-msgstr "提交"
+msgid "Store these recovery codes somewhere safe. Each can be used once to sign in if you lose your authenticator device."
+msgstr ""
 
 msgid "Submit"
 msgstr "提交"
@@ -935,6 +969,9 @@ msgstr "技术支持"
 
 msgid "Technical support"
 msgstr "技术支援"
+
+msgid "Template actions"
+msgstr ""
 
 msgid "Template Editor"
 msgstr "模板编辑器"
@@ -999,9 +1036,7 @@ msgstr "服务器无法访问文档内容。"
 msgid "This document will be saved as encrypted."
 msgstr "该文档将被加密保存。"
 
-msgid ""
-"This e-mail confirmation link expired or is invalid. Please try to open "
-"another account."
+msgid "This e-mail confirmation link expired or is invalid. Please try to open another account."
 msgstr "此电子邮件确认链接已过期或无效。请尝试开设另一个帐户。"
 
 msgid "This field is required."
@@ -1034,9 +1069,7 @@ msgstr "类型"
 msgid "Type @ in the editor to insert a citation or cross-reference:"
 msgstr "在编辑器中输入 @ 以插入引用或交叉引用："
 
-msgid ""
-"Type $ in the editor followed by LaTeX math to insert an equation inline, "
-"e.g. $x^2. Press Enter or Tab to confirm."
+msgid "Type $ in the editor followed by LaTeX math to insert an equation inline, e.g. $x^2. Press Enter or Tab to confirm."
 msgstr "在编辑器中输入 $，然后输入 LaTeX math 以插入内联方程式，例如$x^2。按 Enter 或 Tab 进行确认。"
 
 msgid "Undefined"
@@ -1078,14 +1111,8 @@ msgstr "用户"
 msgid "Username"
 msgstr "用户名"
 
-msgid "Username or e-mail"
-msgstr "用户名或电子邮件"
-
 msgid "Verified"
 msgstr "已验证"
-
-msgid "Verify"
-msgstr "核实"
 
 msgid "Verify Your E-mail Address"
 msgstr "验证您的电子邮件地址"
@@ -1096,14 +1123,10 @@ msgstr "很抱歉，注册目前已关闭。"
 msgid "We cannot reverse an account deletion."
 msgstr "我们无法撤销帐户删除。"
 
-msgid ""
-"We have sent an e-mail to your email address for verification. Follow the "
-"link provided to finalize the signup process."
+msgid "We have sent an e-mail to your email address for verification. Follow the link provided to finalize the signup process."
 msgstr "我们已向您的电子邮件地址发送了一封电子邮件以进行验证。按照提供的链接完成注册过程。"
 
-msgid ""
-"Would you like to set up a personal passphrase now? This will allow you to "
-"unlock all your encrypted documents with a single passphrase."
+msgid "Would you like to set up a personal passphrase now? This will allow you to unlock all your encrypted documents with a single passphrase."
 msgstr "您想现在设置个人密码吗？这将允许您使用单个密码解锁所有加密文档。"
 
 msgid "You are currently disconnected from the %(appName)s server."
@@ -1112,9 +1135,7 @@ msgstr "您当前已与 %(appName)s 服务器断开连接。"
 msgid "You are viewing a cached version of this page."
 msgstr "您正在查看此页面的缓存版本。"
 
-msgid ""
-"You can also upload a ZIP file that contains one file in any of these "
-"formats as well as images and/or bibtex file."
+msgid "You can also upload a ZIP file that contains one file in any of these formats as well as images and/or bibtex file."
 msgstr "您还可以上传包含任一这些格式的文件以及图像和/或 bibtex 文件的 ZIP 文件。"
 
 msgid "You can now log in."
@@ -1138,27 +1159,21 @@ msgstr "离线时无法打开文档。"
 msgid "You cannot share documents of other users"
 msgstr "您无法共享其他用户的文档"
 
-msgid ""
-"You cannot view the revision history of a document while you are offline."
+msgid "You cannot view the revision history of a document while you are offline."
 msgstr "离线时您无法查看文档的修订历史记录。"
 
-msgid ""
-"You have indicated that you have forgotten your password. Please enter your "
-"new password in the form twice."
+msgid "You have indicated that you have forgotten your password. Please enter your new password in the form twice."
 msgstr "您已表明您忘记了密码。请在表格中输入两次新密码。"
 
-msgid ""
-"You must share the password with collaborators manually (unless they use a "
-"personal passphrase)."
+msgid "You must share the password with collaborators manually (unless they use a personal passphrase)."
 msgstr "您必须手动与协作者共享密码（除非他们使用个人密码）。"
 
 msgid "You must type the same password each time."
 msgstr "您必须每次输入相同的密码。"
 
-msgid ""
-"You need to set up a personal passphrase before you can import documents."
+msgid "You need to set up a personal passphrase before you can import documents."
 msgstr "您需要先设置个人密码才能导入文档。"
 
-msgid ""
-"Your password has been reset and you can now log in with the new password."
+msgid "Your password has been reset and you can now log in with the new password."
 msgstr "您的密码已重置，您现在可以使用新密码登录。"
+
