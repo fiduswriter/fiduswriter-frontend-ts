@@ -211,7 +211,7 @@
     "dependencies": {
         "@fiduswriter/bibliography-manager": "^0.1.43",
         "@fiduswriter/document": "^0.3.44",
-        "@fiduswriter/document-template-editor": "^0.1.28",
+        "@fiduswriter/document-template-editor": "^0.1.29",
         "@fiduswriter/editor": "^0.2.75",
         "@fiduswriter/image-manager": "^0.1.33",
         "downloadjs": "^1.4.7",

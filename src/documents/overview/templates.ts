@@ -35,22 +35,12 @@ export const deleteFolderCell = ({subdir, ids}: {subdir: string; ids: number[]})
         '<i class="fa-solid fa-trash-alt"></i>
 </span>`
 
-// Design 5 (boards 09/13): date and time on two lines. The sortable data
-// keeps the column sortable by timestamp.
-export const dateCell = ({date}: {date: number}): {data: string; text: string} => {
-    const theDate = new Date(date * 1000)
-    return {
-        data: localizeDate(date * 1000, "sortable-date"),
-        text: `${theDate.toLocaleString([], {
-            year: "numeric",
-            month: "2-digit",
-            day: "2-digit"
-        })}<br>${theDate.toLocaleString([], {
-            hour: "2-digit",
-            minute: "2-digit"
-        })}`
-    }
-}
+// Design 5 (boards 09/13): date and time. The sortable data keeps the
+// column sortable by timestamp.
+export const dateCell = ({date}: {date: number}): {data: string; text: string} => ({
+    data: localizeDate(date * 1000, "sortable-date"),
+    text: localizeDate(date * 1000, "minutes")
+})
 
 // Design 5 (board 09): the per-row action kebab. Settings and Delete live
 // in the menu; the history icon stays visible next to it. Non-owners get

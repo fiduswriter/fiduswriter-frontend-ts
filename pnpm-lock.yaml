@@ -18,10 +18,10 @@ importers:
         version: 0.1.47(@pdfme/pdf-lib@6.2.8)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.44.2)
       '@fiduswriter/document':
         specifier: ^0.3.44
-        version: 0.3.44(@pdfme/pdf-lib@6.2.8)
+        version: 0.3.45(@pdfme/pdf-lib@6.2.8)
       '@fiduswriter/document-template-editor':
-        specifier: ^0.1.28
-        version: 0.1.28(@pdfme/pdf-lib@6.2.8)
+        specifier: ^0.1.29
+        version: 0.1.29(@pdfme/pdf-lib@6.2.8)
       '@fiduswriter/editor':
         specifier: ^0.2.75
         version: 0.2.83(@pdfme/pdf-lib@6.2.8)
@@ -376,11 +376,8 @@ packages:
   '@fiduswriter/bibliography-manager@0.1.47':
     resolution: {integrity: sha512-7TaCEf218+JUY6smQdRM5VB1LKMvdeneFPulw9QbFyByaOtuL5m4uSpUOx/gqTAP9NeIXzvOxDaK9pro79tJnA==}
 
-  '@fiduswriter/document-template-editor@0.1.28':
-    resolution: {integrity: sha512-CWzSOXu4mw5X3Wqt/iEmwOeavQvhP1I3riu6GUJnZMdHr4IkN32bYwZEqFgZhBYEkn4rek07xzwxRp9Ingyhgg==}
-
-  '@fiduswriter/document@0.3.44':
-    resolution: {integrity: sha512-hX23whLniHGlSP1fIdlxQqo3gKx7bjixvxk3sQJtDxDMcJS2tT/OcLvTSFOW/ObSiLMHJYmcfWYqjcyCzoRQLQ==}
+  '@fiduswriter/document-template-editor@0.1.29':
+    resolution: {integrity: sha512-wSfpSmdmqi9PvIQWkjcPB4mAn4BgQ2FnsCbV/+lgDA/10GE/WgZYvFRx/93nWhCCmG8ZWoEkVwPf/oHc4KZNfA==}
 
   '@fiduswriter/document@0.3.45':
     resolution: {integrity: sha512-v1nTdbAwpd9K9fFKvRlKcMiS1q5flUWitVyqhUmOHi/cuT0HqaRjNIyGvtvFHqxOhANhO16ka4jBnmT2/BnuGQ==}
@@ -1693,17 +1690,6 @@ packages:
   fontkit@2.0.4:
     resolution: {integrity: sha512-syetQadaUEDNdxdugga9CpEYVaQIxOwk7GlwZWWZ19//qW4zE5bknOKeMBDYAASwnpaSHKJITRLMF9m1fp3s6g==}
 
-  fwtoolkit@1.1.1:
-    resolution: {integrity: sha512-lhGACquusbeDPTErfmdmPe7v6tcT0FLVeNNGQ+mPQ/Uh7TziR5aoabnDztHUs5XSF9DUU3HOcO9r5IoFskBT0Q==}
-    peerDependencies:
-      prosemirror-commands: ^1.7.0
-      prosemirror-gapcursor: ^1.4.1
-      prosemirror-history: ^1.4.0
-      prosemirror-keymap: ^1.2.0
-      prosemirror-model: ^1.23.0
-      prosemirror-state: ^1.4.0
-      prosemirror-view: ^1.37.0
-
   fwtoolkit@1.1.6:
     resolution: {integrity: sha512-KVzIpYm+gqZHTtjr2ogcpNkclwieU/Oko2cyNOofbz6qqrzF4e4vBtnsSndmRWy7F1trhk3xm1z9WnIayNQG5w==}
     peerDependencies:
@@ -2983,7 +2969,7 @@ snapshots:
 
   '@fiduswriter/bibliography-manager@0.1.47(@pdfme/pdf-lib@6.2.8)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-state@1.4.4)(prosemirror-view@1.44.2)':
     dependencies:
-      '@fiduswriter/document': 0.3.44(@pdfme/pdf-lib@6.2.8)
+      '@fiduswriter/document': 0.3.45(@pdfme/pdf-lib@6.2.8)
       bibliojson: 4.1.0
       fix-utf8: 2.0.3
       fwtoolkit: 1.1.6(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.44.2)
@@ -2998,9 +2984,9 @@ snapshots:
       - prosemirror-state
       - prosemirror-view
 
-  '@fiduswriter/document-template-editor@0.1.28(@pdfme/pdf-lib@6.2.8)':
+  '@fiduswriter/document-template-editor@0.1.29(@pdfme/pdf-lib@6.2.8)':
     dependencies:
-      '@fiduswriter/document': 0.3.44(@pdfme/pdf-lib@6.2.8)
+      '@fiduswriter/document': 0.3.45(@pdfme/pdf-lib@6.2.8)
       downloadjs: 1.4.7
       fast-deep-equal: 3.1.3
       fwtoolkit: 1.1.6(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.44.2)
@@ -3020,43 +3006,6 @@ snapshots:
     transitivePeerDependencies:
       - '@pdfme/pdf-lib'
 
-  '@fiduswriter/document@0.3.44(@pdfme/pdf-lib@6.2.8)':
-    dependencies:
-      '@mathjax/mathjax-newcm-font': 4.1.3
-      '@mathjax/src': 4.1.3
-      '@prettier/plugin-xml': 3.4.2(prettier@3.10.2)
-      bibliojson: 4.1.0
-      citeproc-plus: 2.0.4
-      downloadjs: 1.4.7
-      fast-deep-equal: 3.1.3
-      fast-xml-parser: 5.12.1
-      fwtoolkit: 1.1.6(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.44.2)
-      jszip: 3.10.2
-      mathlive: 0.111.4
-      mathml-to-latex: 1.8.0
-      mathml2omml: 0.5.0
-      node-html-parser: 9.0.15
-      orderedmap: 2.1.1
-      pages-to-pdf: 0.4.1
-      paginate-for-print: 1.1.3(@pdfme/pdf-lib@6.2.8)
-      prettier: 3.10.2
-      prosemirror-commands: 1.7.2
-      prosemirror-gapcursor: 1.4.1
-      prosemirror-history: 1.5.3
-      prosemirror-keymap: 1.2.3
-      prosemirror-model: 1.25.13
-      prosemirror-schema-basic: 1.2.5
-      prosemirror-schema-list: 1.6.1
-      prosemirror-state: 1.4.4
-      prosemirror-tables: 1.8.5
-      prosemirror-transform: 1.12.8
-      prosemirror-view: 1.44.2
-      w3c-keyname: 2.2.8
-    optionalDependencies:
-      '@resvg/resvg-js': 2.6.2
-    transitivePeerDependencies:
-      - '@pdfme/pdf-lib'
-
   '@fiduswriter/document@0.3.45(@pdfme/pdf-lib@6.2.8)':
     dependencies:
       '@mathjax/mathjax-newcm-font': 4.1.3
@@ -3067,7 +3016,7 @@ snapshots:
       downloadjs: 1.4.7
       fast-deep-equal: 3.1.3
       fast-xml-parser: 5.12.1
-      fwtoolkit: 1.1.1(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.44.2)
+      fwtoolkit: 1.1.6(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.44.2)
       jszip: 3.10.2
       mathlive: 0.111.4
       mathml-to-latex: 1.8.0
@@ -4435,20 +4384,6 @@ snapshots:
       tiny-inflate: 1.0.3
       unicode-properties: 1.4.1
       unicode-trie: 2.0.0
-
-  fwtoolkit@1.1.1(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.44.2):
-    dependencies:
-      diff-dom: 5.2.1
-      jszip: 3.10.2
-      prosemirror-commands: 1.7.2
-      prosemirror-gapcursor: 1.4.1
-      prosemirror-history: 1.5.3
-      prosemirror-keymap: 1.2.3
-      prosemirror-model: 1.25.13
-      prosemirror-state: 1.4.4
-      prosemirror-view: 1.44.2
-      simple-datatables: 10.4.0
-      w3c-keyname: 2.2.8
 
   fwtoolkit@1.1.6(prosemirror-commands@1.7.2)(prosemirror-gapcursor@1.4.1)(prosemirror-history@1.5.3)(prosemirror-keymap@1.2.3)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.44.2):
     dependencies:
