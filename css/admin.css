@@ -1,12 +1,12 @@
-/* uses standard Django colors */
+/* Design 5: link text and link-style icons use the brand green. */
 
 .fw-link-text {
     cursor: pointer;
-    color: #b73717;
+    color: var(--fw-brand);
 }
 
 .fw-link-text:hover {
-    color: #2c2723;
+    color: var(--fw-brand-hover);
 }
 
 .fw-button {
