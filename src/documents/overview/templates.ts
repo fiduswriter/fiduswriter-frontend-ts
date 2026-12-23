@@ -99,6 +99,12 @@ export const documentDialogTemplate = ({
     doc: Record<string, unknown>
     dialogParts: DialogPart[]
 }): string => {
+    // Design 5 (screen 16): with a single part there is no tab bar — the
+    // part's content (e.g. the access rights panel with its own mode
+    // switch) renders directly below the title.
+    if (dialogParts.length === 1) {
+        return `<div id="document-dialog">${dialogParts[0].template({doc})}</div>`
+    }
     const tabs = dialogParts.map((part, index) => ({
         id: `docOptionTab${index}`,
         title: part.title,

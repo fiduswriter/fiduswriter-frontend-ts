@@ -1264,36 +1264,58 @@ export class DocumentOverviewActions {
             return
         }
         const body = documentDialogTemplate({doc, dialogParts: this.dialogParts})
+        const singlePart = this.dialogParts.length === 1
         const dialog = new Dialog({
-            width: 840,
-            height: 520,
+            width: singlePart ? 690 : 840,
+            height: singlePart ? 480 : 520,
             title: `${gettext("Document Settings")}: ${escapeText(doc.title as string)}`,
             body,
             buttonsTop: true,
             buttons: [
                 {
                     text: gettext("Submit"),
-                    classes: "fw-dark",
+                    id: "document-settings-submit",
+                    classes: "fw-green fw-dialog-button-primary",
                     click: () => {
                         return Promise.all(
                             this.onSave.map(method => method(doc))
-                        ).then(() => dialog.close())
+                        )
+                            .then(() => dialog.close())
+                            .catch(() => false)
                     }
                 },
                 {type: "cancel"}
             ]
         } as any)
         dialog.open()
-        const dialogTabs = new DialogTabs(
-            this.dialogParts.map((part, index) => ({
-                id: `docOptionTab${index}`,
-                title: part.title,
-                description: part.description,
-                template: () => ""
-            })),
-            {containerId: "documentoptions-tab"}
-        )
-        dialogTabs.bind(dialog.dialogEl.querySelector("#documentoptions-tab")!)
+        const optionsTab = dialog.dialogEl.querySelector("#documentoptions-tab")
+        if (optionsTab) {
+            const dialogTabs = new DialogTabs(
+                this.dialogParts.map((part, index) => ({
+                    id: `docOptionTab${index}`,
+                    title: part.title,
+                    description: part.description,
+                    template: () => ""
+                })),
+                {containerId: "documentoptions-tab"}
+            )
+            dialogTabs.bind(optionsTab as HTMLElement)
+            return
+        }
+        // Single part: the content renders directly without a tab bar. The
+        // access rights tab re-binds to the freshly rendered container.
+        const accessRightsContainer = dialog.dialogEl.querySelector(
+            "#access-rights-settings-tab"
+        ) as HTMLElement | null
+        if (
+            accessRightsContainer &&
+            !this.accessRightsLoading &&
+            this.accessRightsTab &&
+            this.accessRightsTab.container !== accessRightsContainer
+        ) {
+            this.accessRightsTab.container = accessRightsContainer
+            this.accessRightsTab.bindEvents()
+        }
     }
 
     revisionsDialog(documentId: number, app: FrontendApp): void {
