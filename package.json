@@ -1,6 +1,6 @@
 {
     "name": "@fiduswriter/frontend",
-    "version": "0.1.106",
+    "version": "0.1.107",
     "description": "Fidus Writer-specific shared utilities and UI chrome",
     "keywords": [
         "fiduswriter",
