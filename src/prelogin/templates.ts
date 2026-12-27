@@ -82,5 +82,7 @@ ${
                 )
                 .join("")}
         </select>
+        <!-- Registered trademark attribution (brand/legal notice kept out of gettext catalogs). -->
+        <div class="fw-trademark-notice">Fidus Writer<sup>®</sup> is a registered trademark.</div>
     </div>
 </footer>`

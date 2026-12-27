@@ -159,6 +159,21 @@ footer.prelogin {
     margin-bottom: 10px;
 }
 
+.fw-trademark-notice {
+    clear: both;
+    padding-top: 6px;
+    font-size: 11px;
+    line-height: 14px;
+    color: var(--cs-light-text-secondary);
+    text-align: left;
+}
+
+.fw-trademark-notice sup {
+    font-size: 8px;
+    line-height: 0;
+    margin-left: 1px;
+}
+
 .prelogin .star {
     position: relative;
     margin: 0 auto;
