@@ -1,6 +1,7 @@
 import {escapeText, langName, staticUrl} from "fwtoolkit"
 
 import {socialProviderIcon} from "./social_icons.js"
+import {trademarkNoticeHtml} from "../../prelogin/templates.js"
 
 export interface AuthWindowOptions {
     language: string
@@ -89,6 +90,7 @@ const authFooterTemplate = ({
                 )
                 .join("")}
         </ul>
+        ${trademarkNoticeHtml}
     </div>`
 
 /**

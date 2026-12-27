@@ -12,6 +12,10 @@ interface FooterLink {
     external?: boolean
 }
 
+// Registered trademark attribution (brand/legal notice kept out of gettext catalogs).
+export const trademarkNoticeHtml =
+    '<div class="fw-trademark-notice">Fidus Writer<sup>®</sup> is a registered trademark.</div>'
+
 interface BasePreloginTemplateOptions {
     contents: string
     language: string
@@ -82,7 +86,6 @@ ${
                 )
                 .join("")}
         </select>
-        <!-- Registered trademark attribution (brand/legal notice kept out of gettext catalogs). -->
-        <div class="fw-trademark-notice">Fidus Writer<sup>®</sup> is a registered trademark.</div>
+        ${trademarkNoticeHtml}
     </div>
 </footer>`

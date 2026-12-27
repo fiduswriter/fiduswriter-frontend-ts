@@ -4,6 +4,7 @@ import {dirname, join} from "path"
 import {fileURLToPath} from "url"
 
 import {basePreloginTemplate} from "../src/prelogin/templates.js"
+import {loginWindowTemplate} from "../src/user/auth/templates.js"
 
 const pkgDir = join(dirname(fileURLToPath(import.meta.url)), "..")
 
@@ -43,6 +44,30 @@ describe("prelogin trademark attribution", () => {
             ;(globalThis as Record<string, unknown>).gettext = prevGettext
             ;(globalThis as Record<string, unknown>).staticUrl = prevStaticUrl
         }
+    })
+
+    test("login footer also renders the trademark notice (used on /)", () => {
+        const prevGettext = (globalThis as Record<string, unknown>).gettext
+        ;(globalThis as Record<string, unknown>).gettext = (s: string) => s
+        try {
+            const html = loginWindowTemplate({
+                language: "en",
+                settings: {},
+                socialaccount_providers: [],
+                footerLinks: [],
+                showPasswordLogin: true,
+                showSignup: true
+            })
+            expect(html).toContain(
+                '<div class="fw-trademark-notice">Fidus Writer<sup>®</sup> is a registered trademark.</div>'
+            )
+        } finally {
+            ;(globalThis as Record<string, unknown>).gettext = prevGettext
+        }
+        const loginCss = readFileSync(join(pkgDir, "css", "login.css"), "utf-8")
+        expect(loginCss).toMatch(
+            /body\.fw-login-page \.fw-login-footer \.fw-trademark-notice\s*\{[^}]*flex-basis:\s*100%/
+        )
     })
 
     test("footer CSS places trademark notice on its own cleared row", () => {
