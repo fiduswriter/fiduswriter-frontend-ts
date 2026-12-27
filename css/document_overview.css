@@ -1,10 +1,10 @@
 /* Design 5: link text and link-style icons on the overview use brand green. */
 .fw-link-text {
-    color: var(--fw-brand);
+    color: var(--fw-brand-text, #256f2f);
 }
 
 .fw-link-text:hover {
-    color: var(--fw-brand-hover);
+    color: var(--fw-brand-text-hover, #1b5e20);
 }
 
 .fw-document-table td:first-child {
@@ -31,13 +31,13 @@
 .fw-document-table .doc-row-actions .revisions,
 .fw-document-table .doc-row-actions .doc-row-kebab,
 .fw-document-table .doc-row-actions .delete-document {
-    color: var(--fw-brand);
+    color: var(--fw-brand-text, #256f2f);
     cursor: pointer;
 }
 
 .fw-document-table .doc-row-actions .doc-row-kebab:hover,
 .fw-document-table .doc-row-actions .revisions:hover {
-    color: var(--fw-brand-hover);
+    color: var(--fw-brand-text-hover, #1b5e20);
 }
 
 /* The kebab menu hangs below its button. */

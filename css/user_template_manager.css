@@ -25,9 +25,40 @@
 
 /* Design 5: link text and link-style icons on the overview use brand green. */
 .fw-link-text {
-    color: var(--fw-brand);
+    color: var(--fw-brand-text, #256f2f);
 }
 
 .fw-link-text:hover {
-    color: var(--fw-brand-hover);
+    color: var(--fw-brand-text-hover, #1b5e20);
+}
+
+/* The template editor is a regular page (not a dialog), with the designer
+   tabs inside the normal page content area. */
+.template-editor-page-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.template-editor-page-header h1 {
+    margin: 0;
+}
+
+.template-editor-page .template-editor-actions {
+    gap: 12px;
+}
+
+.template-editor-page .template-editor-actions .fw-button {
+    min-height: 44px;
+}
+
+.template-editor-page #template-editor {
+    margin-top: 12px;
+}
+
+.template-editor-page .fw-tabs-panel {
+    padding-bottom: 32px;
 }

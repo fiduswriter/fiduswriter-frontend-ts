@@ -1,11 +1,12 @@
 import {FeedbackTab} from "../feedback/index.js"
+import {baseBodyTemplate} from "../common/index.js"
+import {SiteMenu} from "../menu/index.js"
 import {
     DocumentTemplateDesigner,
     DocumentTemplateExporter
 } from "@fiduswriter/document-template-editor"
 import {
     ActionToolbar,
-    Dialog,
     addAlert,
     ensureCSS,
     findTarget,
@@ -14,7 +15,7 @@ import {
     whenReady
 } from "fwtoolkit"
 
-import type {FrontendApp} from "../types.js"
+import type {FrontendApp, User} from "../types.js"
 
 interface AppLike extends FrontendApp {
     csl: {getStyles: () => Promise<any>}
@@ -30,7 +31,7 @@ export class DocTemplatesEditor {
     templateDesigner: any
     dom!: HTMLElement
     private actionToolbar?: ActionToolbar
-    private dialog?: Dialog
+    private siteMenu?: SiteMenu
 
     constructor(
         {app, user}: {app: AppLike; user: Record<string, unknown>},
@@ -67,7 +68,21 @@ export class DocTemplatesEditor {
                     return
                 }
                 this.render()
-                this.openDialog()
+                this.templateDesigner = new DocumentTemplateDesigner(
+                    this.id,
+                    this.template.title,
+                    this.template.content,
+                    this.template.document_styles,
+                    this.citationStyles,
+                    this.template.export_templates,
+                    this.dom.querySelector("#template-editor")!,
+                    this.app.apiConnectors.documentTemplate,
+                    {
+                        tabs: true,
+                        onChange: () => this.setSaveEnabled(true)
+                    }
+                )
+                this.templateDesigner.init()
                 this.initActions()
                 this.bind()
             })
@@ -78,104 +93,34 @@ export class DocTemplatesEditor {
             ? (this.app as any).freshBody()
             : document.createElement("body")
         this.dom.classList.add("fw-scrollable")
-        this.dom.innerHTML = `<div id="fw-wait" class="">
-            <i class="fa fa-spinner fa-pulse"></i>
-        </div>
-        <nav id="headerbar"><div>
-            <div id="close-document-top" title="${gettext("Close the template without saving and return to the overview")}">
-                <span class="fw-link-text close">
-                    <i class="fa fa-times"></i>
-                </span>
-            </div>
-            <div id="document-top">
-                <h1>${gettext("Template Editor")}</h1>
-            </div>
-        </div>
-        <div>
-            <div class="fw-contents template-editor-wrapper">
-                <div id="template-editor"></div>
-                <ul class="fw-errorlist"></ul>
-                <div class="fw-dialog-buttonset template-editor-actions">
-                    <div id="template-actions"></div>
-                    <button type="button" class="fw-orange fw-button fw-dialog-titlebar-button ui-corner-all ui-widget close">
-                        ${gettext("Close")}
-                    </button>
+        this.dom.innerHTML = baseBodyTemplate({
+            contents: `<div class="template-editor-page">
+                <div class="template-editor-page-header">
+                    <h1>${gettext("Edit template")}</h1>
+                    <div class="fw-dialog-buttonset template-editor-actions">
+                        <div id="template-actions"></div>
+                        <button type="button" class="fw-light fw-button fw-dialog-button-text close">
+                            ${gettext("Cancel")}
+                        </button>
+                    </div>
                 </div>
-            </div>
-        </div>`
+                <ul class="fw-errorlist"></ul>
+                <div id="template-editor"></div>
+            </div>`,
+            user: this.user as unknown as User,
+            app: this.app
+        })
         if (!this.dom.isConnected) document.body = this.dom
         setDocTitle(gettext("Template Editor"), this.app)
+        const smenu = new SiteMenu(this.app, "templates")
+        smenu.init()
+        this.siteMenu = smenu
         const feedbackTab = new FeedbackTab(this.app)
         feedbackTab.init()
     }
 
-    /**
-     * The designer is presented in a dialog with the three designer tabs
-     * (boards 61–64). Save and Cancel live in the title bar. Save stays
-     * disabled until the template has been changed (design 5).
-     */
-    private openDialog(): void {
-        const setSaveEnabled = (enabled: boolean) => {
-            const saveBtn = this.dialog?.dialogEl.querySelector(
-                "#template-editor-save"
-            )
-            if (!saveBtn) {
-                return
-            }
-            saveBtn.classList.toggle("fw-disabled", !enabled)
-            if (enabled) {
-                saveBtn.removeAttribute("disabled")
-            } else {
-                saveBtn.setAttribute("disabled", "")
-            }
-        }
-        const dialog = new Dialog({
-            id: "template-editor-dialog",
-            title: gettext("Edit template"),
-            width: 960,
-            scroll: true,
-            buttonsTop: true,
-            body: '<div id="template-editor"></div><ul class="fw-errorlist"></ul>',
-            onClose: () => this.app.goTo("/templates/"),
-            buttons: [
-                {
-                    id: "template-editor-save",
-                    text: gettext("Save"),
-                    classes: "fw-green fw-dialog-button-primary",
-                    disabled: true,
-                    click: () => {
-                        this.save().then(() => {
-                            setSaveEnabled(false)
-                            dialog.close()
-                        })
-                    }
-                },
-                {
-                    id: "template-editor-cancel",
-                    text: gettext("Cancel"),
-                    classes: "fw-dialog-button-link",
-                    click: () => dialog.close()
-                }
-            ]
-        })
-        this.dialog = dialog
-        dialog.open()
-
-        this.templateDesigner = new DocumentTemplateDesigner(
-            this.id,
-            this.template.title,
-            this.template.content,
-            this.template.document_styles,
-            this.citationStyles,
-            this.template.export_templates,
-            dialog.dialogEl.querySelector("#template-editor") as HTMLElement,
-            this.app.apiConnectors.documentTemplate,
-            {
-                tabs: true,
-                onChange: () => setSaveEnabled(true)
-            }
-        )
-        this.templateDesigner.init()
+    setSaveEnabled(enabled: boolean): void {
+        this.actionToolbar?.update("save", {disabled: !enabled})
     }
 
     showErrors(errors: Record<string, string[]>): void {
@@ -228,7 +173,12 @@ export class DocTemplatesEditor {
                 {
                     id: "save",
                     label: gettext("Save"),
-                    onActivate: () => this.save()
+                    disabled: true,
+                    onActivate: () => {
+                        void this.save()
+                            .then(() => this.setSaveEnabled(false))
+                            .catch(() => {})
+                    }
                 },
                 {
                     id: "download",
@@ -243,7 +193,10 @@ export class DocTemplatesEditor {
     close(): void {
         this.actionToolbar?.destroy()
         this.actionToolbar = undefined
-        this.dialog?.close()
+        this.siteMenu?.destroy()
+        this.siteMenu = undefined
+        this.templateDesigner?.close?.()
+        this.templateDesigner = undefined
     }
 
     bind(): void {

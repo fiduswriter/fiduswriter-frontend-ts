@@ -13,6 +13,15 @@ class MockActionToolbar {
         toolbars.push(this)
     }
 
+    update(id: string, patch: Record<string, any>): boolean {
+        const action = this.options.actions.find(item => item.id === id)
+        if (!action) {
+            return false
+        }
+        Object.assign(action, patch)
+        return true
+    }
+
     destroy(): void {
         this.destroyed = true
         this.element.remove()
@@ -41,6 +50,7 @@ class MockDocumentTemplateExporter {
 
 jest.unstable_mockModule("fwtoolkit", () => ({
     ActionToolbar: MockActionToolbar,
+    avatarTemplate: () => "",
     Dialog: class {
         options: Record<string, any>
         dialogEl = document.createElement("div")
@@ -54,6 +64,7 @@ jest.unstable_mockModule("fwtoolkit", () => ({
     },
     addAlert: jest.fn(),
     ensureCSS: jest.fn(),
+    escapeText: (text: string) => text,
     findTarget: () => false,
     setDocTitle: jest.fn(),
     staticUrl: (path: string) => path,
@@ -68,6 +79,13 @@ jest.unstable_mockModule("@fiduswriter/document-template-editor", () => ({
 jest.unstable_mockModule("../src/feedback/index.js", () => ({
     FeedbackTab: class {
         init(): void {}
+    }
+}))
+
+jest.unstable_mockModule("../src/menu/index.js", () => ({
+    SiteMenu: class {
+        init(): void {}
+        destroy(): void {}
     }
 }))
 
@@ -96,10 +114,14 @@ const createEditor = async () => {
                 save
             }
         },
+        routes: {"": {app: "document"}},
         goTo: jest.fn(),
         page: undefined as unknown
     }
-    const editor = new DocTemplatesEditor({app: app as any, user: {}}, "4")
+    const editor = new DocTemplatesEditor(
+        {app: app as any, user: {username: "Test", emails: []}},
+        "4"
+    )
     app.page = editor
     await editor.init()
     return {app, editor, save}

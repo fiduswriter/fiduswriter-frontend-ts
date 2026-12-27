@@ -67,7 +67,7 @@
     border: 0 none;
     border-radius: var(--fw-radius-circle, 50%);
     background-color: var(--fw-brand);
-    color: var(--fw-text-on-brand, #fff);
+    color: var(--fw-text-on-brand, #292929);
     cursor: pointer;
     box-sizing: border-box;
 }

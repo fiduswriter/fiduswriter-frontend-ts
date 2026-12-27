@@ -18,6 +18,7 @@
 .fw-site-menu-btn {
     appearance: none;
     flex: 0 0 auto;
+    position: relative;
     display: inline-grid;
     place-items: center;
     width: var(--fw-icon-button);
@@ -29,6 +30,90 @@
     color: var(--fw-text-primary);
     font-size: var(--fw-font-size-2xl);
     cursor: pointer;
+}
+
+/* Keyboard shortcut hints: while Alt is held, reveal the key combinations for
+   the menu button and the user menu so keyboard-only users can discover
+   them. */
+.fw-shortcut-tooltip {
+    position: absolute;
+    z-index: 110;
+    padding: 8px 12px;
+    border-radius: var(--fw-radius-lg);
+    background-color: var(--fw-surface);
+    color: var(--fw-text-primary);
+    box-shadow: var(--fw-shadow-2);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition:
+        opacity var(--fw-motion-fast) var(--fw-motion-ease),
+        visibility var(--fw-motion-fast) var(--fw-motion-ease);
+}
+
+.fw-alt-shortcuts-visible .fw-shortcut-tooltip {
+    opacity: 1;
+    visibility: visible;
+}
+
+.fw-site-menu-shortcut-tooltip {
+    top: calc(100% + var(--fw-space-2));
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.fw-user-shortcut-hints {
+    top: calc(100% + var(--fw-space-2));
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--fw-space-2);
+}
+
+.fw-shortcut-hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+    font-size: var(--fw-font-size-sm);
+    font-weight: var(--fw-font-weight-medium);
+}
+
+.fw-shortcut-key {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 6px;
+    border: 1px solid var(--fw-border-strong);
+    border-radius: var(--fw-radius-sm);
+    background-color: var(--fw-surface-2);
+    color: var(--fw-text-primary);
+    font-family: var(--fw-font-mono);
+    font-size: var(--fw-font-size-xs);
+    font-weight: var(--fw-font-weight-semibold);
+    line-height: 1;
+}
+
+.fw-shortcut-plus {
+    color: var(--fw-text-secondary);
+}
+
+.fw-shortcut-label {
+    margin-inline-start: 6px;
+    color: var(--fw-text-primary);
+}
+
+/* Shortcut labels shown at the right side of the user menu entries. */
+.fw-menu-shortcut-label {
+    margin-inline-start: auto;
+    padding-inline-start: 16px;
+    color: var(--fw-text-secondary);
+    font-family: var(--fw-font-mono);
+    font-size: var(--fw-font-size-xs);
+    font-weight: var(--fw-font-weight-medium);
+    letter-spacing: 0.02em;
 }
 
 .fw-site-menu-btn:hover {
@@ -120,6 +205,7 @@
 }
 
 #user-preferences {
+    position: relative;
     z-index: 2;
     display: flex;
     align-items: center;
